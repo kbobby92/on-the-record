@@ -128,7 +128,7 @@
     },
     "CO": {
       "seat_holder": "H000273",
-      "status": "called",
+      "status": "certified",
       "nominees": [
         {
           "name": "John Hickenlooper",
@@ -166,9 +166,9 @@
       "winner": "John Hickenlooper",
       "called_by": "Associated Press",
       "called_at": "2026-11-04T02:00Z",
-      "source_url": "https://www.ckom.com/2026/11/03/democrat-john-hickenlooper-wins-reelection-to-u-s-senate-from-colorado/",
-      "notes": "CBS News also projected Hickenlooper; Unity Party and Approval Voting Party candidates were also on the ballot, each under 1%. The statewide post-election risk-limiting audit was completed Nov. 19; county canvass boards must approve final tallies by Nov. 25, ahead of the Nov. 30 state certification deadline.",
-      "updated": "2026-11-24T23:57Z",
+      "source_url": "https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html",
+      "notes": "CBS News also projected Hickenlooper. The Secretary of State certified the statewide general election on Nov. 27; the official abstract could not be retrieved, so the counts shown are AP's.",
+      "updated": "2026-11-28T23:54Z",
       "results_as_of": "2026-11-24",
       "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/colorado",
       "results_source_name": "Associated Press via Fox News",
@@ -185,7 +185,7 @@
           "incumbent": true,
           "bioguide": "C001088",
           "candidate_id": "S0DE00092",
-          "votes": 240347,
+          "votes": 240587,
           "pct": 63.6
         },
         {
@@ -193,7 +193,7 @@
           "party": "REP",
           "incumbent": false,
           "candidate_id": "S6DE00206",
-          "votes": 137764,
+          "votes": 137837,
           "pct": 36.4
         }
       ],
@@ -202,8 +202,8 @@
       "called_at": "2026-11-04T01:00Z",
       "source_url": "https://www.ckom.com/2026/11/03/democrat-chris-coons-wins-reelection-to-u-s-senate-from-delaware/",
       "notes": "Delaware's results archive lists 2026 general election official results, but the state's results page still showed an unofficial header and the Senate figures could not be read from it, so certification is not confirmed.",
-      "updated": "2026-11-20T23:55Z",
-      "results_as_of": "2026-11-05T16:55-05:00",
+      "updated": "2026-11-28T23:54Z",
+      "results_as_of": "2026-11-10T18:48-05:00",
       "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/delaware-us-senate-general-election",
       "results_source_name": "Decision Desk HQ",
       "certify_by": "2026-11-05"
@@ -421,7 +421,7 @@
           "incumbent": true,
           "bioguide": "M001198",
           "candidate_id": "S0KS00315",
-          "votes": 511161,
+          "votes": 511360,
           "pct": 45.8
         },
         {
@@ -429,7 +429,7 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6KS00312",
-          "votes": 571505,
+          "votes": 571573,
           "pct": 51.2
         },
         {
@@ -437,7 +437,7 @@
           "party": "LIB",
           "incumbent": false,
           "candidate_id": "S2KS00154",
-          "votes": 34030,
+          "votes": 33848,
           "pct": 3.0
         }
       ],
@@ -446,11 +446,12 @@
       "called_at": "2026-11-04T04:24Z",
       "source_url": "https://www.ckom.com/2026/11/03/democrat-adam-hamilton-wins-election-to-u-s-senate-from-kansas/",
       "notes": "Decision Desk HQ and CNN also projected Hamilton. All 105 counties completed their canvasses and post-election audits as of Nov. 17; the Senate race was not among the close-race audits, and state certification by the State Board of Canvassers is still pending.",
-      "updated": "2026-11-20T23:55Z",
-      "results_as_of": "2026-11-17T13:55-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/kansas-us-senate-general-election",
-      "results_source_name": "Decision Desk HQ",
-      "certify_by": "2026-12-01"
+      "updated": "2026-11-28T23:54Z",
+      "results_as_of": "2026-11-24T19:06-05:00",
+      "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/kansas",
+      "results_source_name": "Associated Press via Poliwave (unofficial)",
+      "certify_by": "2026-12-01",
+      "counted_pct": 99
     },
     "KY": {
       "seat_holder": "M000355",
@@ -500,7 +501,7 @@
           "party": "REP",
           "incumbent": false,
           "candidate_id": "S6LA00664",
-          "votes": 746476,
+          "votes": 746466,
           "pct": 50.9
         },
         {
@@ -508,7 +509,7 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6LA00615",
-          "votes": 720521,
+          "votes": 720516,
           "pct": 49.1
         }
       ],
@@ -517,10 +518,11 @@
       "called_at": "2026-11-04T05:31Z",
       "source_url": "https://www.ckom.com/2026/11/03/republican-julia-letlow-wins-election-to-u-s-senate-from-louisiana/",
       "notes": "Figures are unofficial pending the Secretary of State's official results.",
-      "updated": "2026-11-19T23:55Z",
-      "results_as_of": "2026-11-16T11:51-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/louisiana-us-senate-general-election",
-      "results_source_name": "Decision Desk HQ"
+      "updated": "2026-11-28T23:54Z",
+      "results_as_of": "2026-11-24T19:06-05:00",
+      "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/louisiana",
+      "results_source_name": "Associated Press via Poliwave (unofficial)",
+      "counted_pct": 99.9
     },
     "MA": {
       "seat_holder": "M000133",
@@ -1100,7 +1102,7 @@
           "incumbent": true,
           "bioguide": "M001176",
           "candidate_id": "S8OR00207",
-          "votes": 1143907,
+          "votes": 1150832,
           "pct": 58.1
         },
         {
@@ -1108,14 +1110,14 @@
           "party": "REP",
           "incumbent": false,
           "candidate_id": "S6OR05218",
-          "votes": 759135,
-          "pct": 38.6
+          "votes": 761775,
+          "pct": 38.5
         },
         {
           "name": "Chris Henry",
           "party": "GRE",
           "incumbent": false,
-          "votes": 44433,
+          "votes": 44838,
           "pct": 2.3
         },
         {
@@ -1123,7 +1125,7 @@
           "party": "LIB",
           "incumbent": false,
           "candidate_id": "S0OR00378",
-          "votes": 20180,
+          "votes": 20306,
           "pct": 1.0
         }
       ],
@@ -1131,9 +1133,9 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T04:00Z",
       "source_url": "https://www.ckom.com/2026/11/03/democrat-jeff-merkley-wins-reelection-to-u-s-senate-from-oregon/",
-      "notes": "Decision Desk HQ also projected Merkley. Percentages include write-ins; results remain unofficial until state certification.",
-      "updated": "2026-11-23T00:05Z",
-      "results_as_of": "2026-11-22T14:45-08:00",
+      "notes": "Decision Desk HQ also projected Merkley. Percentages include write-ins; results remain unofficial until state certification, scheduled for Dec. 10.",
+      "updated": "2026-11-28T23:54Z",
+      "results_as_of": "2026-11-28T04:45-08:00",
       "results_source": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
       "results_source_name": "Oregon Secretary of State (unofficial results)",
       "certify_by": "2026-12-10"
