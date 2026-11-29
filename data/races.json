@@ -5,7 +5,7 @@
   "races": {
     "AK": {
       "seat_holder": "S001198",
-      "status": "called",
+      "status": "certified",
       "nominees": [
         {
           "name": "Mary Peltola",
@@ -44,10 +44,10 @@
       "winner": "Mary Peltola",
       "called_by": "Associated Press",
       "called_at": "2026-11-18T03:19Z",
-      "source_url": "https://abcnews.com/Politics/democrat-mary-peltola-wins-alaska-senate-race-defeating/story?id=137983873",
-      "notes": "The AP projected Peltola the winner on Nov. 17. News reports say the Division of Elections certified the results on Nov. 23 and Sullivan conceded; the Division's site lists the results as official but still shows Nov. 25 as its target certification date.",
-      "updated": "2026-11-25T23:53Z",
-      "results_as_of": "2026-11-23T10:54-09:00",
+      "source_url": "https://www.elections.alaska.gov/election-results/e/",
+      "notes": "The AP projected Peltola the winner on Nov. 17. The Division of Elections lists the results as official; it certified them on Nov. 23 and Sullivan conceded the next day.",
+      "updated": "2026-11-29T23:54Z",
+      "results_as_of": "2026-11-23T12:31-09:00",
       "results_source": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf",
       "results_source_name": "Alaska Division of Elections",
       "certify_by": "2026-11-25",
@@ -242,8 +242,8 @@
       "called_at": "2026-11-04T01:00Z",
       "source_url": "https://townhall.com/news/dmitri-bolt/2026/11/03/florida-senate-race-n2685851",
       "notes": "Special election. Source page embeds the DDHQ call post. News reports say the Elections Canvassing Commission met Nov. 17 to certify the general election, but no official state notice of certification was found, so the status is unchanged.",
-      "updated": "2026-11-18T23:55Z",
-      "results_as_of": "2026-11-18",
+      "updated": "2026-11-29T23:54Z",
+      "results_as_of": "2026-11-29",
       "results_source": "https://floridaelectionwatch.gov/FederalOffices/USSenator",
       "results_source_name": "Florida Division of Elections",
       "certify_by": "2026-11-17"
@@ -486,8 +486,8 @@
       "called_at": "2026-11-04",
       "source_url": "https://www.bloomberg.com/news/articles/2026-11-04/republican-barr-wins-kentucky-senate-race-ddhq-projects",
       "notes": "Exact call time not reported. All 120 counties have reported; as of Nov. 25 the state still labels its results unofficial, and no general-election certification was found on elect.ky.gov.",
-      "updated": "2026-11-25T23:53Z",
-      "results_as_of": "2026-11-18T18:48-05:00",
+      "updated": "2026-11-29T23:54Z",
+      "results_as_of": "2026-11-29",
       "results_source": "https://vrsws.sos.ky.gov/liveresults?id=2",
       "results_source_name": "Kentucky State Board of Elections (unofficial results)",
       "certify_by": "2026-11-23"
@@ -795,7 +795,7 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6NC00407",
-          "votes": 2480640,
+          "votes": 2480649,
           "pct": 58.8
         },
         {
@@ -803,14 +803,14 @@
           "party": "REP",
           "incumbent": false,
           "candidate_id": "S6NC00415",
-          "votes": 1648870,
+          "votes": 1648867,
           "pct": 39.1
         },
         {
           "name": "Shannon Bray",
           "party": "LIB",
           "incumbent": false,
-          "votes": 56084,
+          "votes": 56085,
           "pct": 1.3
         }
       ],
@@ -818,12 +818,13 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T01:23Z",
       "source_url": "https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections",
-      "notes": "The State Board of Elections voted unanimously on Nov. 24 to certify the general election; the two contests held for recounts did not include the Senate race. Official canvass figures were not retrieved, so the counts shown are DDHQ's.",
-      "updated": "2026-11-24T23:57Z",
-      "results_as_of": "2026-11-24T08:26-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/north-carolina-us-senate-general-election/results",
-      "results_source_name": "Decision Desk HQ",
-      "certify_by": "2026-11-24"
+      "notes": "The State Board of Elections voted unanimously on Nov. 24 to certify the general election; the two contests held for recounts did not include the Senate race. Official canvass figures were not retrieved, so the counts shown are final AP counts; percentages include a Green Party candidate below 1%.",
+      "updated": "2026-11-29T23:54Z",
+      "results_as_of": "2026-11-24T12:08-05:00",
+      "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/north-carolina",
+      "results_source_name": "Associated Press via Poliwave",
+      "certify_by": "2026-11-24",
+      "counted_pct": 100
     },
     "NE": {
       "seat_holder": "R000618",
@@ -1190,7 +1191,7 @@
           "incumbent": true,
           "bioguide": "G000608",
           "candidate_id": "S6SC04437",
-          "votes": 952013,
+          "votes": 952191,
           "pct": 46.8
         },
         {
@@ -1198,7 +1199,7 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6SC04239",
-          "votes": 1043744,
+          "votes": 1044001,
           "pct": 51.3
         },
         {
@@ -1206,7 +1207,7 @@
           "party": "LIB",
           "incumbent": false,
           "candidate_id": "S6SC04247",
-          "votes": 23597,
+          "votes": 23585,
           "pct": 1.2
         }
       ],
@@ -1214,9 +1215,9 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04",
       "source_url": "https://scvotes.gov/state-election-commission-certifies-2026-statewide-general-election/",
-      "notes": "Decision Desk HQ and CBS News also projected Andrews. The State Election Commission certified the statewide general election results on Nov. 11; vote figures shown are the latest unofficial counts pending retrieval of the certified tallies.",
-      "updated": "2026-11-14T00:04:28Z",
-      "results_as_of": "2026-11-06T18:19-05:00",
+      "notes": "Decision Desk HQ and CBS News also projected Andrews. The State Election Commission certified the statewide results on Nov. 11; figures shown are Decision Desk HQ's latest counts pending retrieval of the certified tallies.",
+      "updated": "2026-11-29T23:54Z",
+      "results_as_of": "2026-11-23T12:04-05:00",
       "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/south-carolina-us-senate-general-election",
       "results_source_name": "Decision Desk HQ"
     },
@@ -1247,8 +1248,8 @@
       "called_at": "2026-11-04T05:02Z",
       "source_url": "https://www.ckom.com/2026/11/03/republican-mike-rounds-wins-reelection-to-u-s-senate-from-south-dakota/",
       "notes": "The Secretary of State results site still labeled the general-election results unofficial on Nov. 20, and no general-election canvass certificate was found, so certification is not confirmed.",
-      "updated": "2026-11-20T23:55Z",
-      "results_as_of": "2026-11-20",
+      "updated": "2026-11-29T23:54Z",
+      "results_as_of": "2026-11-29",
       "results_source": "https://electionresults.sd.gov/resultsSW.aspx",
       "results_source_name": "South Dakota Secretary of State",
       "certify_by": "2026-11-10"
