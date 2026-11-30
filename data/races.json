@@ -88,15 +88,15 @@
     },
     "AR": {
       "seat_holder": "C001095",
-      "status": "called",
+      "status": "certified",
       "nominees": [
         {
           "name": "Tom Cotton",
           "party": "REP",
           "incumbent": true,
           "bioguide": "C001095",
-          "votes": 481594,
-          "pct": 54.2,
+          "votes": 481495,
+          "pct": 54.5,
           "candidate_id": "S4AR00103"
         },
         {
@@ -104,27 +104,28 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6AR00199",
-          "votes": 377129,
-          "pct": 42.4
+          "votes": 377108,
+          "pct": 42.7
         },
         {
           "name": "Jeff Wadlin",
           "party": "LIB",
           "incumbent": false,
           "candidate_id": "S6AR00223",
-          "votes": 30216,
-          "pct": 3.4
+          "votes": 25539,
+          "pct": 2.9
         }
       ],
       "winner": "Tom Cotton",
       "called_by": "Fox News",
       "called_at": "2026-11-04",
-      "source_url": "https://foxnews.com/elections/2026/midterm-results/senate",
-      "notes": "Exact call time not reported.",
-      "updated": "2026-11-19T23:55Z",
-      "results_as_of": "2026-11-19T16:30-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/arkansas-us-senate-general-election",
-      "results_source_name": "Decision Desk HQ"
+      "source_url": "https://governor.arkansas.gov/news_post/governor-sanders-declares-results-of-the-november-3rd-congressional-elections/",
+      "notes": "Exact call time not reported. The governor's proclamation, posted Nov. 30, declares the results certified by the Secretary of State and is sealed Nov. 24; figures shown are the certified totals.",
+      "updated": "2026-11-30T23:58Z",
+      "results_as_of": "2026-11-24",
+      "results_source": "https://governor.arkansas.gov/news_post/governor-sanders-declares-results-of-the-november-3rd-congressional-elections/",
+      "results_source_name": "Office of the Governor of Arkansas (proclamation of the Secretary of State's certified results)",
+      "counted_pct": 100
     },
     "CO": {
       "seat_holder": "H000273",
@@ -405,8 +406,8 @@
       "called_at": "2026-11-04",
       "source_url": "https://www.fox32chicago.com/news/stratton-wins-us-senate-race",
       "notes": "NBC News also projected Stratton. Exact call time not reported.",
-      "updated": "2026-11-26T23:56Z",
-      "results_as_of": "2026-11-26T18:53-05:00",
+      "updated": "2026-11-30T23:58Z",
+      "results_as_of": "2026-11-30T18:50-05:00",
       "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/illinois",
       "results_source_name": "Associated Press via Fox News",
       "counted_pct": 98.8
@@ -485,9 +486,9 @@
       "called_by": "Decision Desk HQ",
       "called_at": "2026-11-04",
       "source_url": "https://www.bloomberg.com/news/articles/2026-11-04/republican-barr-wins-kentucky-senate-race-ddhq-projects",
-      "notes": "Exact call time not reported. All 120 counties have reported; as of Nov. 25 the state still labels its results unofficial, and no general-election certification was found on elect.ky.gov.",
-      "updated": "2026-11-29T23:54Z",
-      "results_as_of": "2026-11-29",
+      "notes": "Exact call time not reported. All 120 counties have reported; as of Nov. 30 the state still labels its results unofficial, and no general-election certification was found on elect.ky.gov.",
+      "updated": "2026-11-30T23:58Z",
+      "results_as_of": "2026-11-30T18:43-05:00",
       "results_source": "https://vrsws.sos.ky.gov/liveresults?id=2",
       "results_source_name": "Kentucky State Board of Elections (unofficial results)",
       "certify_by": "2026-11-23"
@@ -818,11 +819,11 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T01:23Z",
       "source_url": "https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections",
-      "notes": "The State Board of Elections voted unanimously on Nov. 24 to certify the general election; the two contests held for recounts did not include the Senate race. Official canvass figures were not retrieved, so the counts shown are final AP counts; percentages include a Green Party candidate below 1%.",
-      "updated": "2026-11-29T23:54Z",
-      "results_as_of": "2026-11-24T12:08-05:00",
-      "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/north-carolina",
-      "results_source_name": "Associated Press via Poliwave",
+      "notes": "The State Board of Elections voted unanimously on Nov. 24 to certify the general election; the Senate race was not recounted. Percentages include a Green Party candidate below 1%.",
+      "updated": "2026-11-30T23:58Z",
+      "results_as_of": "2026-11-24",
+      "results_source": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf",
+      "results_source_name": "North Carolina State Board of Elections (state composite abstract)",
       "certify_by": "2026-11-24",
       "counted_pct": 100
     },
@@ -875,9 +876,9 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T08:27Z",
       "source_url": "https://www.kjct8.com/2026/11/04/republican-pete-ricketts-wins-reelection-us-senate-over-independent-challenger-nebraska/",
-      "notes": "No Democratic nominee. CBS News and NBC News also projected Ricketts; the state still labels its count unofficial, and the Board of State Canvassers meets Nov. 30 to certify results.",
-      "updated": "2026-11-26T23:56Z",
-      "results_as_of": "2026-11-26",
+      "notes": "No Democratic nominee. CBS News and NBC News also projected Ricketts. News reports say the Board of State Canvassers voted 4-1 on Nov. 30 to certify; the state results page still labeled the count unofficial, so the status is unchanged.",
+      "updated": "2026-11-30T23:58Z",
+      "results_as_of": "2026-11-30",
       "results_source": "https://electionresults.nebraska.gov/resultsSW.aspx?type=SW&map=CTY",
       "results_source_name": "Nebraska Secretary of State (unofficial results)",
       "certify_by": "2026-11-30",
@@ -916,9 +917,9 @@
       "called_by": "Decision Desk HQ",
       "called_at": "2026-11-04T01:00Z",
       "source_url": "https://x.com/DecisionDeskHQ/status/2117784016719954261",
-      "notes": "Figures are AP counts; state certification had not been reported as of Nov. 20.",
-      "updated": "2026-11-20T23:55Z",
-      "results_as_of": "2026-11-20T18:53-05:00",
+      "notes": "Figures are AP counts; state certification had not been reported as of Nov. 30, and no recount was requested in the Senate race.",
+      "updated": "2026-11-30T23:58Z",
+      "results_as_of": "2026-11-30T18:50-05:00",
       "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/new-hampshire",
       "results_source_name": "Associated Press via Fox News",
       "counted_pct": 99.0
@@ -1175,8 +1176,8 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T01:01Z",
       "source_url": "https://www.cjme.com/2026/11/03/democrat-john-reed-wins-reelection-to-u-s-senate-from-rhode-island/",
-      "notes": "",
-      "updated": "2026-11-15T23:55Z",
+      "notes": "Ballotpedia News reports the Board of Elections certified the results on Nov. 24; no official state page with certified figures was retrieved, so the status is unchanged.",
+      "updated": "2026-11-30T23:58Z",
       "results_as_of": "2026-11-10T19:04-05:00",
       "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/rhode-island-us-senate-general-election",
       "results_source_name": "Decision Desk HQ"
@@ -1247,9 +1248,9 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T05:02Z",
       "source_url": "https://www.ckom.com/2026/11/03/republican-mike-rounds-wins-reelection-to-u-s-senate-from-south-dakota/",
-      "notes": "The Secretary of State results site still labeled the general-election results unofficial on Nov. 20, and no general-election canvass certificate was found, so certification is not confirmed.",
-      "updated": "2026-11-29T23:54Z",
-      "results_as_of": "2026-11-29",
+      "notes": "The Secretary of State results site still labeled the general-election results unofficial on Nov. 30, and no general-election canvass certificate was found, so certification is not confirmed.",
+      "updated": "2026-11-30T23:58Z",
+      "results_as_of": "2026-11-30",
       "results_source": "https://electionresults.sd.gov/resultsSW.aspx",
       "results_source_name": "South Dakota Secretary of State",
       "certify_by": "2026-11-10"
@@ -1264,7 +1265,7 @@
           "incumbent": true,
           "bioguide": "H000601",
           "candidate_id": "S0TN00169",
-          "votes": 1138438,
+          "votes": 1138457,
           "pct": 55.1
         },
         {
@@ -1272,7 +1273,7 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S4TN00542",
-          "votes": 886988,
+          "votes": 886974,
           "pct": 42.9
         }
       ],
@@ -1280,11 +1281,12 @@
       "called_by": "NBC News",
       "called_at": "2026-11-04",
       "source_url": "https://www.wsmv.com/2026/11/04/hagerty-serve-second-us-senate-term-after-defeating-democrat-bradshaw/",
-      "notes": "Fox News and the Associated Press also projected Hagerty. Exact NBC call time not reported. County election commissions must certify results by November 23, after which the state certifies.",
-      "updated": "2026-11-19T23:55Z",
-      "results_as_of": "2026-11-17T14:47-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/tennessee-us-senate-general-election",
-      "results_source_name": "Decision Desk HQ"
+      "notes": "Fox News and the Associated Press also projected Hagerty. Exact NBC call time not reported. The state still labels its results final unofficial; percentages include eight minor candidates under 1% each.",
+      "updated": "2026-11-30T23:58Z",
+      "results_as_of": "2026-11-30T18:49-05:00",
+      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/tennessee",
+      "results_source_name": "Associated Press via Fox News",
+      "counted_pct": 99
     },
     "TX": {
       "seat_holder": "C001056",
@@ -1377,7 +1379,7 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6WV00188",
-          "votes": 173660,
+          "votes": 173656,
           "pct": 37.9
         },
         {
@@ -1393,11 +1395,12 @@
       "called_by": "NBC News",
       "called_at": "2026-11-04",
       "source_url": "https://www.wsaz.com/2026/11/04/us-sen-shelley-moore-capito-wins-reelection/",
-      "notes": "Decision Desk HQ also called it. Exact call time not reported. County canvasses began November 9.",
-      "updated": "2026-11-15T23:55Z",
-      "results_as_of": "2026-11-12T14:06-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/west-virginia-us-senate-general-election",
-      "results_source_name": "Decision Desk HQ"
+      "notes": "Decision Desk HQ also called it. Exact call time not reported. No state certification had been announced as of Nov. 30.",
+      "updated": "2026-11-30T23:58Z",
+      "results_as_of": "2026-11-30T18:50-05:00",
+      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/west-virginia",
+      "results_source_name": "Associated Press via Fox News",
+      "counted_pct": 99
     },
     "WY": {
       "seat_holder": "L000571",
