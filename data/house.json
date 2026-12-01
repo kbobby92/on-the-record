@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:33+00:00",
+ "updated": "2026-12-01T02:07+00:00",
  "source": "github.com/unitedstates/congress-legislators",
  "members": [
   {
@@ -20786,54 +20786,30 @@
    ]
   },
   {
-   "bioguide": "H001082",
+   "bioguide": "T000493",
    "fec": [
-    "H8OK01157",
-    "S6OK04247"
+    "H6OK01235"
    ],
    "name": "Kevin Hern",
-   "last": "Hern",
-   "first": "Kevin",
+   "last": "Tedford",
+   "first": "Mark",
    "nickname": null,
    "party": "Republican",
    "caucus": null,
    "state": "OK",
    "district": 1,
    "seat": "OK-1",
-   "serving_since": "2018-11-13",
+   "serving_since": "2026-11-30",
    "term_end": "2027-01-03",
    "next_election": 2026,
-   "website": "https://hern.house.gov",
+   "website": null,
    "contact_form": null,
    "phone": "202-225-2211",
    "office": "171 Cannon House Office Building Washington DC 20515-3601",
-   "x_handle": "repkevinhern",
-   "photo": "https://unitedstates.github.io/images/congress/225x275/H001082.jpg",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means",
-     "parent": null,
-     "title": null,
-     "rank": 10
-    }
-   ],
-   "subcommittees": [
-    {
-     "id": "HSWM02",
-     "name": "Health",
-     "parent": "House Committee on Ways and Means",
-     "title": null,
-     "rank": 5
-    },
-    {
-     "id": "HSWM05",
-     "name": "Tax",
-     "parent": "House Committee on Ways and Means",
-     "title": null,
-     "rank": 4
-    }
-   ]
+   "x_handle": null,
+   "photo": "https://unitedstates.github.io/images/congress/225x275/T000493.jpg",
+   "committees": [],
+   "subcommittees": []
   },
   {
    "bioguide": "B001317",
