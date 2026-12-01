@@ -276,8 +276,8 @@
       "called_at": "2026-11-04T00:18Z",
       "source_url": "https://x.com/DecisionDeskHQ/status/2117773436718137533",
       "notes": "CBS News also projected Ossoff. News reports and a post on the Secretary of State's official X account say the results were certified on Nov. 20 after a risk-limiting audit; no certification page on sos.ga.gov was found, so the status is unchanged.",
-      "updated": "2026-11-26T23:56Z",
-      "results_as_of": "2026-11-26T18:48-05:00",
+      "updated": "2026-12-01T23:59Z",
+      "results_as_of": "2026-12-01T18:50-05:00",
       "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/georgia",
       "results_source_name": "Associated Press via Fox News",
       "certify_by": "2026-11-20",
@@ -292,23 +292,23 @@
           "party": "REP",
           "incumbent": false,
           "candidate_id": "S6IA00314",
-          "votes": 631461,
-          "pct": 46.4
+          "votes": 631276,
+          "pct": 46.3
         },
         {
           "name": "Josh Turek",
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6IA00298",
-          "votes": 688694,
-          "pct": 50.6
+          "votes": 688613,
+          "pct": 50.5
         },
         {
           "name": "Thomas Laehn",
           "party": "LIB",
           "incumbent": false,
           "candidate_id": "S6IA00181",
-          "votes": 42142,
+          "votes": 41829,
           "pct": 3.1
         }
       ],
@@ -316,11 +316,11 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T04:35Z",
       "source_url": "https://www.ckom.com/2026/11/03/democrat-josh-turek-wins-election-to-u-s-senate-from-iowa/",
-      "notes": "News reports say the State Board of Canvass certified the results on Nov. 24; no official state certification page was found this run, so the status is unchanged.",
-      "updated": "2026-11-24T23:57Z",
-      "results_as_of": "2026-11-16T11:28-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/iowa-us-senate-general-election",
-      "results_source_name": "Decision Desk HQ",
+      "notes": "News reports say the State Board of Canvass certified the results on Nov. 24, and KCCI's report of the certified totals matches these counts; no official state certification page was found, so the status is unchanged.",
+      "updated": "2026-12-01T23:59Z",
+      "results_as_of": "2026-11-26T23:09-05:00",
+      "results_source": "https://www.poliwave.com/us/live/midterms-2026/iowa",
+      "results_source_name": "Iowa Secretary of State via Poliwave",
       "certify_by": "2026-11-30"
     },
     "ID": {
@@ -584,16 +584,16 @@
           "incumbent": true,
           "bioguide": "C001035",
           "candidate_id": "S6ME00159",
-          "votes": 332918,
-          "pct": 46.9
+          "votes": 338596,
+          "pct": 47.1
         },
         {
           "name": "Troy Jackson",
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6ME00464",
-          "votes": 376955,
-          "pct": 53.1
+          "votes": 379629,
+          "pct": 52.8
         }
       ],
       "winner": "Troy Jackson",
@@ -601,11 +601,11 @@
       "called_at": "2026-11-04T06:02Z",
       "source_url": "https://www.ckom.com/2026/11/04/democrat-troy-jackson-wins-election-to-u-s-senate-from-maine/",
       "notes": "Ranked-choice voting; Jackson won a first-round majority, so no further rounds. News reports say the Secretary of State certified the results on Nov. 23; an official state page with the certified figures was not found this run.",
-      "updated": "2026-11-24T00:30Z",
-      "results_as_of": "2026-11-17",
+      "updated": "2026-12-01T23:59Z",
+      "results_as_of": "2026-11-30T14:06-05:00",
       "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/maine",
       "results_source_name": "Associated Press via Poliwave",
-      "counted_pct": 97.4,
+      "counted_pct": 99.9,
       "certify_by": "2026-11-23"
     },
     "MI": {
@@ -1151,8 +1151,8 @@
           "party": "DEM",
           "incumbent": true,
           "bioguide": "R000122",
-          "votes": 240686,
-          "pct": 66.9,
+          "votes": 240707,
+          "pct": 66.8,
           "candidate_id": "S6RI00163"
         },
         {
@@ -1160,7 +1160,7 @@
           "party": "REP",
           "incumbent": false,
           "candidate_id": "S4RI00051",
-          "votes": 105453,
+          "votes": 105459,
           "pct": 29.3
         },
         {
@@ -1168,7 +1168,7 @@
           "party": "IND",
           "incumbent": false,
           "candidate_id": "S6RI00288",
-          "votes": 13562,
+          "votes": 13563,
           "pct": 3.8
         }
       ],
@@ -1177,10 +1177,11 @@
       "called_at": "2026-11-04T01:01Z",
       "source_url": "https://www.cjme.com/2026/11/03/democrat-john-reed-wins-reelection-to-u-s-senate-from-rhode-island/",
       "notes": "Ballotpedia News reports the Board of Elections certified the results on Nov. 24; no official state page with certified figures was retrieved, so the status is unchanged.",
-      "updated": "2026-11-30T23:58Z",
-      "results_as_of": "2026-11-10T19:04-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/rhode-island-us-senate-general-election",
-      "results_source_name": "Decision Desk HQ"
+      "updated": "2026-12-01T23:59Z",
+      "results_as_of": "2026-11-24T19:19-05:00",
+      "results_source": "https://www.poliwave.com/us/live/midterms-2026/rhode-island",
+      "results_source_name": "Rhode Island Board of Elections via Poliwave",
+      "counted_pct": 100
     },
     "SC": {
       "seat_holder": "G000608",
