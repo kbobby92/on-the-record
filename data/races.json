@@ -285,7 +285,7 @@
     },
     "IA": {
       "seat_holder": "E000295",
-      "status": "called",
+      "status": "certified",
       "nominees": [
         {
           "name": "Ashley Hinson",
@@ -315,12 +315,12 @@
       "winner": "Josh Turek",
       "called_by": "Associated Press",
       "called_at": "2026-11-04T04:35Z",
-      "source_url": "https://www.ckom.com/2026/11/03/democrat-josh-turek-wins-election-to-u-s-senate-from-iowa/",
-      "notes": "News reports say the State Board of Canvass certified the results on Nov. 24, and KCCI's report of the certified totals matches these counts; no official state certification page was found, so the status is unchanged.",
-      "updated": "2026-12-01T23:59Z",
-      "results_as_of": "2026-11-26T23:09-05:00",
-      "results_source": "https://www.poliwave.com/us/live/midterms-2026/iowa",
-      "results_source_name": "Iowa Secretary of State via Poliwave",
+      "source_url": "https://sos.iowa.gov/news-resources/iowa-state-board-canvassers-certifies-2026-midterm-election-results",
+      "notes": "The State Board of Canvassers certified the results on Nov. 24, per the Secretary of State. No state-hosted canvass summary was found, so the counts are the state figures as republished by Call the Map.",
+      "updated": "2026-12-03T00:05Z",
+      "results_as_of": "2026-12-01T17:29-05:00",
+      "results_source": "https://www.callthemap.com/results/senate/iowa",
+      "results_source_name": "Iowa Secretary of State via Call the Map",
       "certify_by": "2026-11-30"
     },
     "ID": {
@@ -446,8 +446,8 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T04:24Z",
       "source_url": "https://www.ckom.com/2026/11/03/democrat-adam-hamilton-wins-election-to-u-s-senate-from-kansas/",
-      "notes": "Decision Desk HQ and CNN also projected Hamilton. All 105 counties completed their canvasses and post-election audits as of Nov. 17; the Senate race was not among the close-race audits, and state certification by the State Board of Canvassers is still pending.",
-      "updated": "2026-11-28T23:54Z",
+      "notes": "Decision Desk HQ and CNN also projected Hamilton. News reports say the State Board of Canvassers certified the results on Dec. 1; the official vote-totals document could not yet be read.",
+      "updated": "2026-12-03T00:05Z",
       "results_as_of": "2026-11-24T19:06-05:00",
       "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/kansas",
       "results_source_name": "Associated Press via Poliwave (unofficial)",
@@ -567,9 +567,9 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T01:01Z",
       "source_url": "https://www.ckom.com/2026/11/03/democrat-edward-markey-wins-reelection-to-u-s-senate-from-massachusetts/",
-      "notes": "Joseph Tache was the Party for Socialism and Liberation nominee. Figures are from the state's election statistics database; statewide certification is scheduled for Dec. 1.",
-      "updated": "2026-11-24T23:57Z",
-      "results_as_of": "2026-11-20",
+      "notes": "Joseph Tache was the Party for Socialism and Liberation nominee. News reports say the Governor and Governor's Council certified the results on Dec. 1; no official state notice was found yet.",
+      "updated": "2026-12-03T00:05Z",
+      "results_as_of": "2026-12-02",
       "results_source": "https://electionstats.state.ma.us/elections/search/",
       "results_source_name": "Massachusetts Secretary of the Commonwealth (PD43+ election statistics)",
       "certify_by": "2026-12-01"
@@ -1008,7 +1008,7 @@
           "incumbent": true,
           "bioguide": "H001104",
           "candidate_id": "S6OH00304",
-          "votes": 2094366,
+          "votes": 2094784,
           "pct": 45.0
         },
         {
@@ -1016,7 +1016,7 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6OH00163",
-          "votes": 2334442,
+          "votes": 2336547,
           "pct": 50.2
         },
         {
@@ -1024,7 +1024,7 @@
           "party": "LIB",
           "incumbent": false,
           "candidate_id": "S6OH00429",
-          "votes": 129906,
+          "votes": 129928,
           "pct": 2.8
         },
         {
@@ -1032,7 +1032,7 @@
           "party": "IND",
           "incumbent": false,
           "candidate_id": "S6OH00395",
-          "votes": 95468,
+          "votes": 95483,
           "pct": 2.1
         }
       ],
@@ -1040,9 +1040,9 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T04:10Z",
       "source_url": "https://gvwire.com/2026/11/03/sherrod-brown-wins-ohio-senate-special-election-ap-says/",
-      "notes": "Special election; CBS News also projected Brown. Counties had to finish the official canvass by Nov. 24; statewide certification by the Secretary of State has not been confirmed.",
-      "updated": "2026-11-26T23:56Z",
-      "results_as_of": "2026-11-24T19:06-05:00",
+      "notes": "Special election; CBS News also projected Brown. Counties finished the official canvass by Nov. 24; statewide certification is reported to be set for Dec. 4.",
+      "updated": "2026-12-03T00:05Z",
+      "results_as_of": "2026-12-02T12:06-05:00",
       "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/ohio",
       "results_source_name": "Associated Press via Poliwave (unofficial)",
       "counted_pct": 99
@@ -1104,7 +1104,7 @@
           "incumbent": true,
           "bioguide": "M001176",
           "candidate_id": "S8OR00207",
-          "votes": 1150832,
+          "votes": 1151954,
           "pct": 58.1
         },
         {
@@ -1112,14 +1112,14 @@
           "party": "REP",
           "incumbent": false,
           "candidate_id": "S6OR05218",
-          "votes": 761775,
+          "votes": 762717,
           "pct": 38.5
         },
         {
           "name": "Chris Henry",
           "party": "GRE",
           "incumbent": false,
-          "votes": 44838,
+          "votes": 44946,
           "pct": 2.3
         },
         {
@@ -1127,7 +1127,7 @@
           "party": "LIB",
           "incumbent": false,
           "candidate_id": "S0OR00378",
-          "votes": 20306,
+          "votes": 20351,
           "pct": 1.0
         }
       ],
@@ -1136,8 +1136,8 @@
       "called_at": "2026-11-04T04:00Z",
       "source_url": "https://www.ckom.com/2026/11/03/democrat-jeff-merkley-wins-reelection-to-u-s-senate-from-oregon/",
       "notes": "Decision Desk HQ also projected Merkley. Percentages include write-ins; results remain unofficial until state certification, scheduled for Dec. 10.",
-      "updated": "2026-11-28T23:54Z",
-      "results_as_of": "2026-11-28T04:45-08:00",
+      "updated": "2026-12-03T00:05Z",
+      "results_as_of": "2026-12-02T05:45-08:00",
       "results_source": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
       "results_source_name": "Oregon Secretary of State (unofficial results)",
       "certify_by": "2026-12-10"
@@ -1297,7 +1297,7 @@
           "name": "Ken Paxton",
           "party": "REP",
           "incumbent": false,
-          "votes": 4250850,
+          "votes": 4249373,
           "pct": 43.0,
           "candidate_id": "S6TX00388"
         },
@@ -1306,7 +1306,7 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6TX00479",
-          "votes": 5447098,
+          "votes": 5444982,
           "pct": 55.1
         },
         {
@@ -1314,7 +1314,7 @@
           "party": "LIB",
           "incumbent": false,
           "candidate_id": "S4TX00888",
-          "votes": 190591,
+          "votes": 190237,
           "pct": 1.9
         }
       ],
@@ -1322,12 +1322,13 @@
       "called_by": "Decision Desk HQ",
       "called_at": "2026-11-04T03:14Z",
       "source_url": "https://x.com/DecisionDeskHQ/status/2117817837893104086",
-      "notes": "NBC News also projected Talarico.",
-      "updated": "2026-11-12T23:56:12Z",
-      "results_as_of": "2026-11-08T15:44-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/texas-us-senate-general-election",
-      "results_source_name": "Decision Desk HQ",
-      "certify_by": "2026-12-07"
+      "notes": "NBC News also projected Talarico. The state canvass is due by Dec. 7; the Secretary of State has been conducting a statewide audit of the Senate race.",
+      "updated": "2026-12-03T00:05Z",
+      "results_as_of": "2026-11-24T19:06-05:00",
+      "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/texas",
+      "results_source_name": "Texas Secretary of State via Poliwave",
+      "certify_by": "2026-12-07",
+      "counted_pct": 100
     },
     "VA": {
       "seat_holder": "W000805",
