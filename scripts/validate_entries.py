@@ -37,8 +37,12 @@ def check(kind, items, senators, seen):
         if e.get("id") in seen:
             errs.append(f"{where}: duplicate id")
         seen.add(e.get("id"))
-        if e.get("bioguide") and e["bioguide"] not in senators:
-            errs.append(f"{where}: unknown bioguide {e['bioguide']}")
+        if e.get("bioguide") and not re.match(r"^[A-Z]\d{6}$", e["bioguide"]):
+            errs.append(f"{where}: bioguide {e['bioguide']} is not a valid ID")
+        elif e.get("bioguide") and e["bioguide"] not in senators:
+            # Someone who has left Congress (resigned, appointed seat filled, lost re-election). Their record stays
+            # in the files; it just isn't shown on a current member's page. Not an error.
+            FORMER.setdefault(e["bioguide"], e.get("senator") or "")
         for k in ("source_url", "archive_url"):
             if e.get(k) and not URL.match(e[k]):
                 errs.append(f"{where}: {k} is not a URL")
@@ -66,9 +70,16 @@ def check(kind, items, senators, seen):
     return errs
 
 
+FORMER = {}
+
+
 def main():
     with open(os.path.join(ROOT, "data", "senators.json"), encoding="utf-8") as f:
         senators = {s["bioguide"] for s in json.load(f)["senators"]}
+    house = os.path.join(ROOT, "data", "house.json")
+    if os.path.exists(house):
+        with open(house, encoding="utf-8") as f:
+            senators |= {m["bioguide"] for m in json.load(f)["members"]}
     files = [os.path.join(ROOT, "data", "promises.json"), os.path.join(ROOT, "data", "statements.json")]
     files += sys.argv[1:]
     errs, seen, n = [], set(), 0
@@ -79,6 +90,8 @@ def main():
             if kind in data:
                 errs += [f"{os.path.basename(path)}: {x}" for x in check(kind, data[kind], senators, seen)]
                 n += len(data[kind])
+    for bio, name in sorted(FORMER.items()):
+        print(f"Note: {name or bio} ({bio}) is no longer in Congress; their entries are kept but not shown on a member page.")
     if errs:
         print("\n".join(errs))
         sys.exit(f"{len(errs)} problem(s) found")
