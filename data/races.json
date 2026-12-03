@@ -406,15 +406,16 @@
       "called_at": "2026-11-04",
       "source_url": "https://www.fox32chicago.com/news/stratton-wins-us-senate-race",
       "notes": "NBC News also projected Stratton. Exact call time not reported.",
-      "updated": "2026-11-30T23:58Z",
-      "results_as_of": "2026-11-30T18:50-05:00",
+      "updated": "2026-12-03T23:58Z",
+      "results_as_of": "2026-12-03",
       "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/illinois",
       "results_source_name": "Associated Press via Fox News",
-      "counted_pct": 98.8
+      "counted_pct": 98.8,
+      "certify_by": "2026-12-04"
     },
     "KS": {
       "seat_holder": "M001198",
-      "status": "called",
+      "status": "certified",
       "nominees": [
         {
           "name": "Roger Marshall",
@@ -445,9 +446,9 @@
       "winner": "Adam Hamilton",
       "called_by": "Associated Press",
       "called_at": "2026-11-04T04:24Z",
-      "source_url": "https://www.ckom.com/2026/11/03/democrat-adam-hamilton-wins-election-to-u-s-senate-from-kansas/",
-      "notes": "Decision Desk HQ and CNN also projected Hamilton. News reports say the State Board of Canvassers certified the results on Dec. 1; the official vote-totals document could not yet be read.",
-      "updated": "2026-12-03T00:05Z",
+      "source_url": "https://kssos.org/elections/election-results.html",
+      "notes": "Decision Desk HQ and CNN also projected Hamilton. The State Board of Canvassers certified the results on Dec. 1 and the Secretary of State has posted official results, which could not be read this run, so the counts shown are AP's.",
+      "updated": "2026-12-03T23:58Z",
       "results_as_of": "2026-11-24T19:06-05:00",
       "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/kansas",
       "results_source_name": "Associated Press via Poliwave (unofficial)",
@@ -519,11 +520,11 @@
       "called_at": "2026-11-04T05:31Z",
       "source_url": "https://www.ckom.com/2026/11/03/republican-julia-letlow-wins-election-to-u-s-senate-from-louisiana/",
       "notes": "Figures are unofficial pending the Secretary of State's official results.",
-      "updated": "2026-11-28T23:54Z",
-      "results_as_of": "2026-11-24T19:06-05:00",
-      "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/louisiana",
-      "results_source_name": "Associated Press via Poliwave (unofficial)",
-      "counted_pct": 99.9
+      "updated": "2026-12-03T23:58Z",
+      "results_as_of": "2026-12-03",
+      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana",
+      "results_source_name": "Associated Press via Fox News (unofficial)",
+      "counted_pct": 100
     },
     "MA": {
       "seat_holder": "M000133",
@@ -601,11 +602,11 @@
       "called_at": "2026-11-04T06:02Z",
       "source_url": "https://www.ckom.com/2026/11/04/democrat-troy-jackson-wins-election-to-u-s-senate-from-maine/",
       "notes": "Ranked-choice voting; Jackson won a first-round majority, so no further rounds. News reports say the Secretary of State certified the results on Nov. 23; an official state page with the certified figures was not found this run.",
-      "updated": "2026-12-01T23:59Z",
-      "results_as_of": "2026-11-30T14:06-05:00",
-      "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/maine",
-      "results_source_name": "Associated Press via Poliwave",
-      "counted_pct": 99.9,
+      "updated": "2026-12-03T23:58Z",
+      "results_as_of": "2026-12-03",
+      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/maine",
+      "results_source_name": "Associated Press via Fox News",
+      "counted_pct": 100,
       "certify_by": "2026-11-23"
     },
     "MI": {
@@ -829,7 +830,7 @@
     },
     "NE": {
       "seat_holder": "R000618",
-      "status": "called",
+      "status": "certified",
       "nominees": [
         {
           "name": "Pete Ricketts",
@@ -875,12 +876,12 @@
       "winner": "Pete Ricketts",
       "called_by": "Associated Press",
       "called_at": "2026-11-04T08:27Z",
-      "source_url": "https://www.kjct8.com/2026/11/04/republican-pete-ricketts-wins-reelection-us-senate-over-independent-challenger-nebraska/",
-      "notes": "No Democratic nominee. CBS News and NBC News also projected Ricketts. News reports say the Board of State Canvassers voted 4-1 on Nov. 30 to certify; the state results page still labeled the count unofficial, so the status is unchanged.",
-      "updated": "2026-11-30T23:58Z",
-      "results_as_of": "2026-11-30",
-      "results_source": "https://electionresults.nebraska.gov/resultsSW.aspx?type=SW&map=CTY",
-      "results_source_name": "Nebraska Secretary of State (unofficial results)",
+      "source_url": "https://electionresults.nebraska.gov/resultsSW.aspx",
+      "notes": "The Board of State Canvassers certified the results on Nov. 30; the Secretary of State's results page is now marked official.",
+      "updated": "2026-12-03T23:58Z",
+      "results_as_of": "2026-12-03",
+      "results_source": "https://electionresults.nebraska.gov/resultsSW.aspx",
+      "results_source_name": "Nebraska Secretary of State (official results)",
       "certify_by": "2026-11-30",
       "counted_pct": 100
     },
@@ -926,7 +927,7 @@
     },
     "NJ": {
       "seat_holder": "B001288",
-      "status": "called",
+      "status": "certified",
       "nominees": [
         {
           "name": "Cory Booker",
@@ -956,9 +957,9 @@
       "winner": "Cory Booker",
       "called_by": "Associated Press",
       "called_at": "2026-11-04T01:00Z",
-      "source_url": "https://www.cjme.com/2026/11/03/democrat-cory-booker-wins-reelection-to-u-s-senate-from-new-jersey/",
-      "notes": "ABC News also projected Booker. A Socialist Workers Party candidate was also on the ballot with under 1%.",
-      "updated": "2026-11-21T23:30Z",
+      "source_url": "https://nj.gov/state/elections/election-information-2026.shtml",
+      "notes": "The Board of State Canvassers met Dec. 2 to certify the results, and the Division of Elections has posted official Senate results; those figures could not be read this run, so the counts shown are DDHQ's. ABC News also projected Booker.",
+      "updated": "2026-12-03T23:58Z",
       "results_as_of": "2026-11-20T16:23-05:00",
       "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/new-jersey-us-senate-general-election",
       "results_source_name": "Decision Desk HQ",
@@ -1266,7 +1267,7 @@
           "incumbent": true,
           "bioguide": "H000601",
           "candidate_id": "S0TN00169",
-          "votes": 1138457,
+          "votes": 1138901,
           "pct": 55.1
         },
         {
@@ -1274,7 +1275,7 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S4TN00542",
-          "votes": 886974,
+          "votes": 887622,
           "pct": 42.9
         }
       ],
@@ -1283,11 +1284,11 @@
       "called_at": "2026-11-04",
       "source_url": "https://www.wsmv.com/2026/11/04/hagerty-serve-second-us-senate-term-after-defeating-democrat-bradshaw/",
       "notes": "Fox News and the Associated Press also projected Hagerty. Exact NBC call time not reported. The state still labels its results final unofficial; percentages include eight minor candidates under 1% each.",
-      "updated": "2026-11-30T23:58Z",
-      "results_as_of": "2026-11-30T18:49-05:00",
+      "updated": "2026-12-03T23:58Z",
+      "results_as_of": "2026-12-03",
       "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/tennessee",
       "results_source_name": "Associated Press via Fox News",
-      "counted_pct": 99
+      "counted_pct": 100
     },
     "TX": {
       "seat_holder": "C001056",
