@@ -10074,78 +10074,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 316931.16
+    "total": 339356.92
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 37500.35
+    "total": 50500.35
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 147583.33
+    "total": 156583.33
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 117550.0
+    "total": 141300.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 287650.0
+    "total": 335621.43
    }
   ],
   "states": [
    {
     "state": "CO",
-    "total": 328818.02
+    "total": 393152.78
    },
    {
     "state": "NY",
-    "total": 82750.0
+    "total": 104200.0
    },
    {
     "state": "CA",
-    "total": 50205.0
+    "total": 51350.0
    },
    {
     "state": "DC",
-    "total": 29535.0
+    "total": 33285.0
    },
    {
     "state": "FL",
-    "total": 29100.0
+    "total": 29240.0
    },
    {
     "state": "MD",
-    "total": 20725.0
+    "total": 20774.0
    },
    {
     "state": "TX",
-    "total": 16500.0
-   },
-   {
-    "state": "VA",
-    "total": 8331.35
+    "total": 16675.0
    },
    {
     "state": "WA",
-    "total": 8000.0
+    "total": 13500.0
    },
    {
-    "state": "IL",
-    "total": 6425.0
+    "state": "VA",
+    "total": 10984.35
+   },
+   {
+    "state": "NM",
+    "total": 8200.0
    }
   ],
   "in_state": {
-   "total": 328818.02,
-   "itemized": 656865.2,
-   "pct": 50.1
+   "total": 393152.78,
+   "itemized": 773012.39,
+   "pct": 50.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T00:17+00:00"
+  "details_fetched": "2026-12-03T17:11+00:00"
  },
  "E000300": {
   "candidate_id": "H4CO08034",
@@ -10197,78 +10197,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 1447894.7
+    "total": 1643201.75
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 147367.76
+    "total": 225702.28
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 271125.02
+    "total": 352828.22
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 589700.14
+    "total": 698150.61
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 2243087.86
+    "total": 2601161.23
    }
   ],
   "states": [
    {
     "state": "CO",
-    "total": 883629.3
+    "total": 1195408.8
    },
    {
     "state": "TX",
-    "total": 697563.35
+    "total": 760812.64
    },
    {
     "state": "FL",
-    "total": 449535.87
+    "total": 497227.65
    },
    {
     "state": "CA",
-    "total": 217885.95
+    "total": 278979.13
    },
    {
     "state": "NY",
-    "total": 171849.69
-   },
-   {
-    "state": "LA",
-    "total": 104493.52
+    "total": 200898.86
    },
    {
     "state": "IL",
-    "total": 85803.58
+    "total": 112755.65
+   },
+   {
+    "state": "LA",
+    "total": 109154.18
    },
    {
     "state": "VA",
-    "total": 70342.66
+    "total": 85983.0
+   },
+   {
+    "state": "MI",
+    "total": 70287.93
    },
    {
     "state": "MN",
-    "total": 59304.49
-   },
-   {
-    "state": "TN",
-    "total": 56482.24
+    "total": 67204.2
    }
   ],
   "in_state": {
-   "total": 883629.3,
-   "itemized": 3437498.06,
-   "pct": 25.7
+   "total": 1195408.8,
+   "itemized": 4259366.67,
+   "pct": 28.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:44+00:00"
+  "details_fetched": "2026-12-03T17:11+00:00"
  },
  "L000557": {
   "candidate_id": "H8CT01046",
@@ -10325,78 +10325,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 166246.77
+    "total": 169222.77
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 60530.0
+    "total": 69446.55
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 129650.0
+    "total": 148605.05
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 333900.0
+    "total": 377300.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 798716.62
+    "total": 853216.62
    }
   ],
   "states": [
    {
     "state": "CT",
-    "total": 771957.5
+    "total": 826429.1
    },
    {
     "state": "NY",
-    "total": 128833.32
+    "total": 134733.32
    },
    {
     "state": "CA",
-    "total": 88950.0
-   },
-   {
-    "state": "MA",
-    "total": 72550.0
+    "total": 112750.0
    },
    {
     "state": "DC",
-    "total": 70250.0
+    "total": 74250.0
+   },
+   {
+    "state": "MA",
+    "total": 73400.0
    },
    {
     "state": "FL",
-    "total": 47968.33
+    "total": 55595.33
    },
    {
     "state": "MD",
-    "total": 33500.0
+    "total": 39310.0
    },
    {
     "state": "VA",
-    "total": 26643.0
-   },
-   {
-    "state": "NJ",
-    "total": 18299.99
+    "total": 29143.0
    },
    {
     "state": "TX",
-    "total": 13250.0
+    "total": 21500.0
+   },
+   {
+    "state": "NJ",
+    "total": 20049.99
    }
   ],
   "in_state": {
-   "total": 771957.5,
-   "itemized": 1345097.13,
-   "pct": 57.4
+   "total": 826429.1,
+   "itemized": 1473844.73,
+   "pct": 56.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:44+00:00"
+  "details_fetched": "2026-12-03T17:11+00:00"
  },
  "C001069": {
   "candidate_id": "H2CT02112",
@@ -10529,7 +10529,7 @@
    "pct": 73.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:11+00:00"
  },
  "D000216": {
   "candidate_id": "H0CT03072",
@@ -10591,7 +10591,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 116392.73
+    "total": 121583.23
    },
    {
     "size": 200,
@@ -10662,7 +10662,7 @@
    "pct": 43.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:11+00:00"
  },
  "H001047": {
   "candidate_id": "H8CT04172",
@@ -10714,78 +10714,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 75770.56
+    "total": 81038.56
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 21050.0
+    "total": 24800.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 31005.0
+    "total": 37755.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 74000.0
+    "total": 85500.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 222700.0
+    "total": 298000.0
    }
   ],
   "states": [
    {
     "state": "CT",
-    "total": 205235.0
+    "total": 238953.0
    },
    {
     "state": "NY",
-    "total": 60300.0
+    "total": 74350.0
    },
    {
     "state": "CA",
-    "total": 34750.0
-   },
-   {
-    "state": "VA",
-    "total": 15000.0
+    "total": 45250.0
    },
    {
     "state": "DC",
-    "total": 13005.0
+    "total": 20005.0
+   },
+   {
+    "state": "VA",
+    "total": 18500.0
    },
    {
     "state": "MD",
-    "total": 11500.0
+    "total": 12500.0
+   },
+   {
+    "state": "TX",
+    "total": 10750.0
+   },
+   {
+    "state": "FL",
+    "total": 9850.0
+   },
+   {
+    "state": "NJ",
+    "total": 8500.0
    },
    {
     "state": "TN",
     "total": 8000.0
-   },
-   {
-    "state": "FL",
-    "total": 6550.0
-   },
-   {
-    "state": "IL",
-    "total": 3750.0
-   },
-   {
-    "state": "PR",
-    "total": 3000.0
    }
   ],
   "in_state": {
-   "total": 205235.0,
-   "itemized": 372815.0,
-   "pct": 55.1
+   "total": 238953.0,
+   "itemized": 475383.0,
+   "pct": 50.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:11+00:00"
  },
  "H001081": {
   "candidate_id": "H8CT05245",
@@ -10847,78 +10847,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 247011.14
+    "total": 265592.46
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 56159.61
+    "total": 75904.34
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 57113.71
+    "total": 94747.04
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 93142.08
+    "total": 123188.66
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 281182.46
+    "total": 333690.79
    }
   ],
   "states": [
    {
-    "state": "CA",
-    "total": 127607.03
+    "state": "CT",
+    "total": 207608.0
    },
    {
-    "state": "CT",
-    "total": 124984.0
+    "state": "CA",
+    "total": 147382.78
    },
    {
     "state": "NY",
-    "total": 74619.35
+    "total": 96322.68
    },
    {
     "state": "MA",
-    "total": 57227.64
+    "total": 60833.51
    },
    {
     "state": "TX",
-    "total": 28416.68
+    "total": 33693.95
    },
    {
     "state": "MD",
-    "total": 14500.0
-   },
-   {
-    "state": "NJ",
-    "total": 13000.0
-   },
-   {
-    "state": "FL",
-    "total": 11492.72
-   },
-   {
-    "state": "IL",
-    "total": 10330.0
+    "total": 17681.84
    },
    {
     "state": "DC",
-    "total": 8877.28
+    "total": 16626.84
+   },
+   {
+    "state": "FL",
+    "total": 13442.72
+   },
+   {
+    "state": "NJ",
+    "total": 13235.0
+   },
+   {
+    "state": "IL",
+    "total": 13115.71
    }
   ],
   "in_state": {
-   "total": 124984.0,
-   "itemized": 541416.39,
-   "pct": 23.1
+   "total": 207608.0,
+   "itemized": 699930.68,
+   "pct": 29.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:11+00:00"
  },
  "M001238": {
   "candidate_id": "H4DE00045",
@@ -10980,78 +10980,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 1783239.63
+    "total": 1825608.33
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 252481.58
+    "total": 269751.58
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 339592.99
+    "total": 369107.99
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 505407.92
+    "total": 540257.92
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 1824267.0
+    "total": 1879319.0
    }
   ],
   "states": [
    {
     "state": "DE",
-    "total": 775253.99
+    "total": 841015.05
    },
    {
     "state": "NY",
-    "total": 600508.43
+    "total": 613274.25
    },
    {
     "state": "CA",
-    "total": 569390.42
+    "total": 589796.64
    },
    {
     "state": "DC",
-    "total": 173189.24
+    "total": 179429.24
    },
    {
     "state": "MA",
-    "total": 165466.29
+    "total": 175799.82
    },
    {
     "state": "PA",
-    "total": 102356.77
+    "total": 111807.55
    },
    {
     "state": "MN",
-    "total": 101952.0
+    "total": 102341.0
    },
    {
     "state": "IL",
-    "total": 90566.25
+    "total": 94481.5
    },
    {
     "state": "MD",
-    "total": 77589.01
+    "total": 86134.51
    },
    {
     "state": "FL",
-    "total": 74102.95
+    "total": 77968.47
    }
   ],
   "in_state": {
-   "total": 775253.99,
-   "itemized": 3257478.9,
-   "pct": 23.8
+   "total": 841015.05,
+   "itemized": 3436534.6,
+   "pct": 24.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:11+00:00"
  },
  "P000622": {
   "candidate_id": "H6FL01390",
@@ -11174,7 +11174,7 @@
    "pct": 79.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:11+00:00"
  },
  "D000628": {
   "candidate_id": "H6FL02208",
@@ -11307,7 +11307,7 @@
    "pct": 56.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "C001039": {
   "candidate_id": "H0FL03175",
@@ -11359,78 +11359,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 557919.75
+    "total": 576955.67
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 52472.36
+    "total": 62907.31
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 57341.02
+    "total": 60841.02
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 167222.04
+    "total": 194347.04
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 587948.57
+    "total": 608948.57
    }
   ],
   "states": [
    {
     "state": "FL",
-    "total": 528043.27
+    "total": 577072.79
    },
    {
     "state": "TX",
-    "total": 63694.22
+    "total": 66932.47
    },
    {
     "state": "CA",
-    "total": 51117.55
+    "total": 52139.3
    },
    {
     "state": "IL",
-    "total": 45456.0
+    "total": 46734.8
    },
    {
     "state": "MD",
-    "total": 36978.0
+    "total": 37868.0
    },
    {
     "state": "VA",
-    "total": 34759.5
+    "total": 35384.5
    },
    {
     "state": "KS",
-    "total": 34530.0
+    "total": 34650.0
    },
    {
     "state": "DC",
-    "total": 18600.0
-   },
-   {
-    "state": "WY",
-    "total": 14970.0
+    "total": 20100.0
    },
    {
     "state": "NY",
-    "total": 14921.27
+    "total": 18663.77
+   },
+   {
+    "state": "WY",
+    "total": 15020.0
    }
   ],
   "in_state": {
-   "total": 528043.27,
-   "itemized": 944657.42,
-   "pct": 55.9
+   "total": 577072.79,
+   "itemized": 1025753.29,
+   "pct": 56.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "B001314": {
   "candidate_id": "H2FL04211",
@@ -11492,78 +11492,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 10376.11
+    "total": 11021.37
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 25113.2
+    "total": 27363.2
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 128270.51
+    "total": 194720.51
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 271606.52
+    "total": 306106.52
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 564400.0
+    "total": 614400.0
    }
   ],
   "states": [
    {
     "state": "FL",
-    "total": 679905.83
+    "total": 777751.09
    },
    {
     "state": "VA",
-    "total": 65500.0
+    "total": 76000.0
    },
    {
     "state": "DC",
-    "total": 45250.0
-   },
-   {
-    "state": "GA",
-    "total": 27500.0
-   },
-   {
-    "state": "NY",
-    "total": 26000.0
+    "total": 47750.0
    },
    {
     "state": "TX",
-    "total": 26000.0
+    "total": 33500.0
    },
    {
-    "state": "NV",
-    "total": 17501.0
+    "state": "GA",
+    "total": 31500.0
    },
    {
-    "state": "UT",
-    "total": 15400.0
+    "state": "NY",
+    "total": 31000.0
    },
    {
     "state": "CA",
-    "total": 13500.0
+    "total": 20000.0
    },
    {
-    "state": "MD",
-    "total": 12975.0
+    "state": "NV",
+    "total": 18001.0
+   },
+   {
+    "state": "UT",
+    "total": 16400.0
+   },
+   {
+    "state": "NC",
+    "total": 14000.0
    }
   ],
   "in_state": {
-   "total": 679905.83,
-   "itemized": 991393.83,
-   "pct": 68.6
+   "total": 777751.09,
+   "itemized": 1145239.09,
+   "pct": 67.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "R000609": {
   "candidate_id": "H6FL04105",
@@ -11625,7 +11625,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 1688.52
+    "total": 1958.52
    },
    {
     "size": 200,
@@ -11696,7 +11696,7 @@
    "pct": 52.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "F000484": {
   "candidate_id": "H6FL06258",
@@ -11738,45 +11738,49 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 642804.14
+    "total": 648355.71
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 75991.07
+    "total": 81720.12
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 225811.25
+    "total": 253405.84
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 453706.16
+    "total": 517212.73
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 1483608.87
+    "total": 1637217.63
    }
   ],
   "states": [
    {
     "state": "FL",
-    "total": 1381004.94
+    "total": 1550338.15
    },
    {
     "state": "NY",
-    "total": 287292.95
+    "total": 325117.23
    },
    {
     "state": "CA",
-    "total": 73837.08
+    "total": 86990.31
    },
    {
     "state": "TX",
-    "total": 53773.03
+    "total": 65569.36
+   },
+   {
+    "state": "VA",
+    "total": 46894.72
    },
    {
     "state": "KS",
@@ -11784,32 +11788,28 @@
    },
    {
     "state": "NJ",
-    "total": 42702.54
-   },
-   {
-    "state": "VA",
-    "total": 42363.48
+    "total": 42956.64
    },
    {
     "state": "MD",
-    "total": 37264.85
+    "total": 38330.87
    },
    {
     "state": "PA",
-    "total": 31396.44
+    "total": 32474.53
    },
    {
     "state": "AZ",
-    "total": 27602.76
+    "total": 29364.29
    }
   ],
   "in_state": {
-   "total": 1381004.94,
-   "itemized": 2288994.53,
-   "pct": 60.3
+   "total": 1550338.15,
+   "itemized": 2544985.07,
+   "pct": 60.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "M001216": {
   "candidate_id": "H2FL07156",
@@ -11866,12 +11866,12 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 577955.92
+    "total": 580773.25
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 37405.61
+    "total": 37643.11
    },
    {
     "size": 500,
@@ -11892,11 +11892,11 @@
   "states": [
    {
     "state": "FL",
-    "total": 173980.58
+    "total": 174325.89
    },
    {
     "state": "TX",
-    "total": 30464.81
+    "total": 30576.2
    },
    {
     "state": "VA",
@@ -11904,11 +11904,11 @@
    },
    {
     "state": "CA",
-    "total": 24034.53
+    "total": 24457.17
    },
    {
     "state": "MI",
-    "total": 20322.47
+    "total": 20494.72
    },
    {
     "state": "DC",
@@ -11920,24 +11920,24 @@
    },
    {
     "state": "NY",
-    "total": 11696.01
+    "total": 11805.74
    },
    {
     "state": "OH",
-    "total": 7848.7
+    "total": 7945.13
    },
    {
     "state": "PA",
-    "total": 6420.86
+    "total": 6444.61
    }
   ],
   "in_state": {
-   "total": 173980.58,
-   "itemized": 392643.01,
-   "pct": 44.3
+   "total": 174325.89,
+   "itemized": 395697.84,
+   "pct": 44.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "H001099": {
   "candidate_id": "H4FL08168",
@@ -11994,33 +11994,33 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 56819.13
+    "total": 57883.96
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 14444.62
+    "total": 15963.07
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 62027.21
+    "total": 67527.21
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 254307.35
+    "total": 269389.39
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 749638.06
+    "total": 781127.72
    }
   ],
   "states": [
    {
     "state": "FL",
-    "total": 790227.76
+    "total": 838254.62
    },
    {
     "state": "NY",
@@ -12028,7 +12028,7 @@
    },
    {
     "state": "VA",
-    "total": 38255.09
+    "total": 38755.09
    },
    {
     "state": "DC",
@@ -12055,17 +12055,17 @@
     "total": 10288.48
    },
    {
-    "state": "MD",
-    "total": 9530.75
+    "state": "CA",
+    "total": 9549.72
    }
   ],
   "in_state": {
-   "total": 790227.76,
-   "itemized": 1094838.3,
-   "pct": 72.2
+   "total": 838254.62,
+   "itemized": 1149493.28,
+   "pct": 72.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "S001200": {
   "candidate_id": "H6FL09179",
@@ -12127,78 +12127,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 92129.87
+    "total": 99364.9
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 16860.0
+    "total": 40196.67
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 95488.5
+    "total": 159219.09
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 165750.0
+    "total": 282035.71
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 468990.84
+    "total": 875418.62
    }
   ],
   "states": [
    {
     "state": "FL",
-    "total": 240539.0
-   },
-   {
-    "state": "NY",
-    "total": 87230.0
+    "total": 462409.25
    },
    {
     "state": "CA",
-    "total": 85300.0
+    "total": 223500.01
+   },
+   {
+    "state": "NY",
+    "total": 175990.0
    },
    {
     "state": "MA",
-    "total": 72500.0
+    "total": 113134.87
    },
    {
     "state": "TX",
-    "total": 59715.0
+    "total": 74965.0
    },
    {
     "state": "DC",
-    "total": 46525.56
-   },
-   {
-    "state": "OK",
-    "total": 21000.0
+    "total": 59875.56
    },
    {
     "state": "MD",
-    "total": 19333.34
+    "total": 39083.34
    },
    {
     "state": "PR",
-    "total": 18500.0
+    "total": 25527.08
    },
    {
-    "state": "ME",
-    "total": 14250.0
+    "state": "OK",
+    "total": 22000.0
+   },
+   {
+    "state": "VA",
+    "total": 18250.0
    }
   ],
   "in_state": {
-   "total": 240539.0,
-   "itemized": 751452.9,
-   "pct": 32.0
+   "total": 462409.25,
+   "itemized": 1368468.68,
+   "pct": 33.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "F000476": {
   "candidate_id": "H2FL10259",
@@ -12326,7 +12326,7 @@
    "pct": 41.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "W000806": {
   "candidate_id": "H0FL08208",
@@ -12454,7 +12454,7 @@
    "pct": 84.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "B001257": {
   "candidate_id": "H6FL09070",
@@ -12511,78 +12511,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 12142.86
+    "total": 12332.11
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 20605.3
+    "total": 24055.3
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 75441.02
+    "total": 88541.02
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 192536.52
+    "total": 237400.32
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 428079.5
+    "total": 629079.5
    }
   ],
   "states": [
    {
     "state": "FL",
-    "total": 370530.3
+    "total": 532625.3
    },
    {
     "state": "NY",
-    "total": 65629.5
+    "total": 107874.82
    },
    {
     "state": "CA",
-    "total": 65500.0
+    "total": 82000.0
    },
    {
     "state": "VA",
-    "total": 52182.03
+    "total": 56870.51
    },
    {
     "state": "DC",
-    "total": 26800.0
-   },
-   {
-    "state": "TX",
-    "total": 25597.0
+    "total": 29800.0
    },
    {
     "state": "MD",
-    "total": 21270.51
+    "total": 25770.51
+   },
+   {
+    "state": "TX",
+    "total": 25671.25
    },
    {
     "state": "MA",
-    "total": 13800.0
+    "total": 17550.0
+   },
+   {
+    "state": "TN",
+    "total": 13000.0
    },
    {
     "state": "IN",
     "total": 11500.0
-   },
-   {
-    "state": "IL",
-    "total": 10250.0
    }
   ],
   "in_state": {
-   "total": 370530.3,
-   "itemized": 718059.34,
-   "pct": 51.6
+   "total": 532625.3,
+   "itemized": 980662.39,
+   "pct": 54.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "L000596": {
   "candidate_id": "H0FL13158",
@@ -12700,7 +12700,7 @@
    "pct": 46.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "C001066": {
   "candidate_id": "H6FL11126",
@@ -12828,7 +12828,7 @@
    "pct": 53.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "L000597": {
   "candidate_id": "H2FL15241",
@@ -12880,78 +12880,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 7442.18
+    "total": 7940.18
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 6417.07
+    "total": 9177.07
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 99665.63
+    "total": 108665.63
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 262385.22
+    "total": 289885.22
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 1279816.92
+    "total": 1446816.92
    }
   ],
   "states": [
    {
     "state": "FL",
-    "total": 1193597.23
-   },
-   {
-    "state": "TX",
-    "total": 66561.09
+    "total": 1354157.23
    },
    {
     "state": "VA",
-    "total": 65054.89
+    "total": 75304.89
+   },
+   {
+    "state": "TX",
+    "total": 69561.09
    },
    {
     "state": "NY",
     "total": 55950.76
    },
    {
+    "state": "CA",
+    "total": 50441.74
+   },
+   {
     "state": "IL",
     "total": 42315.06
    },
    {
-    "state": "CA",
-    "total": 39892.24
+    "state": "DC",
+    "total": 37000.0
    },
    {
-    "state": "DC",
-    "total": 33500.0
+    "state": "MD",
+    "total": 24250.0
    },
    {
     "state": "MN",
     "total": 22742.04
    },
    {
-    "state": "MD",
-    "total": 20750.0
-   },
-   {
     "state": "NC",
-    "total": 14500.0
+    "total": 19500.0
    }
   ],
   "in_state": {
-   "total": 1193597.23,
-   "itemized": 1651106.61,
-   "pct": 72.3
+   "total": 1354157.23,
+   "itemized": 1857864.61,
+   "pct": 72.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:45+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "B001260": {
   "candidate_id": "H6FL13148",
@@ -13079,7 +13079,7 @@
    "pct": 66.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:12+00:00"
  },
  "S001214": {
   "candidate_id": "H8FL17053",
@@ -13207,7 +13207,7 @@
    "pct": 78.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:13+00:00"
  },
  "F000472": {
   "candidate_id": "H0FL15104",
@@ -13264,40 +13264,40 @@
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 8275.0
+    "total": 9025.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 18450.0
+    "total": 23950.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 130836.0
+    "total": 160336.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 271200.0
+    "total": 287700.0
    }
   ],
   "states": [
    {
     "state": "FL",
-    "total": 284586.0
+    "total": 322836.0
    },
    {
     "state": "VA",
-    "total": 50250.0
+    "total": 57250.0
+   },
+   {
+    "state": "CA",
+    "total": 30750.0
    },
    {
     "state": "DC",
     "total": 24000.0
-   },
-   {
-    "state": "CA",
-    "total": 23750.0
    },
    {
     "state": "MD",
@@ -13325,12 +13325,12 @@
    }
   ],
   "in_state": {
-   "total": 284586.0,
-   "itemized": 431136.0,
-   "pct": 66.0
+   "total": 322836.0,
+   "itemized": 483386.0,
+   "pct": 66.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:13+00:00"
  },
  "D000032": {
   "candidate_id": "H2FL14186",
@@ -13576,7 +13576,7 @@
    "pct": 41.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:13+00:00"
  },
  "F000462": {
   "candidate_id": "H2FL14053",
@@ -13628,7 +13628,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 700514.29
+    "total": 745019.68
    },
    {
     "size": 200,
@@ -13699,7 +13699,7 @@
    "pct": 60.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:13+00:00"
  },
  "M001217": {
   "candidate_id": "H2FL22171",
@@ -13756,78 +13756,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 841712.37
+    "total": 879050.61
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 53667.77
+    "total": 97602.29
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 226738.12
+    "total": 301068.73
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 429170.54
+    "total": 774563.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 1110225.84
+    "total": 2222888.1
    }
   ],
   "states": [
    {
     "state": "FL",
-    "total": 771117.78
+    "total": 1215910.01
    },
    {
     "state": "NY",
-    "total": 232648.47
+    "total": 642478.77
    },
    {
     "state": "CA",
-    "total": 182016.89
+    "total": 412581.94
    },
    {
     "state": "MA",
-    "total": 120102.85
-   },
-   {
-    "state": "TX",
-    "total": 76750.71
+    "total": 179965.93
    },
    {
     "state": "MD",
-    "total": 64547.17
+    "total": 128850.77
+   },
+   {
+    "state": "TX",
+    "total": 121990.71
+   },
+   {
+    "state": "PA",
+    "total": 82499.83
    },
    {
     "state": "NJ",
-    "total": 53443.0
+    "total": 79734.5
    },
    {
-    "state": "CO",
-    "total": 45644.0
+    "state": "CT",
+    "total": 75905.17
    },
    {
-    "state": "DC",
-    "total": 40850.0
-   },
-   {
-    "state": "OR",
-    "total": 37135.0
+    "state": "IL",
+    "total": 65592.58
    }
   ],
   "in_state": {
-   "total": 771117.78,
-   "itemized": 1935371.53,
-   "pct": 39.8
+   "total": 1215910.01,
+   "itemized": 3549029.62,
+   "pct": 34.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:13+00:00"
  },
  "W000808": {
   "candidate_id": "H0FL17068",
@@ -13889,7 +13889,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 6754.53
+    "total": 6904.53
    },
    {
     "size": 200,
@@ -13931,7 +13931,7 @@
    },
    {
     "state": "MA",
-    "total": 900.0
+    "total": 1050.0
    },
    {
     "state": "OH",
@@ -13948,11 +13948,11 @@
   ],
   "in_state": {
    "total": 18780.0,
-   "itemized": 27957.18,
-   "pct": 67.2
+   "itemized": 28107.18,
+   "pct": 66.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:13+00:00"
  },
  "W000797": {
   "candidate_id": "H4FL20023",
@@ -13994,78 +13994,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 140115.9
+    "total": 145839.9
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 43589.21
+    "total": 49854.21
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 204747.0
+    "total": 217647.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 660698.21
+    "total": 692198.21
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 1481748.0
+    "total": 1598748.0
    }
   ],
   "states": [
    {
     "state": "FL",
-    "total": 1310534.5
+    "total": 1388081.5
    },
    {
     "state": "NY",
-    "total": 248810.0
+    "total": 253560.0
    },
    {
     "state": "CA",
-    "total": 224861.0
+    "total": 252681.0
    },
    {
     "state": "MD",
-    "total": 122380.0
+    "total": 124242.0
    },
    {
     "state": "MA",
-    "total": 98800.0
+    "total": 103800.0
    },
    {
     "state": "DC",
-    "total": 71300.0
+    "total": 79300.0
    },
    {
     "state": "PA",
     "total": 43760.0
    },
    {
-    "state": "NJ",
-    "total": 37815.0
-   },
-   {
-    "state": "NC",
-    "total": 36000.0
-   },
-   {
     "state": "VA",
-    "total": 32700.0
+    "total": 41550.0
+   },
+   {
+    "state": "NJ",
+    "total": 38080.0
+   },
+   {
+    "state": "GA",
+    "total": 37800.0
    }
   ],
   "in_state": {
-   "total": 1310534.5,
-   "itemized": 2416890.92,
-   "pct": 54.2
+   "total": 1388081.5,
+   "itemized": 2590279.92,
+   "pct": 53.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:13+00:00"
  },
  "D000600": {
   "candidate_id": "H2FL25018",
@@ -14183,7 +14183,7 @@
    "pct": 36.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "S000168": {
   "candidate_id": "H8FL27185",
@@ -14235,78 +14235,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 29392.52
+    "total": 32311.25
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 13581.97
+    "total": 15081.97
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 55433.77
+    "total": 72535.42
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 239663.14
+    "total": 295820.58
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 1279183.92
+    "total": 1499705.97
    }
   ],
   "states": [
    {
     "state": "FL",
-    "total": 1324812.24
+    "total": 1570245.89
    },
    {
     "state": "TX",
-    "total": 61665.73
+    "total": 68327.23
    },
    {
     "state": "NY",
-    "total": 49626.35
+    "total": 63951.35
    },
    {
     "state": "VA",
-    "total": 32670.78
+    "total": 33703.84
    },
    {
     "state": "IL",
-    "total": 22000.0
+    "total": 23000.0
    },
    {
     "state": "CA",
-    "total": 20812.25
+    "total": 22422.25
+   },
+   {
+    "state": "MD",
+    "total": 11071.91
    },
    {
     "state": "NC",
     "total": 10500.0
    },
    {
-    "state": "MD",
-    "total": 9571.91
+    "state": "TN",
+    "total": 10099.17
    },
    {
     "state": "DC",
-    "total": 9000.0
-   },
-   {
-    "state": "LA",
-    "total": 8500.0
+    "total": 9500.0
    }
   ],
   "in_state": {
-   "total": 1324812.24,
-   "itemized": 1596506.57,
-   "pct": 83.0
+   "total": 1570245.89,
+   "itemized": 1893025.58,
+   "pct": 82.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "G000593": {
   "candidate_id": "H0FL26036",
@@ -14363,41 +14363,41 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 3860.18
+    "total": 3940.18
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 4552.7
+    "total": 4302.7
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 21629.81
+    "total": 23629.81
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 50441.66
+    "total": 52941.66
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 290790.0
+    "total": 312090.0
    }
   ],
   "states": [
    {
     "state": "FL",
-    "total": 273706.39
+    "total": 293756.39
    },
    {
     "state": "DC",
-    "total": 21547.22
+    "total": 21297.22
    },
    {
     "state": "VA",
-    "total": 15500.0
+    "total": 18800.0
    },
    {
     "state": "PA",
@@ -14405,7 +14405,7 @@
    },
    {
     "state": "CA",
-    "total": 8025.99
+    "total": 10525.99
    },
    {
     "state": "NY",
@@ -14421,7 +14421,7 @@
    },
    {
     "state": "GA",
-    "total": 3620.0
+    "total": 3650.0
    },
    {
     "state": "NH",
@@ -14429,12 +14429,12 @@
    }
   ],
   "in_state": {
-   "total": 273706.39,
-   "itemized": 368610.46,
-   "pct": 74.3
+   "total": 293756.39,
+   "itemized": 394240.46,
+   "pct": 74.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "C001103": {
   "candidate_id": "H4GA01039",
@@ -14490,7 +14490,7 @@
    "pct": null
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "B000490": {
   "candidate_id": "H2GA02031",
@@ -14552,65 +14552,65 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 30475.69
+    "total": 32754.19
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 15398.25
+    "total": 17448.25
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 40085.05
+    "total": 41585.05
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 90312.25
+    "total": 111312.25
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 208544.35
+    "total": 238544.35
    }
   ],
   "states": [
    {
     "state": "GA",
-    "total": 244627.87
+    "total": 287174.87
    },
    {
     "state": "VA",
-    "total": 21081.45
+    "total": 22181.45
    },
    {
     "state": "DC",
-    "total": 18581.45
+    "total": 19581.45
+   },
+   {
+    "state": "AL",
+    "total": 12672.63
    },
    {
     "state": "TX",
     "total": 12000.0
    },
    {
-    "state": "AL",
-    "total": 10672.63
+    "state": "DE",
+    "total": 11750.0
    },
    {
     "state": "CA",
-    "total": 9500.0
-   },
-   {
-    "state": "DE",
-    "total": 8250.0
+    "total": 10500.0
    },
    {
     "state": "NY",
-    "total": 7000.0
+    "total": 10500.0
    },
    {
     "state": "FL",
-    "total": 4525.0
+    "total": 5706.5
    },
    {
     "state": "IN",
@@ -14618,12 +14618,12 @@
    }
   ],
   "in_state": {
-   "total": 244627.87,
-   "itemized": 359604.9,
-   "pct": 68.0
+   "total": 287174.87,
+   "itemized": 416433.4,
+   "pct": 69.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "J000311": {
   "candidate_id": "H4GA03126",
@@ -14756,7 +14756,7 @@
    "pct": 26.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "J000288": {
   "candidate_id": "H6GA04129",
@@ -14818,53 +14818,61 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 25761.7
+    "total": 27213.7
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 2490.0
+    "total": 3485.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 11500.0
+    "total": 14900.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 16000.0
+    "total": 20500.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 20500.0
+    "total": 30000.0
    }
   ],
   "states": [
    {
     "state": "GA",
-    "total": 36420.0
+    "total": 52202.0
    },
    {
     "state": "DC",
-    "total": 6365.0
+    "total": 7235.0
    },
    {
     "state": "MD",
-    "total": 3571.43
+    "total": 4071.43
    },
    {
     "state": "PR",
     "total": 3000.0
    },
    {
-    "state": "CA",
-    "total": 1616.0
+    "state": "VA",
+    "total": 2000.0
    },
    {
-    "state": "VA",
-    "total": 1500.0
+    "state": "CA",
+    "total": 1631.0
+   },
+   {
+    "state": "LA",
+    "total": 1000.0
+   },
+   {
+    "state": "NC",
+    "total": 800.0
    },
    {
     "state": "FL",
@@ -14872,16 +14880,16 @@
    },
    {
     "state": "MO",
-    "total": 130.0
+    "total": 260.0
    }
   ],
   "in_state": {
-   "total": 36420.0,
-   "itemized": 53102.43,
-   "pct": 68.6
+   "total": 52202.0,
+   "itemized": 72949.43,
+   "pct": 71.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "W000788": {
   "candidate_id": "H0GA05301",
@@ -14943,41 +14951,41 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 40376.9
+    "total": 43500.4
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 15965.0
+    "total": 21965.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 19000.0
+    "total": 25000.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 32500.0
+    "total": 40500.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 73500.0
+    "total": 101000.0
    }
   ],
   "states": [
    {
     "state": "GA",
-    "total": 103085.0
+    "total": 145167.5
    },
    {
     "state": "NY",
-    "total": 14300.0
+    "total": 19750.0
    },
    {
     "state": "DC",
-    "total": 9500.0
+    "total": 10250.0
    },
    {
     "state": "TX",
@@ -14992,29 +15000,29 @@
     "total": 2750.0
    },
    {
+    "state": "CA",
+    "total": 2638.0
+   },
+   {
     "state": "MA",
     "total": 2500.0
    },
    {
-    "state": "CA",
-    "total": 2072.0
+    "state": "AL",
+    "total": 2000.0
    },
    {
     "state": "LA",
     "total": 1250.0
-   },
-   {
-    "state": "AL",
-    "total": 1000.0
    }
   ],
   "in_state": {
-   "total": 103085.0,
-   "itemized": 147007.0,
-   "pct": 70.1
+   "total": 145167.5,
+   "itemized": 197630.5,
+   "pct": 73.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:46+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "M001208": {
   "candidate_id": "H8GA06393",
@@ -15076,78 +15084,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 105873.2
+    "total": 116145.84
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 8158.34
+    "total": 11268.34
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 45821.93
+    "total": 70471.93
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 176782.73
+    "total": 227782.73
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 204412.44
+    "total": 250412.44
    }
   ],
   "states": [
    {
     "state": "GA",
-    "total": 164050.32
+    "total": 171542.82
    },
    {
     "state": "NY",
-    "total": 85730.0
-   },
-   {
-    "state": "MA",
-    "total": 51913.04
-   },
-   {
-    "state": "MD",
-    "total": 48096.43
+    "total": 102525.0
    },
    {
     "state": "CA",
-    "total": 40507.0
+    "total": 101373.0
+   },
+   {
+    "state": "MA",
+    "total": 52889.04
+   },
+   {
+    "state": "MD",
+    "total": 48726.43
+   },
+   {
+    "state": "NJ",
+    "total": 28495.0
    },
    {
     "state": "DC",
-    "total": 17225.28
+    "total": 22766.85
    },
    {
     "state": "FL",
-    "total": 11390.0
+    "total": 12530.0
    },
    {
     "state": "TX",
-    "total": 11305.0
+    "total": 11425.0
    },
    {
     "state": "VA",
-    "total": 7650.0
-   },
-   {
-    "state": "PA",
-    "total": 7375.0
+    "total": 9855.0
    }
   ],
   "in_state": {
-   "total": 164050.32,
-   "itemized": 479497.69,
-   "pct": 34.2
+   "total": 171542.82,
+   "itemized": 614530.33,
+   "pct": 27.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "M001218": {
   "candidate_id": "H0GA07273",
@@ -15280,7 +15288,7 @@
    "pct": 46.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "S001189": {
   "candidate_id": "H0GA08099",
@@ -15413,7 +15421,7 @@
    "pct": 70.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "C001116": {
   "candidate_id": "H0GA09246",
@@ -15546,7 +15554,7 @@
    "pct": 66.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "C001129": {
   "candidate_id": "H4GA10071",
@@ -15597,7 +15605,7 @@
    "pct": null
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "L000583": {
   "candidate_id": "H4GA11061",
@@ -15717,7 +15725,7 @@
    "pct": 92.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "A000372": {
   "candidate_id": "H2GA12121",
@@ -15774,7 +15782,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 47063.0
+    "total": 47766.94
    },
    {
     "size": 200,
@@ -15845,7 +15853,7 @@
    "pct": 74.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "B001328": {
   "candidate_id": "H6GA13062",
@@ -15870,7 +15878,7 @@
    "pct": null
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "F000485": {
   "candidate_id": "H0GA14030",
@@ -15922,61 +15930,61 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 226103.8
+    "total": 237762.38
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 38231.04
+    "total": 44072.28
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 90020.6
+    "total": 104996.21
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 259292.98
+    "total": 284498.06
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 499794.84
+    "total": 597702.46
    }
   ],
   "states": [
    {
     "state": "GA",
-    "total": 381502.53
+    "total": 501069.42
    },
    {
     "state": "FL",
-    "total": 75691.15
+    "total": 84731.9
    },
    {
     "state": "TX",
-    "total": 74229.41
+    "total": 78151.69
    },
    {
     "state": "TN",
-    "total": 70064.23
+    "total": 72914.24
    },
    {
     "state": "CA",
-    "total": 68212.35
+    "total": 71256.09
    },
    {
     "state": "NY",
-    "total": 42741.02
-   },
-   {
-    "state": "IL",
-    "total": 23518.87
+    "total": 43121.15
    },
    {
     "state": "CT",
-    "total": 23500.0
+    "total": 24000.0
+   },
+   {
+    "state": "IL",
+    "total": 23837.41
    },
    {
     "state": "CO",
@@ -15984,16 +15992,16 @@
    },
    {
     "state": "MD",
-    "total": 13969.71
+    "total": 14469.71
    }
   ],
   "in_state": {
-   "total": 381502.53,
-   "itemized": 911312.03,
-   "pct": 41.9
+   "total": 501069.42,
+   "itemized": 1066900.16,
+   "pct": 47.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:14+00:00"
  },
  "C001055": {
   "candidate_id": "H2HI02128",
@@ -16055,61 +16063,61 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 22449.87
+    "total": 23992.81
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 14624.66
+    "total": 17674.66
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 62831.72
+    "total": 73877.72
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 151618.68
+    "total": 174118.68
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 321900.0
+    "total": 409150.0
    }
   ],
   "states": [
    {
     "state": "HI",
-    "total": 187017.46
-   },
-   {
-    "state": "VA",
-    "total": 74275.0
-   },
-   {
-    "state": "TX",
-    "total": 46450.88
+    "total": 206337.46
    },
    {
     "state": "CA",
-    "total": 44000.0
+    "total": 86085.0
    },
    {
-    "state": "MD",
-    "total": 33000.0
-   },
-   {
-    "state": "DC",
-    "total": 32846.0
+    "state": "VA",
+    "total": 82025.0
    },
    {
     "state": "NY",
-    "total": 31535.72
+    "total": 63035.72
+   },
+   {
+    "state": "TX",
+    "total": 46550.88
+   },
+   {
+    "state": "MD",
+    "total": 37750.0
+   },
+   {
+    "state": "DC",
+    "total": 35392.0
    },
    {
     "state": "FL",
-    "total": 23800.0
+    "total": 27800.0
    },
    {
     "state": "AZ",
@@ -16121,12 +16129,12 @@
    }
   ],
   "in_state": {
-   "total": 187017.46,
-   "itemized": 553075.06,
-   "pct": 33.8
+   "total": 206337.46,
+   "itemized": 677876.06,
+   "pct": 30.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "T000487": {
   "candidate_id": "H2HI02581",
@@ -16259,7 +16267,7 @@
    "pct": 68.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "M001215": {
   "candidate_id": "H8IA02043",
@@ -16372,7 +16380,7 @@
    "pct": 22.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "H001091": {
   "candidate_id": "H0IA01174",
@@ -16423,7 +16431,7 @@
    "pct": null
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "N000193": {
   "candidate_id": "H2IA03119",
@@ -16541,7 +16549,7 @@
    "pct": 15.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "F000446": {
   "candidate_id": "H0IA04145",
@@ -16669,7 +16677,7 @@
    "pct": 45.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "F000469": {
   "candidate_id": "H8ID01124",
@@ -16726,78 +16734,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 34950.59
+    "total": 41031.59
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 33063.06
+    "total": 36420.06
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 36300.0
+    "total": 44404.47
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 63908.96
+    "total": 84150.94
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 197137.06
+    "total": 224081.01
    }
   ],
   "states": [
    {
     "state": "ID",
-    "total": 285915.48
+    "total": 338701.37
    },
    {
     "state": "TX",
-    "total": 18300.0
+    "total": 19478.44
    },
    {
     "state": "FL",
-    "total": 11560.0
+    "total": 12060.0
    },
    {
     "state": "WA",
-    "total": 7800.0
+    "total": 9400.0
+   },
+   {
+    "state": "VA",
+    "total": 5020.51
    },
    {
     "state": "DC",
     "total": 5000.0
    },
    {
+    "state": "NY",
+    "total": 4143.56
+   },
+   {
     "state": "NC",
     "total": 3500.0
    },
    {
-    "state": "VA",
-    "total": 2000.0
+    "state": "MD",
+    "total": 1500.0
    },
    {
     "state": "CA",
     "total": 1050.0
-   },
-   {
-    "state": "OR",
-    "total": 1000.0
-   },
-   {
-    "state": "MD",
-    "total": 500.0
    }
   ],
   "in_state": {
-   "total": 285915.48,
-   "itemized": 337700.48,
-   "pct": 84.7
+   "total": 338701.37,
+   "itemized": 402428.88,
+   "pct": 84.2
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "S001148": {
   "candidate_id": "H8ID02064",
@@ -16859,7 +16867,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 3947.99
+    "total": 4181.48
    },
    {
     "size": 200,
@@ -16930,7 +16938,7 @@
    "pct": 27.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "J000309": {
   "candidate_id": "H2IL01349",
@@ -16992,33 +17000,33 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 15285.17
+    "total": 15708.17
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 8256.0
+    "total": 9006.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 16000.0
+    "total": 21050.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 54816.0
+    "total": 61816.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 177100.0
+    "total": 197081.0
    }
   ],
   "states": [
    {
     "state": "IL",
-    "total": 99122.0
+    "total": 108486.0
    },
    {
     "state": "VA",
@@ -17026,44 +17034,44 @@
    },
    {
     "state": "MD",
-    "total": 24500.0
+    "total": 25500.0
    },
    {
     "state": "DC",
     "total": 24400.0
    },
    {
+    "state": "NY",
+    "total": 21750.0
+   },
+   {
     "state": "FL",
     "total": 20300.0
+   },
+   {
+    "state": "GA",
+    "total": 17000.0
    },
    {
     "state": "TX",
     "total": 16910.0
    },
    {
-    "state": "NY",
-    "total": 15500.0
+    "state": "CA",
+    "total": 9390.0
    },
    {
-    "state": "GA",
-    "total": 15000.0
-   },
-   {
-    "state": "MI",
-    "total": 3500.0
-   },
-   {
-    "state": "TN",
-    "total": 3500.0
+    "state": "AL",
+    "total": 4000.0
    }
   ],
   "in_state": {
-   "total": 99122.0,
-   "itemized": 258792.0,
-   "pct": 38.3
+   "total": 108486.0,
+   "itemized": 291996.0,
+   "pct": 37.2
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "K000385": {
   "candidate_id": "H2IL02172",
@@ -17188,7 +17196,7 @@
    "pct": 77.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:47+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "R000617": {
   "candidate_id": "H2IL03162",
@@ -17250,78 +17258,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 241536.91
+    "total": 255664.41
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 69582.94
+    "total": 77232.94
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 121767.38
+    "total": 126117.38
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 248366.66
+    "total": 266366.66
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 436530.44
+    "total": 458530.44
    }
   ],
   "states": [
    {
     "state": "IL",
-    "total": 562914.58
+    "total": 611254.58
    },
    {
     "state": "CA",
-    "total": 96054.31
+    "total": 101535.31
    },
    {
     "state": "FL",
-    "total": 48021.58
-   },
-   {
-    "state": "NY",
-    "total": 42684.0
+    "total": 48121.58
    },
    {
     "state": "DC",
-    "total": 41976.0
+    "total": 43421.0
+   },
+   {
+    "state": "NY",
+    "total": 43211.0
    },
    {
     "state": "IN",
-    "total": 24500.0
+    "total": 26150.0
    },
    {
     "state": "VA",
-    "total": 21130.0
+    "total": 21335.0
    },
    {
     "state": "AZ",
-    "total": 14089.0
-   },
-   {
-    "state": "MA",
-    "total": 10745.0
+    "total": 14210.0
    },
    {
     "state": "MD",
-    "total": 10425.0
+    "total": 12680.0
+   },
+   {
+    "state": "MA",
+    "total": 10940.0
    }
   ],
   "in_state": {
-   "total": 562914.58,
-   "itemized": 940031.46,
-   "pct": 59.9
+   "total": 611254.58,
+   "itemized": 1006158.96,
+   "pct": 60.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "G000586": {
   "candidate_id": "H8IL04134",
@@ -17454,7 +17462,7 @@
    "pct": 89.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "Q000023": {
   "candidate_id": "H0IL05096",
@@ -17516,37 +17524,37 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 10448.28
+    "total": 10653.28
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 10850.0
+    "total": 11350.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 27500.0
+    "total": 29500.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 75450.0
+    "total": 79950.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 120600.0
+    "total": 130100.0
    }
   ],
   "states": [
    {
     "state": "IL",
-    "total": 170325.0
+    "total": 179530.0
    },
    {
     "state": "DC",
-    "total": 25250.0
+    "total": 28250.0
    },
    {
     "state": "TX",
@@ -17554,6 +17562,10 @@
    },
    {
     "state": "MD",
+    "total": 7000.0
+   },
+   {
+    "state": "NY",
     "total": 7000.0
    },
    {
@@ -17565,16 +17577,12 @@
     "total": 5900.0
    },
    {
+    "state": "AZ",
+    "total": 4000.0
+   },
+   {
     "state": "CA",
     "total": 3750.0
-   },
-   {
-    "state": "AZ",
-    "total": 3500.0
-   },
-   {
-    "state": "NY",
-    "total": 3500.0
    },
    {
     "state": "IN",
@@ -17582,12 +17590,12 @@
    }
   ],
   "in_state": {
-   "total": 170325.0,
-   "itemized": 237025.0,
-   "pct": 71.9
+   "total": 179530.0,
+   "itemized": 253730.0,
+   "pct": 70.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "C001117": {
   "candidate_id": "H8IL06139",
@@ -17649,65 +17657,65 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 362795.62
+    "total": 394369.18
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 55023.64
+    "total": 63263.64
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 158500.0
+    "total": 170900.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 207300.0
+    "total": 246455.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 571140.0
+    "total": 658640.0
    }
   ],
   "states": [
    {
     "state": "IL",
-    "total": 817713.81
+    "total": 939956.37
    },
    {
     "state": "MA",
-    "total": 62082.0
+    "total": 86253.0
    },
    {
     "state": "CA",
-    "total": 54615.0
+    "total": 63054.0
    },
    {
     "state": "NY",
-    "total": 40237.0
+    "total": 43462.0
    },
    {
     "state": "DC",
-    "total": 29250.0
+    "total": 34250.0
    },
    {
     "state": "FL",
-    "total": 25230.0
+    "total": 29040.0
    },
    {
     "state": "MD",
-    "total": 13575.0
+    "total": 13725.0
    },
    {
     "state": "NJ",
-    "total": 9750.0
+    "total": 9850.0
    },
    {
     "state": "VA",
-    "total": 8770.0
+    "total": 8820.0
    },
    {
     "state": "CT",
@@ -17715,12 +17723,12 @@
    }
   ],
   "in_state": {
-   "total": 817713.81,
-   "itemized": 1145664.45,
-   "pct": 71.4
+   "total": 939956.37,
+   "itemized": 1324533.01,
+   "pct": 71.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "D000096": {
   "candidate_id": "H4IL07037",
@@ -17829,7 +17837,7 @@
    "pct": 97.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "K000391": {
   "candidate_id": "H6IL08147",
@@ -17957,7 +17965,7 @@
    "pct": 53.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:15+00:00"
  },
  "S001145": {
   "candidate_id": "H8IL09067",
@@ -18090,7 +18098,7 @@
    "pct": 93.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:16+00:00"
  },
  "S001190": {
   "candidate_id": "H2IL10068",
@@ -18213,7 +18221,7 @@
    "pct": 55.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:16+00:00"
  },
  "F000454": {
   "candidate_id": "H8IL14067",
@@ -18275,78 +18283,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 233947.92
+    "total": 256527.92
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 105231.43
+    "total": 123035.11
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 161350.0
+    "total": 195050.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 250279.22
+    "total": 303310.1
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 480950.0
+    "total": 573051.0
    }
   ],
   "states": [
    {
     "state": "IL",
-    "total": 467413.53
+    "total": 566069.53
    },
    {
     "state": "CA",
-    "total": 189250.0
+    "total": 215570.0
    },
    {
     "state": "MA",
-    "total": 106220.0
+    "total": 123890.0
    },
    {
     "state": "NY",
-    "total": 86850.0
+    "total": 119555.0
    },
    {
     "state": "MD",
-    "total": 32225.0
+    "total": 35505.0
    },
    {
     "state": "NJ",
-    "total": 22248.12
+    "total": 28087.68
+   },
+   {
+    "state": "CT",
+    "total": 21550.0
    },
    {
     "state": "PA",
-    "total": 17435.0
+    "total": 19495.0
    },
    {
     "state": "FL",
-    "total": 17200.0
+    "total": 18100.0
    },
    {
     "state": "WI",
-    "total": 14800.0
-   },
-   {
-    "state": "TX",
-    "total": 12750.0
+    "total": 15650.0
    }
   ],
   "in_state": {
-   "total": 467413.53,
-   "itemized": 1080019.65,
-   "pct": 43.3
+   "total": 566069.53,
+   "itemized": 1299450.21,
+   "pct": 43.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:16+00:00"
  },
  "B001295": {
   "candidate_id": "H4IL12060",
@@ -18408,41 +18416,49 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 60895.64
+    "total": 66694.69
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 22715.0
+    "total": 26515.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 51275.0
+    "total": 56275.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 119181.57
+    "total": 135181.57
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 260163.57
+    "total": 282663.57
    }
   ],
   "states": [
    {
     "state": "IL",
-    "total": 301777.57
+    "total": 338454.57
    },
    {
     "state": "FL",
-    "total": 34252.0
+    "total": 35252.0
    },
    {
     "state": "DC",
-    "total": 22250.0
+    "total": 29250.0
+   },
+   {
+    "state": "MO",
+    "total": 18003.75
+   },
+   {
+    "state": "VA",
+    "total": 17380.0
    },
    {
     "state": "CT",
@@ -18453,14 +18469,6 @@
     "total": 17000.0
    },
    {
-    "state": "MO",
-    "total": 15424.75
-   },
-   {
-    "state": "VA",
-    "total": 14380.0
-   },
-   {
     "state": "AL",
     "total": 13500.0
    },
@@ -18469,17 +18477,17 @@
     "total": 7000.0
    },
    {
-    "state": "CA",
-    "total": 3740.0
+    "state": "MD",
+    "total": 4500.0
    }
   ],
   "in_state": {
-   "total": 301777.57,
-   "itemized": 468141.77,
-   "pct": 64.5
+   "total": 338454.57,
+   "itemized": 521240.82,
+   "pct": 64.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:16+00:00"
  },
  "B001315": {
   "candidate_id": "H2IL13153",
@@ -18541,78 +18549,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 190878.26
+    "total": 211664.29
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 85930.7
+    "total": 111830.7
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 227416.28
+    "total": 316354.28
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 394357.5
+    "total": 480107.5
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 793250.0
+    "total": 909221.43
    }
   ],
   "states": [
    {
     "state": "IL",
-    "total": 822110.3
+    "total": 1028812.3
    },
    {
     "state": "NY",
-    "total": 124900.0
-   },
-   {
-    "state": "MA",
-    "total": 99900.0
+    "total": 147608.0
    },
    {
     "state": "DC",
-    "total": 86119.54
+    "total": 101623.79
    },
    {
-    "state": "MO",
-    "total": 82900.0
+    "state": "MA",
+    "total": 100450.0
    },
    {
     "state": "CA",
-    "total": 80253.5
+    "total": 97403.5
    },
    {
-    "state": "FL",
-    "total": 29702.0
+    "state": "MO",
+    "total": 94673.0
    },
    {
     "state": "MD",
-    "total": 27785.0
+    "total": 41815.0
+   },
+   {
+    "state": "FL",
+    "total": 34452.0
    },
    {
     "state": "CT",
-    "total": 27100.0
+    "total": 30571.43
    },
    {
-    "state": "VA",
-    "total": 23390.0
+    "state": "MI",
+    "total": 26075.0
    }
   ],
   "in_state": {
-   "total": 822110.3,
-   "itemized": 1555665.98,
-   "pct": 52.8
+   "total": 1028812.3,
+   "itemized": 1893011.44,
+   "pct": 54.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:16+00:00"
  },
  "U000040": {
   "candidate_id": "H8IL14174",
@@ -18745,7 +18753,7 @@
    "pct": 51.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:16+00:00"
  },
  "M001211": {
   "candidate_id": "H0IL15129",
@@ -18868,7 +18876,7 @@
    "pct": 60.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:16+00:00"
  },
  "L000585": {
   "candidate_id": "H6IL18088",
@@ -18930,53 +18938,53 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 114537.17
+    "total": 118971.67
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 69544.44
+    "total": 83613.14
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 181103.45
+    "total": 203036.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 508098.06
+    "total": 585812.14
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 944475.33
+    "total": 1010959.84
    }
   ],
   "states": [
    {
     "state": "IL",
-    "total": 770551.03
+    "total": 872450.03
    },
    {
     "state": "VA",
-    "total": 168048.77
+    "total": 177443.3
    },
    {
     "state": "FL",
-    "total": 125523.6
+    "total": 138523.6
    },
    {
     "state": "CA",
-    "total": 93910.01
+    "total": 121480.31
    },
    {
     "state": "DC",
-    "total": 91489.59
+    "total": 109989.59
    },
    {
     "state": "NY",
-    "total": 86401.37
+    "total": 87901.37
    },
    {
     "state": "TX",
@@ -18988,7 +18996,7 @@
    },
    {
     "state": "MD",
-    "total": 31824.07
+    "total": 33844.58
    },
    {
     "state": "OH",
@@ -18996,12 +19004,12 @@
    }
   ],
   "in_state": {
-   "total": 770551.03,
-   "itemized": 1717520.36,
-   "pct": 44.9
+   "total": 872450.03,
+   "itemized": 1902154.7,
+   "pct": 45.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:16+00:00"
  },
  "S001225": {
   "candidate_id": "H2IL17147",
@@ -19058,78 +19066,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 323647.05
+    "total": 353059.61
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 69224.75
+    "total": 90799.75
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 126327.5
+    "total": 154077.5
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 333124.0
+    "total": 384327.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 535765.5
+    "total": 569465.5
    }
   ],
   "states": [
    {
     "state": "IL",
-    "total": 539201.81
-   },
-   {
-    "state": "NY",
-    "total": 118565.5
+    "total": 631329.87
    },
    {
     "state": "CA",
-    "total": 111263.5
+    "total": 132202.0
+   },
+   {
+    "state": "NY",
+    "total": 126450.5
    },
    {
     "state": "MA",
-    "total": 83501.0
+    "total": 90076.0
    },
    {
     "state": "DC",
-    "total": 60575.0
+    "total": 68535.0
    },
    {
     "state": "TX",
-    "total": 38685.0
+    "total": 40935.0
    },
    {
     "state": "PA",
-    "total": 34140.0
+    "total": 37620.0
    },
    {
     "state": "MD",
-    "total": 32400.0
+    "total": 34336.0
    },
    {
     "state": "IN",
-    "total": 16775.0
+    "total": 16862.5
    },
    {
-    "state": "CO",
-    "total": 11700.0
+    "state": "FL",
+    "total": 13300.0
    }
   ],
   "in_state": {
-   "total": 539201.81,
-   "itemized": 1165641.81,
-   "pct": 46.3
+   "total": 631329.87,
+   "itemized": 1329282.37,
+   "pct": 47.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:17+00:00"
  },
  "M001214": {
   "candidate_id": "H0IN01150",
@@ -19191,78 +19199,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 304573.9
+    "total": 333331.54
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 42191.84
+    "total": 60244.23
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 163960.56
+    "total": 243435.56
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 340245.99
+    "total": 417171.58
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 531606.78
+    "total": 631606.78
    }
   ],
   "states": [
    {
     "state": "IN",
-    "total": 456557.78
-   },
-   {
-    "state": "NY",
-    "total": 150129.04
+    "total": 587821.78
    },
    {
     "state": "IL",
-    "total": 148417.0
+    "total": 221521.72
+   },
+   {
+    "state": "NY",
+    "total": 161159.04
    },
    {
     "state": "CA",
-    "total": 104938.48
+    "total": 120548.48
    },
    {
     "state": "MA",
-    "total": 55412.32
+    "total": 59711.29
    },
    {
     "state": "TX",
-    "total": 43666.68
+    "total": 50541.68
    },
    {
     "state": "DC",
-    "total": 32587.28
+    "total": 37057.44
    },
    {
     "state": "FL",
-    "total": 30848.07
+    "total": 33598.07
    },
    {
     "state": "VA",
-    "total": 26386.1
+    "total": 32986.1
    },
    {
     "state": "MD",
-    "total": 18626.2
+    "total": 25465.49
    }
   ],
   "in_state": {
-   "total": 456557.78,
-   "itemized": 1157824.3,
-   "pct": 39.4
+   "total": 587821.78,
+   "itemized": 1461034.92,
+   "pct": 40.2
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:17+00:00"
  },
  "Y000067": {
   "candidate_id": "H2IN02295",
@@ -19385,7 +19393,7 @@
    "pct": 35.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:17+00:00"
  },
  "S001188": {
   "candidate_id": "H0IN03198",
@@ -19442,7 +19450,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 109018.07
+    "total": 114571.95
    },
    {
     "size": 200,
@@ -19513,7 +19521,7 @@
    "pct": 63.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:17+00:00"
  },
  "B001307": {
   "candidate_id": "H8IN04199",
@@ -19641,7 +19649,7 @@
    "pct": 69.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:48+00:00"
+  "details_fetched": "2026-12-03T17:17+00:00"
  },
  "S000929": {
   "candidate_id": "H0IN05326",
@@ -19759,7 +19767,7 @@
    "pct": 44.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:49+00:00"
+  "details_fetched": "2026-12-03T17:17+00:00"
  },
  "S001229": {
   "candidate_id": "H4IN06185",
@@ -19892,7 +19900,7 @@
    "pct": 53.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:49+00:00"
+  "details_fetched": "2026-12-03T17:17+00:00"
  },
  "C001072": {
   "candidate_id": "H8IN07184",
@@ -19917,16 +19925,6 @@
     "count": 6
    },
    {
-    "employer": "FLORIDA CANCER SPECIALISTS & RESEARCH",
-    "total": 7000.0,
-    "count": 2
-   },
-   {
-    "employer": "V&E",
-    "total": 7000.0,
-    "count": 2
-   },
-   {
     "employer": "SHOWCASE",
     "total": 7000.0,
     "count": 2
@@ -19935,62 +19933,72 @@
     "employer": "THE HOGAN GROUP, INC.",
     "total": 7000.0,
     "count": 2
+   },
+   {
+    "employer": "DUKE STREET LIBERTY",
+    "total": 7000.0,
+    "count": 2
+   },
+   {
+    "employer": "ORACLE CORPORATION",
+    "total": 7000.0,
+    "count": 3
    }
   ],
   "committee_id": "C00442921",
   "source": "https://www.fec.gov/data/candidate/H8IN07184/?cycle=2026&election_full=true",
-  "fetched": "2026-11-27T21:36+00:00",
+  "fetched": "2026-12-03T16:59+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 45519.55
+    "total": 47122.35
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 50091.86
+    "total": 52808.59
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 83954.27
+    "total": 88554.27
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 122481.79
+    "total": 128981.79
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 174306.67
+    "total": 177806.67
    }
   ],
   "states": [
    {
     "state": "IN",
-    "total": 214515.01
+    "total": 226664.54
+   },
+   {
+    "state": "CA",
+    "total": 52520.84
    },
    {
     "state": "FL",
     "total": 50426.4
    },
    {
-    "state": "CA",
-    "total": 47020.84
-   },
-   {
     "state": "NY",
     "total": 26250.0
    },
    {
-    "state": "VA",
-    "total": 21713.13
+    "state": "IL",
+    "total": 22118.58
    },
    {
-    "state": "IL",
-    "total": 20868.58
+    "state": "VA",
+    "total": 21713.13
    },
    {
     "state": "MD",
@@ -20006,16 +20014,16 @@
    },
    {
     "state": "PA",
-    "total": 5124.99
+    "total": 5144.99
    }
   ],
   "in_state": {
-   "total": 214515.01,
-   "itemized": 440412.38,
-   "pct": 48.7
+   "total": 226664.54,
+   "itemized": 459331.91,
+   "pct": 49.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-24T22:49+00:00"
+  "details_fetched": "2026-12-03T17:17+00:00"
  },
  "M001233": {
   "candidate_id": "H4IN08249",
@@ -20031,18 +20039,23 @@
   "top_employers": [
    {
     "employer": "SELF",
-    "total": 17093.73,
-    "count": 14
+    "total": 18905.26,
+    "count": 17
    },
    {
     "employer": "KOCH ENTERPRISES, INC",
-    "total": 12500.0,
-    "count": 5
+    "total": 14000.0,
+    "count": 6
    },
    {
     "employer": "WSI",
     "total": 12100.0,
     "count": 7
+   },
+   {
+    "employer": "WABASH VALLEY PRODUCE",
+    "total": 12000.0,
+    "count": 4
    },
    {
     "employer": "OFS",
@@ -20053,16 +20066,11 @@
     "employer": "N. LUNCH CONSULTING",
     "total": 10500.0,
     "count": 3
-   },
-   {
-    "employer": "WABASH VALLEY PRODUCE",
-    "total": 8500.0,
-    "count": 3
    }
   ],
   "committee_id": "C00867218",
   "source": "https://www.fec.gov/data/candidate/H4IN08249/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:17+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -20154,13 +20162,18 @@
   "top_employers": [
    {
     "employer": "MARQUIS MANAGEMENT INC.",
-    "total": 12000.0,
-    "count": 6
+    "total": 14500.0,
+    "count": 7
    },
    {
     "employer": "ELWOOD STAFFING",
-    "total": 10000.0,
-    "count": 4
+    "total": 12000.0,
+    "count": 5
+   },
+   {
+    "employer": "SELF",
+    "total": 9041.02,
+    "count": 8
    },
    {
     "employer": "CM SMITH RESTAURANTS INC",
@@ -20178,19 +20191,14 @@
     "count": 10
    },
    {
-    "employer": "NULL",
-    "total": 7560.0,
-    "count": 10
-   },
-   {
-    "employer": "INFO REQUESTED",
-    "total": 7500.0,
-    "count": 3
+    "employer": "BOWEN ENGINEERING",
+    "total": 8000.0,
+    "count": 4
    }
   ],
   "committee_id": "C00800649",
   "source": "https://www.fec.gov/data/candidate/H6IN09143/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:17+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -20271,12 +20279,12 @@
  "M000871": {
   "candidate_id": "H0KS01123",
   "cycle": 2026,
-  "period": "2025-01-01 to 2026-10-14",
-  "receipts": 1793300.23,
-  "disbursements": 632892.72,
-  "cash_on_hand": 2914104.35,
-  "individual": 396737.83,
-  "pacs": 816190.0,
+  "period": "2025-01-01 to 2026-11-23",
+  "receipts": 1846124.59,
+  "disbursements": 751093.87,
+  "cash_on_hand": 2848727.56,
+  "individual": 403817.76,
+  "pacs": 846690.0,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -20318,7 +20326,7 @@
   ],
   "committee_id": "C00460659",
   "source": "https://www.fec.gov/data/candidate/H0KS01123/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:17+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -20446,7 +20454,7 @@
   ],
   "committee_id": "C00877373",
   "source": "https://www.fec.gov/data/candidate/H4KS02164/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:17+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -20579,7 +20587,7 @@
   ],
   "committee_id": "C00670034",
   "source": "https://www.fec.gov/data/candidate/H8KS03155/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -20670,19 +20678,19 @@
   "self_funded": 0,
   "top_employers": [
    {
+    "employer": "NULL",
+    "total": 31250.0,
+    "count": 20
+   },
+   {
     "employer": "TRANSYSTEMS",
     "total": 30600.0,
     "count": 11
    },
    {
-    "employer": "NULL",
-    "total": 27250.0,
-    "count": 17
-   },
-   {
     "employer": "SELF",
-    "total": 20850.0,
-    "count": 13
+    "total": 20954.0,
+    "count": 15
    },
    {
     "employer": "GILL CHIROPRACTIC HEALTH CENTER",
@@ -20707,7 +20715,7 @@
   ],
   "committee_id": "C00632067",
   "source": "https://www.fec.gov/data/candidate/H8KS04112/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -20799,8 +20807,8 @@
   "top_employers": [
    {
     "employer": "NULL",
-    "total": 214810.0,
-    "count": 351
+    "total": 243632.0,
+    "count": 483
    },
    {
     "employer": "REYES HOLDINGS LLC",
@@ -20808,14 +20816,14 @@
     "count": 3
    },
    {
+    "employer": "WOODLAND OAKS OPERATIONS LLC",
+    "total": 7000.0,
+    "count": 8
+   },
+   {
     "employer": "CHAPMAN DEVELOPMENT",
     "total": 7000.0,
     "count": 3
-   },
-   {
-    "employer": "POB VENTURES",
-    "total": 7000.0,
-    "count": 7
    },
    {
     "employer": "W STRATEGIES",
@@ -20823,24 +20831,24 @@
     "count": 2
    },
    {
-    "employer": "KLONDIKE NURSING AND REHABILITATION CE",
-    "total": 7000.0,
-    "count": 8
-   },
-   {
-    "employer": "WOODLAND OAKS OPERATIONS LLC",
-    "total": 7000.0,
-    "count": 8
-   },
-   {
     "employer": "WESTLAKE CORPORATION",
     "total": 7000.0,
     "count": 1
+   },
+   {
+    "employer": "POB VENTURES",
+    "total": 7000.0,
+    "count": 7
+   },
+   {
+    "employer": "KLONDIKE NURSING AND REHABILITATION CE",
+    "total": 7000.0,
+    "count": 8
    }
   ],
   "committee_id": "C00588764",
   "source": "https://www.fec.gov/data/candidate/H6KY01110/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -20973,7 +20981,7 @@
   ],
   "committee_id": "C00445023",
   "source": "https://www.fec.gov/data/candidate/H8KY02031/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -21091,7 +21099,7 @@
   ],
   "committee_id": "C00791392",
   "source": "https://www.fec.gov/data/candidate/H2KY03206/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -21214,7 +21222,7 @@
   ],
   "committee_id": "C00509729",
   "source": "https://www.fec.gov/data/candidate/H2KY04121/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -21306,8 +21314,8 @@
   "top_employers": [
    {
     "employer": "NULL",
-    "total": 42850.0,
-    "count": 41
+    "total": 52350.0,
+    "count": 46
    },
    {
     "employer": "CORNERSTONE GOVERNMENT AFFAIRS",
@@ -21335,14 +21343,14 @@
     "count": 5
    },
    {
-    "employer": "JOHN CLARK OIL",
-    "total": 7500.0,
-    "count": 3
+    "employer": "CHILDERS OIL",
+    "total": 8000.0,
+    "count": 5
    }
   ],
   "committee_id": "C00116632",
   "source": "https://www.fec.gov/data/candidate/H0KY05015/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -21455,7 +21463,7 @@
   ],
   "committee_id": "C00467571",
   "source": "https://www.fec.gov/data/candidate/H0KY06104/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [],
   "states": [],
   "in_state": {
@@ -21506,7 +21514,7 @@
   ],
   "committee_id": "C00394957",
   "source": "https://www.fec.gov/data/candidate/H0LA01087/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -21639,7 +21647,7 @@
   ],
   "committee_id": "C00763649",
   "source": "https://www.fec.gov/data/candidate/H2LA02149/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -21767,7 +21775,7 @@
   ],
   "committee_id": "C00617662",
   "source": "https://www.fec.gov/data/candidate/H6LA03148/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -21880,7 +21888,7 @@
   ],
   "committee_id": "C00608695",
   "source": "https://www.fec.gov/data/candidate/H6LA04138/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -22003,7 +22011,7 @@
   ],
   "committee_id": "C00766428",
   "source": "https://www.fec.gov/data/candidate/H2LA05126/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -22136,7 +22144,7 @@
   ],
   "committee_id": "C00868513",
   "source": "https://www.fec.gov/data/candidate/H4LA06211/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -22243,8 +22251,8 @@
    },
    {
     "employer": "WINGED KEEL GROUP",
-    "total": 18500.0,
-    "count": 21
+    "total": 19000.0,
+    "count": 22
    },
    {
     "employer": "WILMERHALE",
@@ -22253,8 +22261,8 @@
    },
    {
     "employer": "NFP",
-    "total": 15000.0,
-    "count": 10
+    "total": 15500.0,
+    "count": 11
    },
    {
     "employer": "LEFRAK",
@@ -22264,7 +22272,7 @@
   ],
   "committee_id": "C00226522",
   "source": "https://www.fec.gov/data/candidate/H8MA02041/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:18+00:00",
+  "fetched": "2026-12-03T17:00+00:00",
   "sizes": [
    {
     "size": 0,
@@ -22345,12 +22353,12 @@
  "M000312": {
   "candidate_id": "H4MA03022",
   "cycle": 2026,
-  "period": "2025-01-01 to 2026-10-14",
-  "receipts": 1013810.25,
-  "disbursements": 1038517.97,
-  "cash_on_hand": 369456.63,
-  "individual": 702872.33,
-  "pacs": 306126.0,
+  "period": "2025-01-01 to 2026-11-23",
+  "receipts": 1107274.39,
+  "disbursements": 1086109.87,
+  "cash_on_hand": 415328.87,
+  "individual": 758081.58,
+  "pacs": 344176.0,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -22392,7 +22400,7 @@
   ],
   "committee_id": "C00285171",
   "source": "https://www.fec.gov/data/candidate/H4MA03022/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:19+00:00",
+  "fetched": "2026-12-03T17:02+00:00",
   "sizes": [
    {
     "size": 0,
@@ -22515,7 +22523,7 @@
   ],
   "committee_id": "C00655647",
   "source": "https://www.fec.gov/data/candidate/H8MA03106/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:19+00:00",
+  "fetched": "2026-12-03T17:02+00:00",
   "sizes": [
    {
     "size": 0,
@@ -22648,7 +22656,7 @@
   ],
   "committee_id": "C00721449",
   "source": "https://www.fec.gov/data/candidate/H0MA04192/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:19+00:00",
+  "fetched": "2026-12-03T17:02+00:00",
   "sizes": [
    {
     "size": 0,
@@ -22781,7 +22789,7 @@
   ],
   "committee_id": "C00541888",
   "source": "https://www.fec.gov/data/candidate/H4MA05084/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:19+00:00",
+  "fetched": "2026-12-03T17:02+00:00",
   "sizes": [
    {
     "size": 0,
@@ -22904,7 +22912,7 @@
   ],
   "committee_id": "C00547240",
   "source": "https://www.fec.gov/data/candidate/H4MA06090/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:19+00:00",
+  "fetched": "2026-12-03T17:02+00:00",
   "sizes": [],
   "states": [],
   "in_state": {
@@ -22970,7 +22978,7 @@
   ],
   "committee_id": "C00667741",
   "source": "https://www.fec.gov/data/candidate/H8MA07032/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:19+00:00",
+  "fetched": "2026-12-03T17:02+00:00",
   "sizes": [
    {
     "size": 0,
@@ -23051,12 +23059,12 @@
  "L000562": {
   "candidate_id": "H2MA09072",
   "cycle": 2026,
-  "period": "2025-01-01 to 2026-10-14",
-  "receipts": 1060202.73,
-  "disbursements": 1647754.55,
-  "cash_on_hand": 501172.04,
-  "individual": 629319.09,
-  "pacs": 415458.33,
+  "period": "2025-01-01 to 2026-11-23",
+  "receipts": 1166151.16,
+  "disbursements": 1665892.34,
+  "cash_on_hand": 588982.68,
+  "individual": 646264.09,
+  "pacs": 504458.33,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -23071,8 +23079,18 @@
     "count": 6
    },
    {
+    "employer": "SAMUELS & ASSOCIATES",
+    "total": 9500.0,
+    "count": 4
+   },
+   {
     "employer": "MASS GENERAL HOSPITAL",
     "total": 8000.0,
+    "count": 3
+   },
+   {
+    "employer": "SULLIVAN AND SULLIVAN LLP",
+    "total": 7500.0,
     "count": 3
    },
    {
@@ -23081,24 +23099,14 @@
     "count": 4
    },
    {
-    "employer": "SULLIVAN AND SULLIVAN LLP",
-    "total": 7500.0,
-    "count": 3
-   },
-   {
     "employer": "FORWARD FINANCING",
-    "total": 7000.0,
-    "count": 2
-   },
-   {
-    "employer": "WINN CO",
     "total": 7000.0,
     "count": 2
    }
   ],
   "committee_id": "C00366948",
   "source": "https://www.fec.gov/data/candidate/H2MA09072/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:19+00:00",
+  "fetched": "2026-12-03T17:02+00:00",
   "sizes": [
    {
     "size": 0,
@@ -23190,8 +23198,8 @@
   "top_employers": [
    {
     "employer": "SELF",
-    "total": 7950.0,
-    "count": 12
+    "total": 8950.0,
+    "count": 13
    },
    {
     "employer": "MASS GENERAL HOSPITAL",
@@ -23204,24 +23212,29 @@
     "count": 5
    },
    {
+    "employer": "JETRAN",
+    "total": 5500.0,
+    "count": 2
+   },
+   {
+    "employer": "SRC SALES INC",
+    "total": 5500.0,
+    "count": 2
+   },
+   {
     "employer": "CHARTWELL STRATEGY GROUP",
     "total": 4500.0,
     "count": 2
    },
    {
-    "employer": "JAY CASHMAN CONSTRUCTION",
+    "employer": "INVARIANT",
     "total": 4500.0,
     "count": 3
-   },
-   {
-    "employer": "TYCHO AI",
-    "total": 3500.01,
-    "count": 4
    }
   ],
   "committee_id": "C00479063",
   "source": "https://www.fec.gov/data/candidate/H0MA10082/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:19+00:00",
+  "fetched": "2026-12-03T17:02+00:00",
   "sizes": [
    {
     "size": 0,
@@ -23345,7 +23358,7 @@
   ],
   "committee_id": "C00435974",
   "source": "https://www.fec.gov/data/candidate/H8MD01094/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:19+00:00",
+  "fetched": "2026-12-03T17:02+00:00",
   "sizes": [
    {
     "size": 0,
@@ -23441,14 +23454,19 @@
     "count": 5
    },
    {
-    "employer": "PERRY JACOBSON",
-    "total": 10000.0,
-    "count": 7
+    "employer": "NULL",
+    "total": 12500.0,
+    "count": 18
    },
    {
-    "employer": "NULL",
+    "employer": "PERRY JACOBSON",
+    "total": 10500.0,
+    "count": 8
+   },
+   {
+    "employer": "GALLAGHER EVELIUS & JONES LLP",
     "total": 9000.0,
-    "count": 14
+    "count": 4
    },
    {
     "employer": "BROWN ADVISORY",
@@ -23456,24 +23474,19 @@
     "count": 3
    },
    {
-    "employer": "ST. JOHN PROPERTIES, INC.",
-    "total": 7000.0,
-    "count": 2
+    "employer": "BALTIMORE RECYCLING CENTER, LLC",
+    "total": 8450.0,
+    "count": 3
    },
    {
-    "employer": "MOSES GATE HOLDINGS",
-    "total": 7000.0,
-    "count": 2
-   },
-   {
-    "employer": "BALTIMORE CYBER RANGE LLC",
-    "total": 7000.0,
-    "count": 2
+    "employer": "PARK CIRCLE INVESTMENTS",
+    "total": 7250.0,
+    "count": 4
    }
   ],
   "committee_id": "C00867747",
   "source": "https://www.fec.gov/data/candidate/H4MD02232/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:19+00:00",
+  "fetched": "2026-12-03T17:02+00:00",
   "sizes": [
    {
     "size": 0,
@@ -23584,24 +23597,24 @@
     "count": 2
    },
    {
+    "employer": "IMPACTS",
+    "total": 7000.0,
+    "count": 2
+   },
+   {
+    "employer": "REDWOOD CAPITAL",
+    "total": 7000.0,
+    "count": 2
+   },
+   {
     "employer": "AMERICAN HEALTH CARE ASSOCIATION",
     "total": 7000.0,
     "count": 14
-   },
-   {
-    "employer": "TODD PATTISON",
-    "total": 7000.0,
-    "count": 1
-   },
-   {
-    "employer": "HUSSMAN STRATEGIC ADVISORS",
-    "total": 7000.0,
-    "count": 2
    }
   ],
   "committee_id": "C00855353",
   "source": "https://www.fec.gov/data/candidate/H4MD03156/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:19+00:00",
+  "fetched": "2026-12-03T17:02+00:00",
   "sizes": [
    {
     "size": 0,
@@ -23693,7 +23706,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/H2MD04315/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:19+00:00",
+  "fetched": "2026-12-03T17:02+00:00",
   "sizes": [],
   "states": [],
   "in_state": {
@@ -23759,7 +23772,7 @@
   ],
   "committee_id": "C00140715",
   "source": "https://www.fec.gov/data/candidate/H2MD05155/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:19+00:00",
+  "fetched": "2026-12-03T17:02+00:00",
   "sizes": [
    {
     "size": 0,
@@ -23851,8 +23864,8 @@
   "top_employers": [
    {
     "employer": "SELF",
-    "total": 41500.0,
-    "count": 22
+    "total": 42500.0,
+    "count": 24
    },
    {
     "employer": "FORBRIGHT BANK",
@@ -23861,8 +23874,13 @@
    },
    {
     "employer": "NULL",
-    "total": 20600.0,
-    "count": 11
+    "total": 21100.0,
+    "count": 12
+   },
+   {
+    "employer": "ANTHROPIC",
+    "total": 14000.0,
+    "count": 4
    },
    {
     "employer": "GALLATIN POINT CAPITAL",
@@ -23878,16 +23896,11 @@
     "employer": "BCG",
     "total": 10500.0,
     "count": 7
-   },
-   {
-    "employer": "ANTHROPIC",
-    "total": 10500.0,
-    "count": 3
    }
   ],
   "committee_id": "C00854471",
   "source": "https://www.fec.gov/data/candidate/H4MD06340/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -24020,7 +24033,7 @@
   ],
   "committee_id": "C00726372",
   "source": "https://www.fec.gov/data/candidate/H6MD07020/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -24148,7 +24161,7 @@
   ],
   "committee_id": "C00575126",
   "source": "https://www.fec.gov/data/candidate/H6MD08457/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -24281,7 +24294,7 @@
   ],
   "committee_id": "C00433391",
   "source": "https://www.fec.gov/data/candidate/H8ME01120/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -24409,7 +24422,7 @@
   ],
   "committee_id": "C00653816",
   "source": "https://www.fec.gov/data/candidate/H8ME02185/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -24501,8 +24514,8 @@
   "top_employers": [
    {
     "employer": "NULL",
-    "total": 98263.86,
-    "count": 184
+    "total": 123841.86,
+    "count": 233
    },
    {
     "employer": "C2 STRATEGIES",
@@ -24520,24 +24533,24 @@
     "count": 5
    },
    {
+    "employer": "VETERANS UNITED HOME LOANS",
+    "total": 14000.0,
+    "count": 4
+   },
+   {
     "employer": "VETCLAIMS.AI",
     "total": 14000.0,
     "count": 4
    },
    {
     "employer": "ZURICH",
-    "total": 11435.35,
-    "count": 6
-   },
-   {
-    "employer": "MICHIGAN RESEARCH INSTITUTE",
-    "total": 10000.0,
-    "count": 6
+    "total": 12935.35,
+    "count": 7
    }
   ],
   "committee_id": "C00614214",
   "source": "https://www.fec.gov/data/candidate/H6MI01226/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -24628,19 +24641,19 @@
   "self_funded": 0,
   "top_employers": [
    {
+    "employer": "NULL",
+    "total": 78000.0,
+    "count": 58
+   },
+   {
     "employer": "RDV CORPORATION",
     "total": 49000.0,
     "count": 21
    },
    {
-    "employer": "NULL",
-    "total": 45650.0,
-    "count": 34
-   },
-   {
     "employer": "SELF",
-    "total": 28260.0,
-    "count": 22
+    "total": 32760.0,
+    "count": 26
    },
    {
     "employer": "ANTHROPIC PBC",
@@ -24658,19 +24671,19 @@
     "count": 5
    },
    {
+    "employer": "CADILLAC CASTINGS, INC.",
+    "total": 13000.0,
+    "count": 7
+   },
+   {
     "employer": "MUSKEGON DEVELOPMENT COMPANY",
     "total": 12000.0,
     "count": 6
-   },
-   {
-    "employer": "METR",
-    "total": 11000.0,
-    "count": 3
    }
   ],
   "committee_id": "C00561530",
   "source": "https://www.fec.gov/data/candidate/H4MI04126/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -24803,7 +24816,7 @@
   ],
   "committee_id": "C00711317",
   "source": "https://www.fec.gov/data/candidate/H0MI03316/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -24921,7 +24934,7 @@
   ],
   "committee_id": "C00459297",
   "source": "https://www.fec.gov/data/candidate/H0MI02094/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -25054,7 +25067,7 @@
   ],
   "committee_id": "C00390724",
   "source": "https://www.fec.gov/data/candidate/H4MI07103/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -25135,12 +25148,12 @@
  "D000624": {
   "candidate_id": "H4MI12079",
   "cycle": 2026,
-  "period": "2025-01-01 to 2026-10-14",
-  "receipts": 1525722.57,
-  "disbursements": 1413283.28,
-  "cash_on_hand": 455811.49,
-  "individual": 487646.62,
-  "pacs": 910093.25,
+  "period": "2025-01-01 to 2026-11-23",
+  "receipts": 1645962.07,
+  "disbursements": 1610105.38,
+  "cash_on_hand": 379228.89,
+  "individual": 554136.12,
+  "pacs": 963843.25,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -25172,7 +25185,7 @@
   ],
   "committee_id": "C00558213",
   "source": "https://www.fec.gov/data/candidate/H4MI12079/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -25285,7 +25298,7 @@
   ],
   "committee_id": "C00793976",
   "source": "https://www.fec.gov/data/candidate/H2MI07123/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -25418,7 +25431,7 @@
   ],
   "committee_id": "C00864207",
   "source": "https://www.fec.gov/data/candidate/H4MI08218/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -25546,7 +25559,7 @@
   ],
   "committee_id": "C00726042",
   "source": "https://www.fec.gov/data/candidate/H0MI10287/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -25674,7 +25687,7 @@
   ],
   "committee_id": "C00803502",
   "source": "https://www.fec.gov/data/candidate/H2MI10150/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:20+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -25807,7 +25820,7 @@
   ],
   "committee_id": "C00638650",
   "source": "https://www.fec.gov/data/candidate/H8MI11254/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -25935,7 +25948,7 @@
   ],
   "committee_id": "C00668608",
   "source": "https://www.fec.gov/data/candidate/H8MI13250/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -26053,7 +26066,7 @@
   ],
   "committee_id": "C00798132",
   "source": "https://www.fec.gov/data/candidate/H2MI13204/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:03+00:00",
   "sizes": [
    {
     "size": 0,
@@ -26144,19 +26157,29 @@
   "self_funded": 0,
   "top_employers": [
    {
+    "employer": "MARQUIS MANAGEMENT INC",
+    "total": 42000.0,
+    "count": 17
+   },
+   {
     "employer": "ANNO.AI",
     "total": 21410.16,
     "count": 13
    },
    {
-    "employer": "MARQUIS MANAGEMENT INC",
-    "total": 21000.0,
-    "count": 9
-   },
-   {
     "employer": "CHRISTENSEN FARMS",
     "total": 14666.67,
     "count": 6
+   },
+   {
+    "employer": "INKIT",
+    "total": 14000.0,
+    "count": 6
+   },
+   {
+    "employer": "STARKEY HEARING TECHNOLOGIES",
+    "total": 14000.0,
+    "count": 4
    },
    {
     "employer": "KING CAPITAL",
@@ -26169,24 +26192,14 @@
     "count": 4
    },
    {
-    "employer": "INKIT",
-    "total": 14000.0,
-    "count": 6
-   },
-   {
     "employer": "STARKEY",
-    "total": 14000.0,
-    "count": 4
-   },
-   {
-    "employer": "STARKEY HEARING TECHNOLOGIES",
     "total": 14000.0,
     "count": 4
    }
   ],
   "committee_id": "C00807743",
   "source": "https://www.fec.gov/data/candidate/H2MN01223/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -26319,7 +26332,7 @@
   ],
   "committee_id": "C00575209",
   "source": "https://www.fec.gov/data/candidate/H6MN02131/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -26447,7 +26460,7 @@
   ],
   "committee_id": "C00856062",
   "source": "https://www.fec.gov/data/candidate/H4MN03118/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -26553,7 +26566,12 @@
     "count": 9
    },
    {
-    "employer": "CZINGER VEHICLES",
+    "employer": "STARKEY",
+    "total": 14000.0,
+    "count": 4
+   },
+   {
+    "employer": "MISCO",
     "total": 14000.0,
     "count": 4
    },
@@ -26563,19 +26581,14 @@
     "count": 7
    },
    {
-    "employer": "MISCO",
-    "total": 14000.0,
-    "count": 4
-   },
-   {
-    "employer": "STARKEY",
+    "employer": "CZINGER VEHICLES",
     "total": 14000.0,
     "count": 4
    }
   ],
   "committee_id": "C00354688",
   "source": "https://www.fec.gov/data/candidate/H0MN04049/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -26703,7 +26716,7 @@
   ],
   "committee_id": "C00680934",
   "source": "https://www.fec.gov/data/candidate/H8MN05239/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -26821,7 +26834,7 @@
   ],
   "committee_id": "C00545749",
   "source": "https://www.fec.gov/data/candidate/H4MN06087/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -26954,7 +26967,7 @@
   ],
   "committee_id": "C00717959",
   "source": "https://www.fec.gov/data/candidate/H0MN07091/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -27082,7 +27095,7 @@
   ],
   "committee_id": "C00650697",
   "source": "https://www.fec.gov/data/candidate/H8MN08043/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -27215,7 +27228,7 @@
   ],
   "committee_id": "C00842336",
   "source": "https://www.fec.gov/data/candidate/H4MO01134/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -27333,7 +27346,7 @@
   ],
   "committee_id": "C00495846",
   "source": "https://www.fec.gov/data/candidate/H2MO02102/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -27461,7 +27474,7 @@
   ],
   "committee_id": "C00870238",
   "source": "https://www.fec.gov/data/candidate/H8MO09146/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -27594,7 +27607,7 @@
   ],
   "committee_id": "C00792598",
   "source": "https://www.fec.gov/data/candidate/H2MO04207/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -27686,8 +27699,8 @@
   "top_employers": [
    {
     "employer": "SELF",
-    "total": 31938.24,
-    "count": 98
+    "total": 50174.24,
+    "count": 143
    },
    {
     "employer": "COMMUNITY VOLUNTEER",
@@ -27695,9 +27708,19 @@
     "count": 16
    },
    {
+    "employer": "MINDSET",
+    "total": 8000.0,
+    "count": 4
+   },
+   {
     "employer": "RETIRED.",
-    "total": 7576.0,
-    "count": 5
+    "total": 7601.0,
+    "count": 6
+   },
+   {
+    "employer": "ALPHA-GAL ALLIANCE ACTION FUND",
+    "total": 7000.0,
+    "count": 2
    },
    {
     "employer": "HPI",
@@ -27713,21 +27736,11 @@
     "employer": "THEGROUP",
     "total": 6000.0,
     "count": 3
-   },
-   {
-    "employer": "NORHLANE CAPITAL PARTNERS",
-    "total": 5750.0,
-    "count": 2
-   },
-   {
-    "employer": "DEARBORN PARTNERS",
-    "total": 5000.0,
-    "count": 2
    }
   ],
   "committee_id": "C00395848",
   "source": "https://www.fec.gov/data/candidate/H4MO05234/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:21+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -27855,7 +27868,7 @@
   ],
   "committee_id": "C00359034",
   "source": "https://www.fec.gov/data/candidate/H0MO06073/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -27936,12 +27949,12 @@
  "B001316": {
   "candidate_id": "H2MO07143",
   "cycle": 2026,
-  "period": "2025-01-01 to 2026-10-14",
-  "receipts": 1697441.77,
-  "disbursements": 1336464.86,
-  "cash_on_hand": 962364.48,
-  "individual": 1343794.4,
-  "pacs": 309255.0,
+  "period": "2025-01-01 to 2026-11-23",
+  "receipts": 1779902.19,
+  "disbursements": 1382798.37,
+  "cash_on_hand": 998491.39,
+  "individual": 1400676.17,
+  "pacs": 333005.0,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -27988,7 +28001,7 @@
   ],
   "committee_id": "C00788414",
   "source": "https://www.fec.gov/data/candidate/H2MO07143/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -28111,7 +28124,7 @@
   ],
   "committee_id": "C00541862",
   "source": "https://www.fec.gov/data/candidate/H4MO08162/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:04+00:00",
   "sizes": [
    {
     "size": 0,
@@ -28207,13 +28220,23 @@
     "count": 7
    },
    {
+    "employer": "ERGON",
+    "total": 14000.0,
+    "count": 4
+   },
+   {
     "employer": "OCEAN AERO",
     "total": 12500.0,
     "count": 6
    },
    {
-    "employer": "ERGON",
-    "total": 10500.0,
+    "employer": "USMI",
+    "total": 12000.0,
+    "count": 5
+   },
+   {
+    "employer": "DAVIDSON BOWIE PLLC",
+    "total": 8900.0,
     "count": 3
    },
    {
@@ -28225,21 +28248,11 @@
     "employer": "VATN SYSTEMS",
     "total": 7750.0,
     "count": 7
-   },
-   {
-    "employer": "USMI",
-    "total": 7500.0,
-    "count": 3
-   },
-   {
-    "employer": "US GOVERNMENT",
-    "total": 7000.0,
-    "count": 2
    }
   ],
   "committee_id": "C00573980",
   "source": "https://www.fec.gov/data/candidate/H6MS01131/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:05+00:00",
   "sizes": [
    {
     "size": 0,
@@ -28320,13 +28333,13 @@
  "T000193": {
   "candidate_id": "H4MS02068",
   "cycle": 2026,
-  "period": "2025-01-01 to 2026-10-14",
-  "receipts": 928245.03,
-  "disbursements": 1272252.92,
-  "cash_on_hand": 1282156.34,
-  "individual": 225194.66,
-  "pacs": 696291.33,
-  "party": 5500.0,
+  "period": "2025-01-01 to 2026-11-23",
+  "receipts": 1141360.15,
+  "disbursements": 1528205.94,
+  "cash_on_hand": 1239318.44,
+  "individual": 334297.14,
+  "pacs": 800103.97,
+  "party": 5700.0,
   "self_funded": 0,
   "top_employers": [
    {
@@ -28372,7 +28385,7 @@
   ],
   "committee_id": "C00279851",
   "source": "https://www.fec.gov/data/candidate/H4MS02068/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:05+00:00",
   "sizes": [
    {
     "size": 0,
@@ -28473,14 +28486,19 @@
     "count": 6
    },
    {
-    "employer": "ANDURIL INDUSTRIES, INC.",
-    "total": 10500.0,
-    "count": 5
+    "employer": "USMI",
+    "total": 14000.0,
+    "count": 4
    },
    {
     "employer": "SELF",
-    "total": 8821.78,
-    "count": 13
+    "total": 11674.32,
+    "count": 15
+   },
+   {
+    "employer": "ANDURIL INDUSTRIES, INC.",
+    "total": 10500.0,
+    "count": 5
    },
    {
     "employer": "ALPINE GROUP",
@@ -28488,24 +28506,14 @@
     "count": 4
    },
    {
-    "employer": "LANDMARK MANAGEMENT COMPANY",
+    "employer": "WAYPOINT CONSULTING, LLC",
     "total": 7000.0,
-    "count": 2
-   },
-   {
-    "employer": "SOUTHERN  PIPE & SUPPLY CO.",
-    "total": 7000.0,
-    "count": 2
-   },
-   {
-    "employer": "TOWER LOAN",
-    "total": 7000.0,
-    "count": 2
+    "count": 10
    }
   ],
   "committee_id": "C00665752",
   "source": "https://www.fec.gov/data/candidate/H8MS03125/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:05+00:00",
   "sizes": [
    {
     "size": 0,
@@ -28602,18 +28610,18 @@
    },
    {
     "employer": "NULL",
-    "total": 27300.0,
-    "count": 28
+    "total": 28300.0,
+    "count": 30
    },
    {
     "employer": "SEEMANN COMPOSITIES",
-    "total": 14015.0,
-    "count": 7
+    "total": 14515.0,
+    "count": 8
    },
    {
     "employer": "WAYPOINT CONSULTING",
-    "total": 8205.08,
-    "count": 13
+    "total": 8705.08,
+    "count": 14
    },
    {
     "employer": "OCEAN AERO",
@@ -28628,7 +28636,7 @@
   ],
   "committee_id": "C00776393",
   "source": "https://www.fec.gov/data/candidate/H2MS04258/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:05+00:00",
   "sizes": [
    {
     "size": 0,
@@ -28720,7 +28728,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/H4MT01041/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:05+00:00",
   "sizes": [],
   "states": [],
   "in_state": {
@@ -28784,7 +28792,7 @@
   ],
   "committee_id": "C00855288",
   "source": "https://www.fec.gov/data/candidate/H4MT02098/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -28917,7 +28925,7 @@
   ],
   "committee_id": "C00795211",
   "source": "https://www.fec.gov/data/candidate/H2NC02287/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -29018,27 +29026,27 @@
     "count": 4
    },
    {
+    "employer": "NAI TRIPROPERTIES",
+    "total": 10500.0,
+    "count": 3
+   },
+   {
+    "employer": "DIRECT CREATIVITY LLC",
+    "total": 10000.0,
+    "count": 4
+   },
+   {
     "employer": "PLAZA ASSOCIATES INC.",
     "total": 9000.0,
     "count": 10
    },
    {
-    "employer": "DIRECT CREATIVITY LLC",
-    "total": 7500.0,
-    "count": 3
+    "employer": "DEBNAM PROPERTY MANAGEMENT LLC",
+    "total": 7000.0,
+    "count": 2
    },
    {
     "employer": "ALSOP LOUIE PARTNERS",
-    "total": 7000.0,
-    "count": 2
-   },
-   {
-    "employer": "GIVE FORWARD FOUNDATION",
-    "total": 7000.0,
-    "count": 2
-   },
-   {
-    "employer": "DEBNAM PROPERTY MANAGEMENT LLC",
     "total": 7000.0,
     "count": 2
    },
@@ -29050,7 +29058,7 @@
   ],
   "committee_id": "C00729277",
   "source": "https://www.fec.gov/data/candidate/H0NC02125/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -29142,13 +29150,13 @@
   "top_employers": [
    {
     "employer": "NULL",
-    "total": 78592.0,
-    "count": 70
+    "total": 131062.0,
+    "count": 115
    },
    {
     "employer": "SELF",
-    "total": 27500.0,
-    "count": 28
+    "total": 31575.0,
+    "count": 33
    },
    {
     "employer": "UROLOGY CLINICS OF NORTH TEXAS",
@@ -29168,7 +29176,7 @@
   ],
   "committee_id": "C00697649",
   "source": "https://www.fec.gov/data/candidate/H0NC03172/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -29270,21 +29278,26 @@
    },
    {
     "employer": "UNC CHAPEL HILL",
-    "total": 5300.0,
-    "count": 24
+    "total": 5450.0,
+    "count": 27
    },
    {
     "employer": "DUKE UNIVERSITY",
-    "total": 5050.0,
-    "count": 15
+    "total": 5200.0,
+    "count": 17
    },
    {
-    "employer": "MANNING & ASSOCIATES PLLC",
+    "employer": "PEREGRINE 9 LLC",
+    "total": 3500.0,
+    "count": 14
+   },
+   {
+    "employer": "STACEY MINDICH PRODUCTIONS LLC",
     "total": 3500.0,
     "count": 1
    },
    {
-    "employer": "JACOBS INVESTMENT COMPANY LLC",
+    "employer": "ANTHROPIC PBC",
     "total": 3500.0,
     "count": 1
    },
@@ -29292,16 +29305,11 @@
     "employer": "MARKETING ASSOCIATES",
     "total": 3500.0,
     "count": 1
-   },
-   {
-    "employer": "FCR INC.",
-    "total": 3500.0,
-    "count": 1
    }
   ],
   "committee_id": "C00794727",
   "source": "https://www.fec.gov/data/candidate/H2NC06114/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -29384,8 +29392,8 @@
   "cycle": 2026,
   "period": "2025-01-01 to 2026-10-14",
   "receipts": 2189052.01,
-  "disbursements": 1610250.42,
-  "cash_on_hand": 3490070.17,
+  "disbursements": 1612252.42,
+  "cash_on_hand": 3488068.17,
   "individual": 1463722.55,
   "pacs": 593765.7,
   "party": 0.0,
@@ -29407,6 +29415,11 @@
     "count": 10
    },
    {
+    "employer": "ICI HOMES INC.",
+    "total": 14000.0,
+    "count": 2
+   },
+   {
     "employer": "AFFINITY LIVING GROUP",
     "total": 14000.0,
     "count": 4
@@ -29417,11 +29430,6 @@
     "count": 4
    },
    {
-    "employer": "ICI HOMES INC.",
-    "total": 14000.0,
-    "count": 2
-   },
-   {
     "employer": "APOLLO",
     "total": 13600.0,
     "count": 4
@@ -29429,7 +29437,7 @@
   ],
   "committee_id": "C00386748",
   "source": "https://www.fec.gov/data/candidate/H4NC05146/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -29520,6 +29528,11 @@
   "self_funded": 0,
   "top_employers": [
    {
+    "employer": "NULL",
+    "total": 21520.21,
+    "count": 16
+   },
+   {
     "employer": "SELF",
     "total": 16851.56,
     "count": 14
@@ -29535,24 +29548,19 @@
     "count": 4
    },
    {
-    "employer": "NULL",
-    "total": 10770.21,
-    "count": 10
+    "employer": "CHECKMATE GOVERNMENT RELATIONS",
+    "total": 8250.0,
+    "count": 7
    },
    {
-    "employer": "VETERANS GUARDIAN VA CLAIM CONSULTING",
-    "total": 7200.0,
+    "employer": "CHECKMATE GR",
+    "total": 7500.0,
     "count": 3
-   },
-   {
-    "employer": "DALE K CLINE CPA LLC",
-    "total": 7000.0,
-    "count": 2
    }
   ],
   "committee_id": "C00860064",
   "source": "https://www.fec.gov/data/candidate/H4NC06177/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -29648,29 +29656,29 @@
     "count": 4
    },
    {
+    "employer": "INDIAN TRIBE",
+    "total": 12300.0,
+    "count": 5
+   },
+   {
     "employer": "PEPPER CONTRACTING SERVICES INC",
     "total": 10500.0,
     "count": 3
    },
    {
-    "employer": "INDIAN TRIBE",
-    "total": 8800.0,
-    "count": 4
-   },
-   {
     "employer": "COASTAL KIA",
-    "total": 8000.0,
-    "count": 4
+    "total": 9000.0,
+    "count": 5
    },
    {
-    "employer": "CASSIDY AND ASSOCIATES",
-    "total": 7500.0,
-    "count": 5
+    "employer": "VACUUM TRUCK RENTALS, LLC",
+    "total": 8500.0,
+    "count": 3
    }
   ],
   "committee_id": "C00501643",
   "source": "https://www.fec.gov/data/candidate/H2NC07096/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -29751,12 +29759,12 @@
  "H001102": {
   "candidate_id": "H6NC09200",
   "cycle": 2026,
-  "period": "2025-01-01 to 2026-10-14",
-  "receipts": 1238724.33,
-  "disbursements": 934993.46,
-  "cash_on_hand": 411263.59,
-  "individual": 897255.5,
-  "pacs": 250500.01,
+  "period": "2025-01-01 to 2026-11-23",
+  "receipts": 1290817.43,
+  "disbursements": 1148469.88,
+  "cash_on_hand": 249880.27,
+  "individual": 924815.46,
+  "pacs": 273000.01,
   "party": 750.0,
   "self_funded": 0,
   "top_employers": [
@@ -29803,7 +29811,7 @@
   ],
   "committee_id": "C00850404",
   "source": "https://www.fec.gov/data/candidate/H6NC09200/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -29926,7 +29934,7 @@
   ],
   "committee_id": "C00504522",
   "source": "https://www.fec.gov/data/candidate/H2NC08185/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -30018,8 +30026,8 @@
   "top_employers": [
    {
     "employer": "WINKLEVOSS CAPITAL MANAGEMENT",
-    "total": 17300.0,
-    "count": 7
+    "total": 20600.0,
+    "count": 8
    },
    {
     "employer": "CORVID TECHNOLOGIES",
@@ -30037,24 +30045,24 @@
     "count": 4
    },
    {
+    "employer": "CPFRM LLC",
+    "total": 11500.0,
+    "count": 5
+   },
+   {
     "employer": "ANDURIL INDUSTRIES, INC.",
     "total": 10500.0,
     "count": 3
    },
    {
-    "employer": "ANTHROPIC",
-    "total": 10000.0,
-    "count": 4
-   },
-   {
     "employer": "C2 STRATEGIES",
-    "total": 9770.51,
-    "count": 7
+    "total": 10270.51,
+    "count": 8
    }
   ],
   "committee_id": "C00802298",
   "source": "https://www.fec.gov/data/candidate/H2NC13243/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:22+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -30187,7 +30195,7 @@
   ],
   "committee_id": "C00796433",
   "source": "https://www.fec.gov/data/candidate/H2NC14050/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -30315,7 +30323,7 @@
   ],
   "committee_id": "C00546358",
   "source": "https://www.fec.gov/data/candidate/H4NC12100/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -30426,19 +30434,19 @@
     "count": 3
    },
    {
+    "employer": "WOMEN'S HEALTH ALLIANCE",
+    "total": 7000.0,
+    "count": 4
+   },
+   {
     "employer": "JOHNSON LEXUS",
     "total": 7000.0,
     "count": 2
-   },
-   {
-    "employer": "SMITH ANDERSON",
-    "total": 7000.0,
-    "count": 6
    }
   ],
   "committee_id": "C00855361",
   "source": "https://www.fec.gov/data/candidate/H4NC13116/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -30529,12 +30537,22 @@
   "self_funded": 0,
   "top_employers": [
    {
-    "employer": "POB VENTURES",
-    "total": 10500.0,
+    "employer": "US DEVELOPMENTS LLC",
+    "total": 12000.0,
     "count": 3
    },
    {
-    "employer": "SMI SYSTEMS",
+    "employer": "KENNEY COMPANIES",
+    "total": 11500.0,
+    "count": 4
+   },
+   {
+    "employer": "CHARLOTTE PIPE & FOUNDRY",
+    "total": 11300.0,
+    "count": 8
+   },
+   {
+    "employer": "ALG SENIOR LLC",
     "total": 10500.0,
     "count": 3
    },
@@ -30544,29 +30562,19 @@
     "count": 3
    },
    {
-    "employer": "ALG SENIOR LLC",
+    "employer": "POB VENTURES",
     "total": 10500.0,
     "count": 3
    },
    {
-    "employer": "KENNEY COMPANIES",
-    "total": 9000.0,
-    "count": 3
-   },
-   {
-    "employer": "CPFRM LLC",
-    "total": 8500.0,
-    "count": 4
-   },
-   {
-    "employer": "COINBASE",
-    "total": 8000.0,
+    "employer": "SMI SYSTEMS",
+    "total": 10500.0,
     "count": 3
    }
   ],
   "committee_id": "C00856005",
   "source": "https://www.fec.gov/data/candidate/H4NC14015/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -30694,7 +30702,7 @@
   ],
   "committee_id": "C00869370",
   "source": "https://www.fec.gov/data/candidate/H4ND00061/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -30786,23 +30794,13 @@
   "top_employers": [
    {
     "employer": "NULL",
-    "total": 52498.67,
-    "count": 29
+    "total": 53748.67,
+    "count": 31
    },
    {
     "employer": "SELF",
-    "total": 31250.0,
-    "count": 25
-   },
-   {
-    "employer": "HAWKINS CONSTRUCTION COMPANY",
-    "total": 14000.0,
-    "count": 4
-   },
-   {
-    "employer": "ARNOLD VENTURES",
-    "total": 14000.0,
-    "count": 4
+    "total": 32000.0,
+    "count": 27
    },
    {
     "employer": "SUMMIT AGRICULTURAL GROUP",
@@ -30810,7 +30808,17 @@
     "count": 4
    },
    {
+    "employer": "HAWKINS CONSTRUCTION COMPANY",
+    "total": 14000.0,
+    "count": 4
+   },
+   {
     "employer": "SANDHILLS PUBLISHING",
+    "total": 14000.0,
+    "count": 4
+   },
+   {
+    "employer": "ARNOLD VENTURES",
     "total": 14000.0,
     "count": 4
    },
@@ -30827,7 +30835,7 @@
   ],
   "committee_id": "C00801241",
   "source": "https://www.fec.gov/data/candidate/H2NE01118/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -30950,7 +30958,7 @@
   ],
   "committee_id": "C00575167",
   "source": "https://www.fec.gov/data/candidate/H6NE02125/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -31031,12 +31039,12 @@
  "S001172": {
   "candidate_id": "H6NE03115",
   "cycle": 2026,
-  "period": "2025-01-01 to 2026-10-14",
-  "receipts": 2246593.11,
-  "disbursements": 2073259.02,
-  "cash_on_hand": 1101567.09,
-  "individual": 442147.2,
-  "pacs": 1619000.0,
+  "period": "2025-01-01 to 2026-11-23",
+  "receipts": 2369484.75,
+  "disbursements": 2243335.82,
+  "cash_on_hand": 1054381.93,
+  "individual": 459849.14,
+  "pacs": 1711500.0,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -31073,7 +31081,7 @@
   ],
   "committee_id": "C00412890",
   "source": "https://www.fec.gov/data/candidate/H6NE03115/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [
    {
     "size": 0,
@@ -31186,7 +31194,7 @@
   ],
   "committee_id": "C00660464",
   "source": "https://www.fec.gov/data/candidate/H8NH01210/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:06+00:00",
   "sizes": [],
   "states": [],
   "in_state": {
@@ -31252,7 +31260,7 @@
   ],
   "committee_id": "C00878454",
   "source": "https://www.fec.gov/data/candidate/H4NH02399/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -31348,24 +31356,19 @@
     "count": 5
    },
    {
-    "employer": "APOLLO",
-    "total": 15500.0,
-    "count": 5
-   },
-   {
     "employer": "THE FOUR B'S",
     "total": 15500.0,
     "count": 5
    },
    {
-    "employer": "VIRTUA HEALTH",
-    "total": 11500.0,
-    "count": 23
+    "employer": "APOLLO",
+    "total": 15500.0,
+    "count": 5
    },
    {
-    "employer": "BACH ASSOCIATES, PC",
-    "total": 10500.0,
-    "count": 3
+    "employer": "VIRTUA HEALTH",
+    "total": 12000.0,
+    "count": 24
    },
    {
     "employer": "HOLT LOGISTICS CORP",
@@ -31373,14 +31376,19 @@
     "count": 3
    },
    {
-    "employer": "CONNER STRONG & BUCKELEW",
+    "employer": "WINNING STRATEGIES WASHINGTON",
+    "total": 10500.0,
+    "count": 6
+   },
+   {
+    "employer": "BACH ASSOCIATES, PC",
     "total": 10500.0,
     "count": 3
    }
   ],
   "committee_id": "C00558320",
   "source": "https://www.fec.gov/data/candidate/H4NJ01084/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -31472,18 +31480,23 @@
   "top_employers": [
    {
     "employer": "NULL",
-    "total": 172114.0,
-    "count": 258
+    "total": 210720.0,
+    "count": 331
    },
    {
     "employer": "ENTREPRENEUR",
-    "total": 26114.0,
-    "count": 56
+    "total": 26864.0,
+    "count": 61
    },
    {
     "employer": "COOPER UNIVERSITY HEALTH CARE",
     "total": 10500.0,
     "count": 4
+   },
+   {
+    "employer": "MONZO CATANESE HILLEGASS",
+    "total": 10250.0,
+    "count": 5
    },
    {
     "employer": "PULSE VASCULAR",
@@ -31499,16 +31512,11 @@
     "employer": "BURKE MOTOR GROUP",
     "total": 8561.52,
     "count": 5
-   },
-   {
-    "employer": "CAPE MAY WHALE WATCHER",
-    "total": 7500.0,
-    "count": 3
    }
   ],
   "committee_id": "C00661868",
   "source": "https://www.fec.gov/data/candidate/H8NJ02166/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -31599,19 +31607,24 @@
   "self_funded": 0,
   "top_employers": [
    {
+    "employer": "BGR GROUP",
+    "total": 9500.0,
+    "count": 13
+   },
+   {
     "employer": "WINNING STRATEGIES WASHINGTON",
     "total": 9300.0,
     "count": 6
    },
    {
-    "employer": "BGR GROUP",
-    "total": 8500.0,
-    "count": 11
-   },
-   {
     "employer": "NEUROSURGEONS OF NEW JERSEY",
     "total": 7413.44,
     "count": 5
+   },
+   {
+    "employer": "MASS GENERAL HOSPITAL",
+    "total": 7000.0,
+    "count": 2
    },
    {
     "employer": "RUTAN MECHANICAL LLC",
@@ -31620,11 +31633,6 @@
    },
    {
     "employer": "NEW JERSEY SENATE",
-    "total": 7000.0,
-    "count": 2
-   },
-   {
-    "employer": "MASS GENERAL HOSPITAL",
     "total": 7000.0,
     "count": 2
    },
@@ -31641,7 +31649,7 @@
   ],
   "committee_id": "C00859496",
   "source": "https://www.fec.gov/data/candidate/H4NJ03080/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -31774,7 +31782,7 @@
   ],
   "committee_id": "C00096412",
   "source": "https://www.fec.gov/data/candidate/H8NJ04014/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -31902,7 +31910,7 @@
   ],
   "committee_id": "C00573949",
   "source": "https://www.fec.gov/data/candidate/H6NJ05171/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -32035,7 +32043,7 @@
   ],
   "committee_id": "C00226928",
   "source": "https://www.fec.gov/data/candidate/H8NJ03073/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -32153,7 +32161,7 @@
   ],
   "committee_id": "C00703058",
   "source": "https://www.fec.gov/data/candidate/H0NJ07261/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -32245,8 +32253,8 @@
   "top_employers": [
    {
     "employer": "SELF",
-    "total": 55996.0,
-    "count": 61
+    "total": 59646.0,
+    "count": 65
    },
    {
     "employer": "LOWENSTEIN SANDLER LLP",
@@ -32276,7 +32284,7 @@
   ],
   "committee_id": "C00799767",
   "source": "https://www.fec.gov/data/candidate/H2NJ08232/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -32394,7 +32402,7 @@
   ],
   "committee_id": "C00887547",
   "source": "https://www.fec.gov/data/candidate/H4NJ09194/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:23+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -32517,7 +32525,7 @@
   ],
   "committee_id": "C00878603",
   "source": "https://www.fec.gov/data/candidate/H4NJ10176/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -32609,8 +32617,13 @@
   "top_employers": [
    {
     "employer": "SELF",
-    "total": 58471.68,
-    "count": 115
+    "total": 71347.68,
+    "count": 153
+   },
+   {
+    "employer": "5000 BROADWAY PRODUCTIONS",
+    "total": 14000.0,
+    "count": 4
    },
    {
     "employer": "KESSLER SCHNEIDER",
@@ -32618,29 +32631,24 @@
     "count": 3
    },
    {
-    "employer": "5000 BROADWAY PRODUCTIONS",
-    "total": 10500.0,
+    "employer": "WOODLAND PARK PEDS",
+    "total": 9500.0,
+    "count": 7
+   },
+   {
+    "employer": "HSBC",
+    "total": 7016.0,
     "count": 3
    },
    {
-    "employer": "DAVID SCHNEIDER",
+    "employer": "THE HELLER GROUP",
     "total": 7000.0,
     "count": 2
-   },
-   {
-    "employer": "WILLOW LAKE DAY CAMP",
-    "total": 7000.0,
-    "count": 2
-   },
-   {
-    "employer": "STONE SOUP",
-    "total": 6500.0,
-    "count": 4
    }
   ],
   "committee_id": "C00927681",
   "source": "https://www.fec.gov/data/candidate/H6NJ11286/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -32732,7 +32740,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/H4NJ12149/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [],
   "states": [],
   "in_state": {
@@ -32806,7 +32814,7 @@
   ],
   "committee_id": "C00765099",
   "source": "https://www.fec.gov/data/candidate/H2NM01144/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -32934,7 +32942,7 @@
   ],
   "committee_id": "C00789404",
   "source": "https://www.fec.gov/data/candidate/H2NM02191/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -33047,7 +33055,7 @@
   ],
   "committee_id": "C00704049",
   "source": "https://www.fec.gov/data/candidate/H0NM03102/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:07+00:00",
   "sizes": [
    {
     "size": 0,
@@ -33139,8 +33147,8 @@
   "top_employers": [
    {
     "employer": "EO SOLUTIONS",
-    "total": 28000.0,
-    "count": 8
+    "total": 31500.0,
+    "count": 9
    },
    {
     "employer": "NULL",
@@ -33158,24 +33166,24 @@
     "count": 3
    },
    {
-    "employer": "ART ADVISORS LLC",
+    "employer": "UNIVERSITY OF TEXAS AT AUSTIN",
     "total": 7000.0,
     "count": 2
    },
    {
-    "employer": "THE BAUPOST GROUP",
+    "employer": "MORGAN STANLEY",
     "total": 7000.0,
     "count": 2
    },
    {
-    "employer": "SCHUSTERMAN INTERESTS LLC",
+    "employer": "PDT PARTNERS",
     "total": 7000.0,
     "count": 2
    }
   ],
   "committee_id": "C00499467",
   "source": "https://www.fec.gov/data/candidate/H8NV03036/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -33311,7 +33319,7 @@
   ],
   "committee_id": "C00496760",
   "source": "https://www.fec.gov/data/candidate/H2NV02395/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -33434,7 +33442,7 @@
   ],
   "committee_id": "C00655613",
   "source": "https://www.fec.gov/data/candidate/H6NV04020/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -33567,7 +33575,7 @@
   ],
   "committee_id": "C00668228",
   "source": "https://www.fec.gov/data/candidate/H2NV04011/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -33685,7 +33693,7 @@
   ],
   "committee_id": "C00806018",
   "source": "https://www.fec.gov/data/candidate/H2NY01190/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -33771,7 +33779,7 @@
   "disbursements": 2916343.28,
   "cash_on_hand": 2686930.3,
   "individual": 850843.74,
-  "pacs": 2228500.0,
+  "pacs": 2223500.0,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -33813,7 +33821,7 @@
   ],
   "committee_id": "C00729954",
   "source": "https://www.fec.gov/data/candidate/H0NY02234/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -33941,7 +33949,7 @@
   ],
   "committee_id": "C00607200",
   "source": "https://www.fec.gov/data/candidate/H6NY03247/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -34033,7 +34041,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/H4NY04158/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [],
   "states": [],
   "in_state": {
@@ -34099,7 +34107,7 @@
   ],
   "committee_id": "C00430991",
   "source": "https://www.fec.gov/data/candidate/H8NY06048/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -34227,7 +34235,7 @@
   ],
   "committee_id": "C00516666",
   "source": "https://www.fec.gov/data/candidate/H2NY06116/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -34355,7 +34363,7 @@
   ],
   "committee_id": "C00271312",
   "source": "https://www.fec.gov/data/candidate/H2NY00010/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -34483,7 +34491,7 @@
   ],
   "committee_id": "C00503052",
   "source": "https://www.fec.gov/data/candidate/H2NY10092/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -34616,7 +34624,7 @@
   ],
   "committee_id": "C00415331",
   "source": "https://www.fec.gov/data/candidate/H4NY11138/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:24+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -34749,7 +34757,7 @@
   ],
   "committee_id": "C00816660",
   "source": "https://www.fec.gov/data/candidate/H2NY10308/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:25+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -34872,7 +34880,7 @@
   ],
   "committee_id": "C00694778",
   "source": "https://www.fec.gov/data/candidate/H0NY11078/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:25+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -35005,7 +35013,7 @@
   ],
   "committee_id": "C00290825",
   "source": "https://www.fec.gov/data/candidate/H2NY17071/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:25+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -35131,7 +35139,7 @@
   ],
   "committee_id": "C00701953",
   "source": "https://www.fec.gov/data/candidate/H2NY13096/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:25+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -35259,7 +35267,7 @@
   ],
   "committee_id": "C00639591",
   "source": "https://www.fec.gov/data/candidate/H8NY15148/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:25+00:00",
+  "fetched": "2026-12-03T17:08+00:00",
   "sizes": [
    {
     "size": 0,
@@ -35361,8 +35369,8 @@
    },
    {
     "employer": "NULL",
-    "total": 67500.0,
-    "count": 35
+    "total": 79000.0,
+    "count": 40
    },
    {
     "employer": "CEO",
@@ -35377,7 +35385,7 @@
   ],
   "committee_id": "C00699744",
   "source": "https://www.fec.gov/data/candidate/H0NY15160/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:25+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -35469,8 +35477,8 @@
   "top_employers": [
    {
     "employer": "SELF",
-    "total": 15434.0,
-    "count": 77
+    "total": 18673.0,
+    "count": 95
    },
    {
     "employer": "FIRST MANHATTAN",
@@ -35483,29 +35491,29 @@
     "count": 2
    },
    {
-    "employer": "ATALAN CAPITAL",
-    "total": 3500.0,
-    "count": 1
-   },
-   {
-    "employer": "R.A. COHEN & ASSOCIATES, INC.",
-    "total": 3500.0,
-    "count": 1
-   },
-   {
     "employer": "SARACHEK LAW FIRM",
     "total": 3500.0,
     "count": 2
    },
    {
-    "employer": "CBRE",
+    "employer": "SUTHERLAND CAPITAL MGMT. INC",
+    "total": 3500.0,
+    "count": 1
+   },
+   {
+    "employer": "GFP DEVELOPMENT LLC",
+    "total": 3500.0,
+    "count": 1
+   },
+   {
+    "employer": "ATALAN CAPITAL",
     "total": 3500.0,
     "count": 1
    }
   ],
   "committee_id": "C00859041",
   "source": "https://www.fec.gov/data/candidate/H4NY16087/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:25+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -35586,12 +35594,12 @@
  "L000599": {
   "candidate_id": "H2NY17162",
   "cycle": 2026,
-  "period": "2025-01-01 to 2026-10-14",
-  "receipts": 10317627.15,
-  "disbursements": 8527471.61,
-  "cash_on_hand": 1959524.06,
-  "individual": 3971573.1,
-  "pacs": 2488284.73,
+  "period": "2025-01-01 to 2026-11-23",
+  "receipts": 11145981.43,
+  "disbursements": 10838114.11,
+  "cash_on_hand": 477235.84,
+  "individual": 4463145.87,
+  "pacs": 2717669.1,
   "party": 10270.0,
   "self_funded": 0,
   "top_employers": [
@@ -35633,7 +35641,7 @@
   ],
   "committee_id": "C00815415",
   "source": "https://www.fec.gov/data/candidate/H2NY17162/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:25+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -35766,7 +35774,7 @@
   ],
   "committee_id": "C00815290",
   "source": "https://www.fec.gov/data/candidate/H8NY19223/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:25+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -35902,7 +35910,7 @@
   ],
   "committee_id": "C00793760",
   "source": "https://www.fec.gov/data/candidate/H8NY22177/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:25+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -35983,12 +35991,12 @@
  "T000469": {
   "candidate_id": "H8NY21203",
   "cycle": 2026,
-  "period": "2025-01-01 to 2026-10-14",
-  "receipts": 1247202.32,
-  "disbursements": 1355968.23,
-  "cash_on_hand": 490736.0,
-  "individual": 426101.29,
-  "pacs": 818555.0,
+  "period": "2025-01-01 to 2026-11-23",
+  "receipts": 1326190.65,
+  "disbursements": 1420730.64,
+  "cash_on_hand": 504961.92,
+  "individual": 453985.63,
+  "pacs": 869555.0,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -35998,12 +36006,12 @@
     "count": 3
    },
    {
-    "employer": "NOT-EMPLOYED",
+    "employer": "POET PAC",
     "total": 7000.0,
     "count": 2
    },
    {
-    "employer": "POET PAC",
+    "employer": "NOT-EMPLOYED",
     "total": 7000.0,
     "count": 2
    },
@@ -36013,29 +36021,29 @@
     "count": 2
    },
    {
+    "employer": "NY STATE BROADCASTERS ASSOCIATION",
+    "total": 4100.0,
+    "count": 2
+   },
+   {
+    "employer": "PLUG POWER, INC.",
+    "total": 2750.0,
+    "count": 6
+   },
+   {
     "employer": "OPEN SPACE INSTITUTE",
     "total": 2500.0,
     "count": 5
    },
    {
-    "employer": "GOLUB CORPORATION",
-    "total": 2250.0,
-    "count": 3
-   },
-   {
-    "employer": "PLUG POWER, INC.",
-    "total": 2250.0,
-    "count": 5
-   },
-   {
-    "employer": "HIPPO'S HOME ENTERTAINMENT",
-    "total": 2000.0,
-    "count": 2
+    "employer": "S.C. JOHNSON & SON, INC.",
+    "total": 2500.0,
+    "count": 1
    }
   ],
   "committee_id": "C00450049",
   "source": "https://www.fec.gov/data/candidate/H8NY21203/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:25+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -36153,7 +36161,7 @@
   ],
   "committee_id": "C00547893",
   "source": "https://www.fec.gov/data/candidate/H4NY21079/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:25+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -36286,7 +36294,7 @@
   ],
   "committee_id": "C00845461",
   "source": "https://www.fec.gov/data/candidate/H4NY22085/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:25+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -36422,7 +36430,7 @@
   ],
   "committee_id": "C00817932",
   "source": "https://www.fec.gov/data/candidate/H2NY23228/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -36550,7 +36558,7 @@
   ],
   "committee_id": "C00632828",
   "source": "https://www.fec.gov/data/candidate/H4NY22051/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -36642,8 +36650,8 @@
   "top_employers": [
    {
     "employer": "UNIVERSITY OF ROCHESTER",
-    "total": 35400.0,
-    "count": 39
+    "total": 36950.0,
+    "count": 42
    },
    {
     "employer": "L3HARRIS TECHNOLOGIES, INC.",
@@ -36656,9 +36664,14 @@
     "count": 4
    },
    {
-    "employer": "BLACKSTONE",
-    "total": 10500.0,
-    "count": 3
+    "employer": "EOPTIC",
+    "total": 14000.0,
+    "count": 4
+   },
+   {
+    "employer": "ROCHESTER REGIONAL HEALTH",
+    "total": 13312.5,
+    "count": 18
    },
    {
     "employer": "CONSTELLATION BRANDS",
@@ -36671,19 +36684,14 @@
     "count": 4
    },
    {
-    "employer": "EOPTIC",
+    "employer": "BLACKSTONE",
     "total": 10500.0,
     "count": 3
-   },
-   {
-    "employer": "ROCHESTER REGIONAL HEALTH",
-    "total": 9250.0,
-    "count": 11
    }
   ],
   "committee_id": "C00675108",
   "source": "https://www.fec.gov/data/candidate/H8NY25105/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -36811,7 +36819,7 @@
   ],
   "committee_id": "C00856526",
   "source": "https://www.fec.gov/data/candidate/H4NY26078/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -36939,7 +36947,7 @@
   ],
   "committee_id": "C00800276",
   "source": "https://www.fec.gov/data/candidate/H2OH01194/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -37072,7 +37080,7 @@
   ],
   "committee_id": "C00860213",
   "source": "https://www.fec.gov/data/candidate/H4OH02248/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -37153,12 +37161,12 @@
  "B001281": {
   "candidate_id": "H2OH03125",
   "cycle": 2026,
-  "period": "2025-01-01 to 2026-10-14",
-  "receipts": 1454156.27,
-  "disbursements": 1434993.08,
-  "cash_on_hand": 2731736.69,
-  "individual": 388040.23,
-  "pacs": 1054216.66,
+  "period": "2025-01-01 to 2026-11-23",
+  "receipts": 1639373.7,
+  "disbursements": 1770042.6,
+  "cash_on_hand": 2581904.6,
+  "individual": 457207.66,
+  "pacs": 1170266.66,
   "party": 2800.0,
   "self_funded": 0,
   "top_employers": [
@@ -37168,22 +37176,22 @@
     "count": 22
    },
    {
-    "employer": "ANDURIL INDUSTRIES",
-    "total": 7000.0,
-    "count": 2
-   },
-   {
-    "employer": "NEWSWEB CORPORATION",
-    "total": 7000.0,
-    "count": 2
-   },
-   {
     "employer": "ROCKET COMPANIES LLC",
     "total": 7000.0,
     "count": 2
    },
    {
     "employer": "NATIONWIDE FINANCIAL",
+    "total": 7000.0,
+    "count": 2
+   },
+   {
+    "employer": "ANDURIL INDUSTRIES",
+    "total": 7000.0,
+    "count": 2
+   },
+   {
+    "employer": "NEWSWEB CORPORATION",
     "total": 7000.0,
     "count": 2
    },
@@ -37205,7 +37213,7 @@
   ],
   "committee_id": "C00507368",
   "source": "https://www.fec.gov/data/candidate/H2OH03125/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:09+00:00",
   "sizes": [
    {
     "size": 0,
@@ -37333,7 +37341,7 @@
   ],
   "committee_id": "C00416594",
   "source": "https://www.fec.gov/data/candidate/H6OH04082/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:10+00:00",
   "sizes": [
    {
     "size": 0,
@@ -37466,7 +37474,7 @@
   ],
   "committee_id": "C00438697",
   "source": "https://www.fec.gov/data/candidate/H8OH05036/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:10+00:00",
   "sizes": [
    {
     "size": 0,
@@ -37599,7 +37607,7 @@
   ],
   "committee_id": "C00858415",
   "source": "https://www.fec.gov/data/candidate/H4OH06165/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:10+00:00",
   "sizes": [
    {
     "size": 0,
@@ -37690,14 +37698,14 @@
   "self_funded": 1000000.0,
   "top_employers": [
    {
+    "employer": "NULL",
+    "total": 35585.09,
+    "count": 19
+   },
+   {
     "employer": "KKR",
     "total": 35000.0,
     "count": 10
-   },
-   {
-    "employer": "NULL",
-    "total": 30500.0,
-    "count": 15
    },
    {
     "employer": "BGR GROUP",
@@ -37705,12 +37713,17 @@
     "count": 13
    },
    {
+    "employer": "JANE STREET",
+    "total": 14000.0,
+    "count": 4
+   },
+   {
     "employer": "MARQUIS MANAGEMENT INC.",
     "total": 14000.0,
     "count": 4
    },
    {
-    "employer": "JANE STREET",
+    "employer": "HASLAM SPORTS GROUP",
     "total": 14000.0,
     "count": 4
    },
@@ -37718,16 +37731,11 @@
     "employer": "APOLLO GLOBAL MANAGEMENT",
     "total": 13000.0,
     "count": 5
-   },
-   {
-    "employer": "GBX GROUP",
-    "total": 11850.0,
-    "count": 12
    }
   ],
   "committee_id": "C00770818",
   "source": "https://www.fec.gov/data/candidate/H2OH16051/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:10+00:00",
   "sizes": [
    {
     "size": 0,
@@ -37855,7 +37863,7 @@
   ],
   "committee_id": "C00600718",
   "source": "https://www.fec.gov/data/candidate/H6OH08315/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:10+00:00",
   "sizes": [
    {
     "size": 0,
@@ -37968,7 +37976,7 @@
   ],
   "committee_id": "C00154625",
   "source": "https://www.fec.gov/data/candidate/H2OH09031/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:10+00:00",
   "sizes": [
    {
     "size": 0,
@@ -38060,8 +38068,13 @@
   "top_employers": [
    {
     "employer": "NULL",
-    "total": 29200.0,
-    "count": 19
+    "total": 39054.94,
+    "count": 32
+   },
+   {
+    "employer": "CARESOURCE",
+    "total": 14750.0,
+    "count": 8
    },
    {
     "employer": "GOSIGER INC",
@@ -38079,29 +38092,24 @@
     "count": 6
    },
    {
+    "employer": "SIERRA NEVADA CORP",
+    "total": 14000.0,
+    "count": 4
+   },
+   {
+    "employer": "RADIANCE TECHNOLOGIES",
+    "total": 12500.0,
+    "count": 19
+   },
+   {
     "employer": "BERRY INVESTMENTS",
     "total": 12000.0,
-    "count": 4
-   },
-   {
-    "employer": "CARESOURCE",
-    "total": 11250.0,
-    "count": 4
-   },
-   {
-    "employer": "DRAGOONITCN",
-    "total": 10750.0,
-    "count": 5
-   },
-   {
-    "employer": "SAWDEY SOLUTION SERVICES",
-    "total": 9100.0,
     "count": 4
    }
   ],
   "committee_id": "C00373001",
   "source": "https://www.fec.gov/data/candidate/H2OH03067/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:10+00:00",
   "sizes": [
    {
     "size": 0,
@@ -38198,8 +38206,8 @@
    },
    {
     "employer": "SELF",
-    "total": 11722.0,
-    "count": 57
+    "total": 12848.0,
+    "count": 67
    },
    {
     "employer": "BGR GROUP",
@@ -38207,9 +38215,9 @@
     "count": 6
    },
    {
-    "employer": "GOLDBERG COMPANIES",
+    "employer": "THE NRP GROUP LLC",
     "total": 7000.0,
-    "count": 5
+    "count": 3
    },
    {
     "employer": "MCCAULLEY & COMPANY",
@@ -38217,19 +38225,19 @@
     "count": 2
    },
    {
+    "employer": "BLUE POINT CAPITAL",
+    "total": 7000.0,
+    "count": 2
+   },
+   {
     "employer": "RIVERSIDE",
     "total": 7000.0,
     "count": 3
-   },
-   {
-    "employer": "SELF EEMPLOYED",
-    "total": 7000.0,
-    "count": 2
    }
   ],
   "committee_id": "C00764381",
   "source": "https://www.fec.gov/data/candidate/H2OH11169/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:10+00:00",
   "sizes": [
    {
     "size": 0,
@@ -38321,8 +38329,8 @@
   "top_employers": [
    {
     "employer": "NULL",
-    "total": 41700.0,
-    "count": 46
+    "total": 77770.0,
+    "count": 80
    },
    {
     "employer": "ARIEL CORPORATION",
@@ -38330,29 +38338,29 @@
     "count": 4
    },
    {
+    "employer": "SELF",
+    "total": 17500.0,
+    "count": 13
+   },
+   {
     "employer": "KIMBLE COMPANIES",
     "total": 14750.0,
     "count": 6
    },
    {
-    "employer": "SELF",
-    "total": 12000.0,
-    "count": 9
+    "employer": "THE UROLOGY GROUP",
+    "total": 11500.0,
+    "count": 22
    },
    {
-    "employer": "ARNOLD VENTURES",
-    "total": 10500.0,
-    "count": 3
-   },
-   {
-    "employer": "BGR GROUP",
-    "total": 8800.0,
-    "count": 5
+    "employer": "MISSION STRATEGIES",
+    "total": 11500.0,
+    "count": 8
    }
   ],
   "committee_id": "C00662650",
   "source": "https://www.fec.gov/data/candidate/H8OH12180/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:10+00:00",
   "sizes": [
    {
     "size": 0,
@@ -38480,7 +38488,7 @@
   ],
   "committee_id": "C00801274",
   "source": "https://www.fec.gov/data/candidate/H2OH13264/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:10+00:00",
   "sizes": [
    {
     "size": 0,
@@ -38571,14 +38579,14 @@
   "self_funded": 0,
   "top_employers": [
    {
+    "employer": "NULL",
+    "total": 29930.0,
+    "count": 14
+   },
+   {
     "employer": "SELF",
     "total": 28130.0,
     "count": 15
-   },
-   {
-    "employer": "NULL",
-    "total": 26442.5,
-    "count": 14
    },
    {
     "employer": "K & D",
@@ -38601,19 +38609,19 @@
     "count": 4
    },
    {
-    "employer": "ANDURIL INDUSTRIES, INC.",
+    "employer": "BLACKSTONE",
     "total": 7000.0,
     "count": 2
    },
    {
-    "employer": "APOLLO MANAGEMENT",
+    "employer": "CROSS POTOMAC CONSULTING",
     "total": 7000.0,
-    "count": 2
+    "count": 4
    }
   ],
   "committee_id": "C00527457",
   "source": "https://www.fec.gov/data/candidate/H2OH14064/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:10+00:00",
   "sizes": [
    {
     "size": 0,
@@ -38746,7 +38754,7 @@
   ],
   "committee_id": "C00779603",
   "source": "https://www.fec.gov/data/candidate/H2OH15228/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:26+00:00",
+  "fetched": "2026-12-03T17:11+00:00",
   "sizes": [
    {
     "size": 0,
@@ -38997,7 +39005,7 @@
   ],
   "committee_id": "C00812974",
   "source": "https://www.fec.gov/data/candidate/H2OK02315/?cycle=2026&election_full=true",
-  "fetched": "2026-11-28T20:27+00:00",
+  "fetched": "2026-12-03T17:11+00:00",
   "sizes": [
    {
     "size": 0,
@@ -39118,7 +39126,7 @@
   ],
   "committee_id": "C00287912",
   "source": "https://www.fec.gov/data/candidate/H4OK06056/?cycle=2026&election_full=true",
-  "fetched": "2026-11-29T20:39+00:00",
+  "fetched": "2026-12-03T17:11+00:00",
   "sizes": [
    {
     "size": 0,
@@ -39210,13 +39218,13 @@
   "top_employers": [
    {
     "employer": "INDIAN TRIBE",
-    "total": 187150.0,
-    "count": 78
+    "total": 197150.0,
+    "count": 82
    },
    {
     "employer": "SELF",
-    "total": 137829.0,
-    "count": 128
+    "total": 148756.0,
+    "count": 142
    },
    {
     "employer": "LOCKHEED MARTIN",
@@ -39251,7 +39259,7 @@
   ],
   "committee_id": "C00379735",
   "source": "https://www.fec.gov/data/candidate/H2OK04055/?cycle=2026&election_full=true",
-  "fetched": "2026-11-29T20:39+00:00",
+  "fetched": "2026-12-03T17:11+00:00",
   "sizes": [
    {
     "size": 0,
@@ -39379,7 +39387,7 @@
   ],
   "committee_id": "C00703843",
   "source": "https://www.fec.gov/data/candidate/H0OK05205/?cycle=2026&election_full=true",
-  "fetched": "2026-11-29T20:39+00:00",
+  "fetched": "2026-12-03T17:11+00:00",
   "sizes": [
    {
     "size": 0,
@@ -39471,33 +39479,33 @@
   "top_employers": [
    {
     "employer": "SELF",
-    "total": 16550.0,
-    "count": 39
+    "total": 23570.0,
+    "count": 47
    },
    {
     "employer": "VERNIER SCIENCE EDUCATION",
-    "total": 11000.0,
+    "total": 11400.0,
+    "count": 6
+   },
+   {
+    "employer": "NULL",
+    "total": 9050.0,
     "count": 5
    },
    {
     "employer": "METRO WEST AMBULA",
-    "total": 7000.0,
-    "count": 2
+    "total": 7800.0,
+    "count": 3
    },
    {
     "employer": "DIGITAL VISION INC",
     "total": 5849.0,
     "count": 6
-   },
-   {
-    "employer": "NULL",
-    "total": 5550.0,
-    "count": 4
    }
   ],
   "committee_id": "C00500421",
   "source": "https://www.fec.gov/data/candidate/H2OR01133/?cycle=2026&election_full=true",
-  "fetched": "2026-11-29T20:39+00:00",
+  "fetched": "2026-12-03T17:11+00:00",
   "sizes": [
    {
     "size": 0,
@@ -39589,13 +39597,18 @@
   "top_employers": [
    {
     "employer": "NULL",
-    "total": 51700.0,
-    "count": 20
+    "total": 56700.0,
+    "count": 23
    },
    {
     "employer": "SELF",
-    "total": 10500.0,
-    "count": 8
+    "total": 12500.0,
+    "count": 11
+   },
+   {
+    "employer": "MARQUIS COMPANIES",
+    "total": 7000.0,
+    "count": 2
    },
    {
     "employer": "SOUTH FORK RANCH",
@@ -39611,16 +39624,11 @@
     "employer": "FRERES ENGINEERED WOOD",
     "total": 7000.0,
     "count": 2
-   },
-   {
-    "employer": "EDW C. LEVY CO.",
-    "total": 6600.0,
-    "count": 2
    }
   ],
   "committee_id": "C00725465",
   "source": "https://www.fec.gov/data/candidate/H0OR02127/?cycle=2026&election_full=true",
-  "fetched": "2026-11-29T20:39+00:00",
+  "fetched": "2026-12-03T17:11+00:00",
   "sizes": [
    {
     "size": 0,
@@ -39712,13 +39720,13 @@
   "top_employers": [
    {
     "employer": "SELF",
-    "total": 30695.0,
-    "count": 46
+    "total": 34885.0,
+    "count": 54
    },
    {
     "employer": "NULL",
-    "total": 17850.0,
-    "count": 16
+    "total": 32000.0,
+    "count": 23
    },
    {
     "employer": "DIGITAL VISION INC",
@@ -39727,28 +39735,28 @@
    },
    {
     "employer": "VERNIER SCIENCE EDUCATION",
-    "total": 13500.0,
-    "count": 7
+    "total": 13900.0,
+    "count": 8
    },
    {
     "employer": "OHSU",
-    "total": 8421.99,
-    "count": 28
+    "total": 9321.99,
+    "count": 38
+   },
+   {
+    "employer": "ACCELERATE STRATEGIES",
+    "total": 8300.0,
+    "count": 7
    },
    {
     "employer": "MINERVA VENTURES LLC",
     "total": 7600.0,
     "count": 4
-   },
-   {
-    "employer": "ADVOCACY ASSOCIATES",
-    "total": 7500.0,
-    "count": 4
    }
   ],
   "committee_id": "C00859108",
   "source": "https://www.fec.gov/data/candidate/H4OR03192/?cycle=2026&election_full=true",
-  "fetched": "2026-11-29T20:39+00:00",
+  "fetched": "2026-12-03T17:11+00:00",
   "sizes": [
    {
     "size": 0,
