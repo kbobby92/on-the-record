@@ -243,8 +243,8 @@
       "called_at": "2026-11-04T01:00Z",
       "source_url": "https://townhall.com/news/dmitri-bolt/2026/11/03/florida-senate-race-n2685851",
       "notes": "Special election. Source page embeds the DDHQ call post. News reports say the Elections Canvassing Commission met Nov. 17 to certify the general election, but no official state notice of certification was found, so the status is unchanged.",
-      "updated": "2026-11-29T23:54Z",
-      "results_as_of": "2026-11-29",
+      "updated": "2026-12-05T23:58Z",
+      "results_as_of": "2026-12-05",
       "results_source": "https://floridaelectionwatch.gov/FederalOffices/USSenator",
       "results_source_name": "Florida Division of Elections",
       "certify_by": "2026-11-17"
@@ -569,9 +569,9 @@
       "called_at": "2026-11-04T01:01Z",
       "source_url": "https://www.ckom.com/2026/11/03/democrat-edward-markey-wins-reelection-to-u-s-senate-from-massachusetts/",
       "notes": "Joseph Tache was the Party for Socialism and Liberation nominee. News reports say the Governor and Governor's Council certified the results on Dec. 1; no official state notice was found yet.",
-      "updated": "2026-12-03T00:05Z",
-      "results_as_of": "2026-12-02",
-      "results_source": "https://electionstats.state.ma.us/elections/search/",
+      "updated": "2026-12-05T23:58Z",
+      "results_as_of": "2026-12-05",
+      "results_source": "https://electionstats.state.ma.us/elections/view/173531/",
       "results_source_name": "Massachusetts Secretary of the Commonwealth (PD43+ election statistics)",
       "certify_by": "2026-12-01"
     },
@@ -1001,7 +1001,7 @@
     },
     "OH": {
       "seat_holder": "H001104",
-      "status": "called",
+      "status": "certified",
       "nominees": [
         {
           "name": "Jon Husted",
@@ -1040,13 +1040,14 @@
       "winner": "Sherrod Brown",
       "called_by": "Associated Press",
       "called_at": "2026-11-04T04:10Z",
-      "source_url": "https://gvwire.com/2026/11/03/sherrod-brown-wins-ohio-senate-special-election-ap-says/",
-      "notes": "Special election; CBS News also projected Brown. Counties finished the official canvass by Nov. 24; statewide certification is reported to be set for Dec. 4.",
-      "updated": "2026-12-03T00:05Z",
+      "source_url": "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+      "notes": "Special election; CBS News also projected Brown. The Secretary of State certified the official general election results on Dec. 4; the certified Senate figures could not be retrieved, so the counts shown are AP's.",
+      "updated": "2026-12-05T23:58Z",
       "results_as_of": "2026-12-02T12:06-05:00",
       "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/ohio",
       "results_source_name": "Associated Press via Poliwave (unofficial)",
-      "counted_pct": 99
+      "counted_pct": 99,
+      "certify_by": "2026-12-04"
     },
     "OK": {
       "seat_holder": "A000383",
@@ -1323,11 +1324,11 @@
       "called_by": "Decision Desk HQ",
       "called_at": "2026-11-04T03:14Z",
       "source_url": "https://x.com/DecisionDeskHQ/status/2117817837893104086",
-      "notes": "NBC News also projected Talarico. The state canvass is due by Dec. 7; the Secretary of State has been conducting a statewide audit of the Senate race.",
-      "updated": "2026-12-03T00:05Z",
-      "results_as_of": "2026-11-24T19:06-05:00",
-      "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/texas",
-      "results_source_name": "Texas Secretary of State via Poliwave",
+      "notes": "NBC News also projected Talarico. The Secretary of State's risk-limiting audit of the Senate race finished Nov. 20 and supported the reported outcome; the state canvass is due by Dec. 7.",
+      "updated": "2026-12-05T23:58Z",
+      "results_as_of": "2026-12-05",
+      "results_source": "https://electionresults.sos.state.tx.us/results.html",
+      "results_source_name": "Texas Secretary of State",
       "certify_by": "2026-12-07",
       "counted_pct": 100
     },
