@@ -316,12 +316,13 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T04:35Z",
       "source_url": "https://sos.iowa.gov/news-resources/iowa-state-board-canvassers-certifies-2026-midterm-election-results",
-      "notes": "The State Board of Canvassers certified the results on Nov. 24, per the Secretary of State. No state-hosted canvass summary was found, so the counts are the state figures as republished by Call the Map.",
-      "updated": "2026-12-03T00:05Z",
-      "results_as_of": "2026-12-01T17:29-05:00",
-      "results_source": "https://www.callthemap.com/results/senate/iowa",
-      "results_source_name": "Iowa Secretary of State via Call the Map",
-      "certify_by": "2026-11-30"
+      "notes": "The State Board of Canvassers certified the results on Nov. 24, per the Secretary of State's canvass summary. About 1,650 write-in votes were also cast.",
+      "updated": "2026-12-08T23:51Z",
+      "results_as_of": "2026-11-24",
+      "results_source": "https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf",
+      "results_source_name": "Iowa Secretary of State (official canvass summary)",
+      "certify_by": "2026-11-30",
+      "counted_pct": 100
     },
     "ID": {
       "seat_holder": "R000584",
@@ -381,7 +382,7 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6IL00458",
-          "votes": 2620547,
+          "votes": 2620555,
           "pct": 62.1
         },
         {
@@ -389,7 +390,7 @@
           "party": "REP",
           "incumbent": false,
           "candidate_id": "S6IL00615",
-          "votes": 1534262,
+          "votes": 1534264,
           "pct": 36.3
         },
         {
@@ -406,11 +407,11 @@
       "called_at": "2026-11-04",
       "source_url": "https://www.fox32chicago.com/news/stratton-wins-us-senate-race",
       "notes": "NBC News also projected Stratton. Exact call time not reported. Some outlets report the State Board of Elections certified results on Dec. 4; no official state page with certified figures was found, so the status is unchanged.",
-      "updated": "2026-12-06T23:52Z",
-      "results_as_of": "2026-12-03",
+      "updated": "2026-12-08T23:51Z",
+      "results_as_of": "2026-12-08T18:50-05:00",
       "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/illinois",
       "results_source_name": "Associated Press via Fox News",
-      "counted_pct": 98.8,
+      "counted_pct": 99,
       "certify_by": "2026-12-04"
     },
     "KS": {
@@ -423,7 +424,7 @@
           "incumbent": true,
           "bioguide": "M001198",
           "candidate_id": "S0KS00315",
-          "votes": 511360,
+          "votes": 512385,
           "pct": 45.8
         },
         {
@@ -431,7 +432,7 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6KS00312",
-          "votes": 571573,
+          "votes": 572401,
           "pct": 51.2
         },
         {
@@ -439,7 +440,7 @@
           "party": "LIB",
           "incumbent": false,
           "candidate_id": "S2KS00154",
-          "votes": 33848,
+          "votes": 33947,
           "pct": 3.0
         }
       ],
@@ -447,13 +448,13 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T04:24Z",
       "source_url": "https://kssos.org/elections/election-results.html",
-      "notes": "Decision Desk HQ and CNN also projected Hamilton. The State Board of Canvassers certified the results on Dec. 1 and the Secretary of State has posted official results, which could not be read this run, so the counts shown are AP's.",
-      "updated": "2026-12-03T23:58Z",
-      "results_as_of": "2026-11-24T19:06-05:00",
-      "results_source": "https://www.poliwave.com/us/live/midterms-2026/senate/kansas",
-      "results_source_name": "Associated Press via Poliwave (unofficial)",
+      "notes": "Decision Desk HQ and CNN also projected Hamilton. The State Board of Canvassers certified the results on Dec. 1; figures are the Secretary of State's official vote totals.",
+      "updated": "2026-12-08T23:51Z",
+      "results_as_of": "2026-12-08",
+      "results_source": "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+      "results_source_name": "Kansas Secretary of State (official vote totals)",
       "certify_by": "2026-12-01",
-      "counted_pct": 99
+      "counted_pct": 100
     },
     "KY": {
       "seat_holder": "M000355",
@@ -585,28 +586,27 @@
           "incumbent": true,
           "bioguide": "C001035",
           "candidate_id": "S6ME00159",
-          "votes": 338596,
-          "pct": 47.1
+          "votes": 340096,
+          "pct": 46.6
         },
         {
           "name": "Troy Jackson",
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6ME00464",
-          "votes": 379629,
-          "pct": 52.8
+          "votes": 380837,
+          "pct": 52.2
         }
       ],
       "winner": "Troy Jackson",
       "called_by": "Associated Press",
       "called_at": "2026-11-04T06:02Z",
       "source_url": "https://www.ckom.com/2026/11/04/democrat-troy-jackson-wins-election-to-u-s-senate-from-maine/",
-      "notes": "Ranked-choice voting; Jackson won a first-round majority, so no further rounds. News reports say the Secretary of State certified the results on Nov. 23; an official state page with the certified figures was not found this run.",
-      "updated": "2026-12-03T23:58Z",
-      "results_as_of": "2026-12-03",
-      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/maine",
-      "results_source_name": "Associated Press via Fox News",
-      "counted_pct": 100,
+      "notes": "Ranked-choice voting; Jackson won a first-round majority, so no further rounds. Percentages include blank and other votes. News reports say the Secretary of State certified the results on Nov. 23; no official state page with certified figures was found.",
+      "updated": "2026-12-08T23:51Z",
+      "results_as_of": "2026-11-24T14:01-05:00",
+      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/maine-us-senate-general-election",
+      "results_source_name": "Decision Desk HQ",
       "certify_by": "2026-11-23"
     },
     "MI": {
@@ -1251,12 +1251,13 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T05:02Z",
       "source_url": "https://www.ckom.com/2026/11/03/republican-mike-rounds-wins-reelection-to-u-s-senate-from-south-dakota/",
-      "notes": "The Secretary of State results site still labeled the general-election results unofficial on Dec. 4, with all 671 precincts reported; no general-election canvass certificate was found, so certification is not confirmed.",
-      "updated": "2026-12-04T23:50Z",
-      "results_as_of": "2026-12-04",
+      "notes": "The Secretary of State results site still labeled the general-election results unofficial on Dec. 8, with all 671 precincts reported; no general-election canvass certificate was found, so certification is not confirmed.",
+      "updated": "2026-12-08T23:51Z",
+      "results_as_of": "2026-12-08",
       "results_source": "https://electionresults.sd.gov/resultsSW.aspx",
       "results_source_name": "South Dakota Secretary of State",
-      "certify_by": "2026-11-10"
+      "certify_by": "2026-11-10",
+      "counted_pct": 100
     },
     "TN": {
       "seat_holder": "H000601",
@@ -1358,12 +1359,13 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T00:00Z",
       "source_url": "https://www.fox5dc.com/news/va-senate-election-mark-warner-fourth-term",
-      "notes": "Also projected by DDHQ, NBC News and CNN. Percentages include write-ins. The State Board of Elections is due to certify by Dec. 7.",
-      "updated": "2026-12-06T23:52Z",
-      "results_as_of": "2026-11-25",
-      "results_source": "https://cardinalnews.org/2026/11/03/live-2026-election-results/",
-      "results_source_name": "Virginia Department of Elections unofficial results (via Cardinal News)",
-      "certify_by": "2026-12-07"
+      "notes": "Also projected by DDHQ, NBC News and CNN. Percentages include write-ins. News outlets report the State Board of Elections certified the results on Dec. 7; an official page with the certified figures was not found this run.",
+      "updated": "2026-12-08T23:51Z",
+      "results_as_of": "2026-12-08T18:44-05:00",
+      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/virginia",
+      "results_source_name": "Associated Press via Fox News",
+      "certify_by": "2026-12-07",
+      "counted_pct": 100
     },
     "WV": {
       "seat_holder": "C001047",
@@ -1399,9 +1401,9 @@
       "called_by": "NBC News",
       "called_at": "2026-11-04",
       "source_url": "https://www.wsaz.com/2026/11/04/us-sen-shelley-moore-capito-wins-reelection/",
-      "notes": "Decision Desk HQ also called it. Exact call time not reported. No state certification had been announced as of Nov. 30.",
-      "updated": "2026-11-30T23:58Z",
-      "results_as_of": "2026-11-30T18:50-05:00",
+      "notes": "Decision Desk HQ also called it. Exact call time not reported. Counties had until Dec. 3 to certify; no statewide certification had been announced as of Dec. 8.",
+      "updated": "2026-12-08T23:51Z",
+      "results_as_of": "2026-12-08T18:45-05:00",
       "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/west-virginia",
       "results_source_name": "Associated Press via Fox News",
       "counted_pct": 99
