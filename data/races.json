@@ -187,7 +187,7 @@
           "bioguide": "C001088",
           "candidate_id": "S0DE00092",
           "votes": 240587,
-          "pct": 63.6
+          "pct": 63.4
         },
         {
           "name": "Michael Katz",
@@ -195,19 +195,20 @@
           "incumbent": false,
           "candidate_id": "S6DE00206",
           "votes": 137837,
-          "pct": 36.4
+          "pct": 36.3
         }
       ],
       "winner": "Chris Coons",
       "called_by": "Associated Press",
       "called_at": "2026-11-04T01:00Z",
       "source_url": "https://www.ckom.com/2026/11/03/democrat-chris-coons-wins-reelection-to-u-s-senate-from-delaware/",
-      "notes": "Delaware's results archive lists 2026 general election official results, but the state's results page still showed an unofficial header and the Senate figures could not be read from it, so certification is not confirmed.",
-      "updated": "2026-11-28T23:54Z",
-      "results_as_of": "2026-11-10T18:48-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/delaware-us-senate-general-election",
-      "results_source_name": "Decision Desk HQ",
-      "certify_by": "2026-11-05"
+      "notes": "The state's results index labels the general election results official, but the linked results page still carried an unofficial header and its Senate figures could not be read, so certification is not confirmed.",
+      "updated": "2026-12-10T00:00Z",
+      "results_as_of": "2026-12-09T18:50-05:00",
+      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/senate",
+      "results_source_name": "Associated Press via Fox News",
+      "certify_by": "2026-11-05",
+      "counted_pct": 100
     },
     "FL": {
       "seat_holder": "M001244",
@@ -276,9 +277,9 @@
       "called_at": "2026-11-04T00:18Z",
       "source_url": "https://x.com/DecisionDeskHQ/status/2117773436718137533",
       "notes": "CBS News also projected Ossoff. News reports and a post on the Secretary of State's official X account say the results were certified on Nov. 20 after a risk-limiting audit; no certification page on sos.ga.gov was found, so the status is unchanged.",
-      "updated": "2026-12-06T23:52Z",
-      "results_as_of": "2026-12-06T18:49-05:00",
-      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/georgia",
+      "updated": "2026-12-10T00:00Z",
+      "results_as_of": "2026-12-09T18:50-05:00",
+      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/senate",
       "results_source_name": "Associated Press via Fox News",
       "certify_by": "2026-11-20",
       "counted_pct": 100
@@ -488,8 +489,8 @@
       "called_by": "Decision Desk HQ",
       "called_at": "2026-11-04",
       "source_url": "https://www.bloomberg.com/news/articles/2026-11-04/republican-barr-wins-kentucky-senate-race-ddhq-projects",
-      "notes": "Exact call time not reported. All 120 counties have reported; as of Dec. 6 the state still labels its results unofficial, and no general-election certification was found on elect.ky.gov.",
-      "updated": "2026-12-06T23:52Z",
+      "notes": "Exact call time not reported. The State Board of Elections website now links an official certification of the general-election results; the certified figures could not be read this run, so the status and unofficial counts are unchanged.",
+      "updated": "2026-12-10T00:00Z",
       "results_as_of": "2026-12-06T17:19:32-05:00",
       "results_source": "https://vrsws.sos.ky.gov/liveresults?id=2",
       "results_source_name": "Kentucky State Board of Elections (unofficial results)",
@@ -521,10 +522,10 @@
       "called_at": "2026-11-04T05:31Z",
       "source_url": "https://www.ckom.com/2026/11/03/republican-julia-letlow-wins-election-to-u-s-senate-from-louisiana/",
       "notes": "Figures are unofficial pending the Secretary of State's official results.",
-      "updated": "2026-12-03T23:58Z",
-      "results_as_of": "2026-12-03",
-      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana",
-      "results_source_name": "Associated Press via Fox News (unofficial)",
+      "updated": "2026-12-10T00:00Z",
+      "results_as_of": "2026-12-09T18:50-05:00",
+      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/senate",
+      "results_source_name": "Associated Press via Fox News",
       "counted_pct": 100
     },
     "MA": {
@@ -586,28 +587,29 @@
           "incumbent": true,
           "bioguide": "C001035",
           "candidate_id": "S6ME00159",
-          "votes": 340096,
-          "pct": 46.6
+          "votes": 338596,
+          "pct": 47.1
         },
         {
           "name": "Troy Jackson",
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6ME00464",
-          "votes": 380837,
-          "pct": 52.2
+          "votes": 379629,
+          "pct": 52.8
         }
       ],
       "winner": "Troy Jackson",
       "called_by": "Associated Press",
       "called_at": "2026-11-04T06:02Z",
       "source_url": "https://www.ckom.com/2026/11/04/democrat-troy-jackson-wins-election-to-u-s-senate-from-maine/",
-      "notes": "Ranked-choice voting; Jackson won a first-round majority, so no further rounds. Percentages include blank and other votes. News reports say the Secretary of State certified the results on Nov. 23; no official state page with certified figures was found.",
-      "updated": "2026-12-08T23:51Z",
-      "results_as_of": "2026-11-24T14:01-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/maine-us-senate-general-election",
-      "results_source_name": "Decision Desk HQ",
-      "certify_by": "2026-11-23"
+      "notes": "Ranked-choice voting; Jackson won a first-round majority, so no further rounds. The figures match those Maine Morning Star reported as certified by the Secretary of State on Nov. 23; no official state page with certified figures was found.",
+      "updated": "2026-12-10T00:00Z",
+      "results_as_of": "2026-12-09T18:50-05:00",
+      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/senate",
+      "results_source_name": "Associated Press via Fox News",
+      "certify_by": "2026-11-23",
+      "counted_pct": 100
     },
     "MI": {
       "seat_holder": "P000595",
@@ -918,10 +920,10 @@
       "called_by": "Decision Desk HQ",
       "called_at": "2026-11-04T01:00Z",
       "source_url": "https://x.com/DecisionDeskHQ/status/2117784016719954261",
-      "notes": "Figures are AP counts; state certification had not been reported as of Nov. 30, and no recount was requested in the Senate race.",
-      "updated": "2026-11-30T23:58Z",
-      "results_as_of": "2026-11-30T18:50-05:00",
-      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/new-hampshire",
+      "notes": "Figures are AP counts. The New Hampshire House Republicans' results site describes the general-election results as certified by the Secretary of State; the official state results page could not be read, so the status is unchanged.",
+      "updated": "2026-12-10T00:00Z",
+      "results_as_of": "2026-12-09T18:50-05:00",
+      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/senate",
       "results_source_name": "Associated Press via Fox News",
       "counted_pct": 99.0
     },
@@ -1251,8 +1253,8 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T05:02Z",
       "source_url": "https://www.ckom.com/2026/11/03/republican-mike-rounds-wins-reelection-to-u-s-senate-from-south-dakota/",
-      "notes": "The Secretary of State results site still labeled the general-election results unofficial on Dec. 8, with all 671 precincts reported; no general-election canvass certificate was found, so certification is not confirmed.",
-      "updated": "2026-12-08T23:51Z",
+      "notes": "Call the Map reports the State Board of Canvassers certified the results on Nov. 10 and links a state canvass certificate; the certificate could not be read this run and the state results site was still labeled unofficial on Dec. 8, so the status is unchanged.",
+      "updated": "2026-12-10T00:00Z",
       "results_as_of": "2026-12-08",
       "results_source": "https://electionresults.sd.gov/resultsSW.aspx",
       "results_source_name": "South Dakota Secretary of State",
@@ -1286,9 +1288,9 @@
       "called_at": "2026-11-04",
       "source_url": "https://www.wsmv.com/2026/11/04/hagerty-serve-second-us-senate-term-after-defeating-democrat-bradshaw/",
       "notes": "Fox News and the Associated Press also projected Hagerty. Exact NBC call time not reported. The state still labels its results final unofficial; percentages include eight minor candidates under 1% each.",
-      "updated": "2026-12-03T23:58Z",
-      "results_as_of": "2026-12-03",
-      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/tennessee",
+      "updated": "2026-12-10T00:00Z",
+      "results_as_of": "2026-12-09T18:50-05:00",
+      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/senate",
       "results_source_name": "Associated Press via Fox News",
       "counted_pct": 100
     },
@@ -1300,7 +1302,7 @@
           "name": "Ken Paxton",
           "party": "REP",
           "incumbent": false,
-          "votes": 4249373,
+          "votes": 4264317,
           "pct": 43.0,
           "candidate_id": "S6TX00388"
         },
@@ -1309,7 +1311,7 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6TX00479",
-          "votes": 5444982,
+          "votes": 5469631,
           "pct": 55.1
         },
         {
@@ -1317,7 +1319,7 @@
           "party": "LIB",
           "incumbent": false,
           "candidate_id": "S4TX00888",
-          "votes": 190237,
+          "votes": 190985,
           "pct": 1.9
         }
       ],
@@ -1325,11 +1327,11 @@
       "called_by": "Decision Desk HQ",
       "called_at": "2026-11-04T03:14Z",
       "source_url": "https://x.com/DecisionDeskHQ/status/2117817837893104086",
-      "notes": "NBC News also projected Talarico. The Secretary of State's risk-limiting audit of the Senate race finished Nov. 20 and supported the reported outcome; the state canvass is due by Dec. 7.",
-      "updated": "2026-12-05T23:58Z",
-      "results_as_of": "2026-12-05",
-      "results_source": "https://electionresults.sos.state.tx.us/results.html",
-      "results_source_name": "Texas Secretary of State",
+      "notes": "NBC News also projected Talarico. Percentages exclude write-ins. A reporter's post on X says the governor certified the results on Dec. 4; no official state certification page was retrieved, so the status is unchanged.",
+      "updated": "2026-12-10T00:00Z",
+      "results_as_of": "2026-12-08T16:15-05:00",
+      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/texas-us-senate-general-election",
+      "results_source_name": "Decision Desk HQ",
       "certify_by": "2026-12-07",
       "counted_pct": 100
     },
