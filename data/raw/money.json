@@ -13,7 +13,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4AK00099/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:53+00:00",
   "sizes": [
    {
     "size": 0,
@@ -89,17 +89,17 @@
    "pct": 23.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:10+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "S001198": {
   "candidate_id": "S4AK00214",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 14107205.4,
-  "disbursements": 11999190.88,
-  "cash_on_hand": 2839757.54,
-  "individual": 7150972.13,
-  "pacs": 2952138.81,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 14920427.43,
+  "disbursements": 15259405.22,
+  "cash_on_hand": 392765.23,
+  "individual": 7646161.74,
+  "pacs": 3080138.81,
   "party": 62450.0,
   "self_funded": 0,
   "top_employers": [
@@ -131,12 +131,12 @@
   ],
   "committee_id": "C00570994",
   "source": "https://www.fec.gov/data/candidate/S4AK00214/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:53+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 1252138.53
+    "total": 1388966.79
    },
    {
     "size": 200,
@@ -207,7 +207,7 @@
    "pct": 16.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:10+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "B001319": {
   "candidate_id": "S2AL00145",
@@ -223,7 +223,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2AL00145/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:53+00:00",
   "sizes": [
    {
     "size": 0,
@@ -299,7 +299,7 @@
    "pct": 48.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:10+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "T000278": {
   "candidate_id": "S0AL00230",
@@ -351,7 +351,7 @@
   ],
   "committee_id": "C00701672",
   "source": "https://www.fec.gov/data/candidate/S0AL00230/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:53+00:00",
   "sizes": [
    {
     "size": 0,
@@ -427,7 +427,7 @@
    "pct": 52.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:10+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "B001236": {
   "candidate_id": "S0AR00150",
@@ -443,7 +443,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S0AR00150/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:53+00:00",
   "sizes": [
    {
     "size": 0,
@@ -519,18 +519,18 @@
    "pct": 11.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:10+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "C001095": {
   "candidate_id": "S4AR00103",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 14517576.18,
-  "disbursements": 15784601.36,
-  "cash_on_hand": 5129927.81,
-  "individual": 8484154.86,
-  "pacs": 1628000.0,
-  "party": 62000.0,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 14863446.31,
+  "disbursements": 17376088.31,
+  "cash_on_hand": 3884310.99,
+  "individual": 8691467.12,
+  "pacs": 1715850.0,
+  "party": 64700.0,
   "self_funded": 0,
   "top_employers": [
    {
@@ -561,12 +561,12 @@
   ],
   "committee_id": "C00499988",
   "source": "https://www.fec.gov/data/candidate/S4AR00103/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:53+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 4585758.1
+    "total": 4618193.32
    },
    {
     "size": 200,
@@ -637,7 +637,7 @@
    "pct": 13.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "G000574": {
   "candidate_id": "S4AZ00139",
@@ -653,7 +653,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4AZ00139/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -729,7 +729,7 @@
    "pct": 29.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "K000377": {
   "candidate_id": "S0AZ00350",
@@ -745,7 +745,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S0AZ00350/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -821,7 +821,7 @@
    "pct": 20.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "P000145": {
   "candidate_id": "S2CA00955",
@@ -837,7 +837,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2CA00955/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -913,7 +913,7 @@
    "pct": 77.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "S001150": {
   "candidate_id": "S4CA00555",
@@ -929,7 +929,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4CA00555/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -1005,7 +1005,7 @@
    "pct": 56.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "B001267": {
   "candidate_id": "S0CO00211",
@@ -1021,12 +1021,12 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S0CO00211/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 733218.31
+    "total": 733485.31
    },
    {
     "size": 200,
@@ -1036,23 +1036,23 @@
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 47950.0
+    "total": 48450.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 111310.0
+    "total": 112310.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 224500.0
+    "total": 228000.0
    }
   ],
   "states": [
    {
     "state": "CO",
-    "total": 369331.25
+    "total": 370073.25
    },
    {
     "state": "CA",
@@ -1064,7 +1064,7 @@
    },
    {
     "state": "CT",
-    "total": 30021.5
+    "total": 31021.5
    },
    {
     "state": "TX",
@@ -1087,27 +1087,27 @@
     "total": 9799.38
    },
    {
-    "state": "OH",
-    "total": 8564.0
+    "state": "PA",
+    "total": 8622.5
    }
   ],
   "in_state": {
-   "total": 369331.25,
-   "itemized": 715073.68,
-   "pct": 51.6
+   "total": 370073.25,
+   "itemized": 720340.68,
+   "pct": 51.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "H000273": {
   "candidate_id": "S0CO00575",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 11695273.06,
-  "disbursements": 11778528.18,
-  "cash_on_hand": 1558827.9,
-  "individual": 8439766.64,
-  "pacs": 1251005.27,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 12078666.06,
+  "disbursements": 13330686.79,
+  "cash_on_hand": 390062.29,
+  "individual": 8651206.02,
+  "pacs": 1307605.27,
   "party": 62000.0,
   "self_funded": 0,
   "top_employers": [
@@ -1154,12 +1154,12 @@
   ],
   "committee_id": "C00716720",
   "source": "https://www.fec.gov/data/candidate/S0CO00575/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 3221778.52
+    "total": 3289639.0
    },
    {
     "size": 200,
@@ -1230,7 +1230,7 @@
    "pct": 35.2
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "B001277": {
   "candidate_id": "S0CT00177",
@@ -1246,7 +1246,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S0CT00177/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -1322,7 +1322,7 @@
    "pct": 38.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "M001169": {
   "candidate_id": "S2CT00132",
@@ -1338,7 +1338,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2CT00132/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -1414,7 +1414,7 @@
    "pct": 32.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "B001303": {
   "candidate_id": "S4DE00060",
@@ -1430,7 +1430,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4DE00060/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -1506,17 +1506,17 @@
    "pct": 17.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:58+00:00"
  },
  "C001088": {
   "candidate_id": "S0DE00092",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 7685072.14,
-  "disbursements": 4493874.19,
-  "cash_on_hand": 5031711.21,
-  "individual": 3937941.28,
-  "pacs": 2474586.74,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 7977425.08,
+  "disbursements": 5293820.18,
+  "cash_on_hand": 4524118.16,
+  "individual": 4037377.05,
+  "pacs": 2562586.74,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -1563,12 +1563,12 @@
   ],
   "committee_id": "C00475392",
   "source": "https://www.fec.gov/data/candidate/S0DE00092/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 359586.74
+    "total": 364093.01
    },
    {
     "size": 200,
@@ -1639,7 +1639,7 @@
    "pct": 11.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "M001244": {
   "candidate_id": "S6FL00640",
@@ -1655,7 +1655,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S6FL00640/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [],
   "states": [],
   "in_state": {
@@ -1664,7 +1664,7 @@
    "pct": null
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "S001217": {
   "candidate_id": "S8FL00273",
@@ -1680,7 +1680,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S8FL00273/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -1756,7 +1756,7 @@
    "pct": 61.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "O000174": {
   "candidate_id": "S8GA00180",
@@ -1813,7 +1813,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 92016480.48
+    "total": 95925576.57
    },
    {
     "size": 200,
@@ -1884,7 +1884,7 @@
    "pct": 17.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:11+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "W000790": {
   "candidate_id": "S0GA00559",
@@ -1900,7 +1900,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S0GA00559/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -1976,7 +1976,7 @@
    "pct": 20.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:12+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "H001042": {
   "candidate_id": "S2HI00106",
@@ -1992,83 +1992,83 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2HI00106/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 265288.7
+    "total": 271703.72
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 34050.0
+    "total": 34825.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 33850.0
+    "total": 36350.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 93000.0
+    "total": 98500.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 100950.0
+    "total": 106950.0
    }
   ],
   "states": [
    {
     "state": "HI",
-    "total": 231212.28
+    "total": 235750.8
    },
    {
     "state": "CA",
-    "total": 27977.12
+    "total": 29870.12
    },
    {
     "state": "TX",
-    "total": 7835.0
+    "total": 8960.0
    },
    {
     "state": "NY",
-    "total": 7750.0
+    "total": 8825.0
    },
    {
-    "state": "WA",
-    "total": 3110.0
+    "state": "MO",
+    "total": 5025.0
    },
    {
     "state": "DC",
-    "total": 3000.0
+    "total": 4030.0
+   },
+   {
+    "state": "WA",
+    "total": 3470.5
    },
    {
     "state": "MA",
-    "total": 2965.0
-   },
-   {
-    "state": "OK",
-    "total": 2600.0
+    "total": 3070.0
    },
    {
     "state": "OR",
-    "total": 2525.0
+    "total": 3025.0
    },
    {
-    "state": "MI",
-    "total": 1250.0
+    "state": "GA",
+    "total": 3000.0
    }
   ],
   "in_state": {
-   "total": 231212.28,
-   "itemized": 301941.9,
-   "pct": 76.6
+   "total": 235750.8,
+   "itemized": 323131.92,
+   "pct": 73.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:12+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "S001194": {
   "candidate_id": "S4HI00136",
@@ -2084,83 +2084,83 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4HI00136/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 145754.76
+    "total": 150454.76
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 10909.74
+    "total": 12159.74
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 73900.88
+    "total": 92500.88
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 295189.16
+    "total": 370414.91
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 847460.84
+    "total": 926960.84
    }
   ],
   "states": [
    {
     "state": "HI",
-    "total": 374586.04
+    "total": 457276.79
    },
    {
     "state": "CA",
-    "total": 176330.88
+    "total": 199545.88
    },
    {
     "state": "NY",
-    "total": 120400.0
+    "total": 133900.0
    },
    {
     "state": "DC",
-    "total": 79700.0
+    "total": 98450.0
    },
    {
     "state": "VA",
-    "total": 70560.0
+    "total": 73060.0
    },
    {
     "state": "MA",
-    "total": 64900.0
+    "total": 65150.0
    },
    {
     "state": "OK",
     "total": 59100.0
    },
    {
-    "state": "WA",
-    "total": 47700.0
+    "state": "MD",
+    "total": 54910.0
    },
    {
-    "state": "MD",
-    "total": 45660.0
+    "state": "WA",
+    "total": 51805.0
    },
    {
     "state": "TX",
-    "total": 33570.0
+    "total": 35570.0
    }
   ],
   "in_state": {
-   "total": 374586.04,
-   "itemized": 1281476.92,
-   "pct": 29.2
+   "total": 457276.79,
+   "itemized": 1460752.67,
+   "pct": 31.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:12+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "E000295": {
   "candidate_id": "S4IA00129",
@@ -2212,7 +2212,7 @@
   ],
   "committee_id": "C00546788",
   "source": "https://www.fec.gov/data/candidate/S4IA00129/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -2288,7 +2288,7 @@
    "pct": 16.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:12+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "G000386": {
   "candidate_id": "S0IA00028",
@@ -2304,7 +2304,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S0IA00028/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -2380,7 +2380,7 @@
    "pct": 26.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:12+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "C000880": {
   "candidate_id": "S8ID00027",
@@ -2396,12 +2396,12 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S8ID00027/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 49256.68
+    "total": 50271.68
    },
    {
     "size": 200,
@@ -2411,31 +2411,31 @@
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 29500.0
+    "total": 30000.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 251391.02
+    "total": 262491.02
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 635598.06
+    "total": 761681.87
    }
   ],
   "states": [
    {
     "state": "TX",
-    "total": 147786.4
+    "total": 172286.4
    },
    {
     "state": "FL",
-    "total": 113650.0
+    "total": 153846.69
    },
    {
     "state": "NY",
-    "total": 61200.0
+    "total": 68200.0
    },
    {
     "state": "IL",
@@ -2443,47 +2443,47 @@
    },
    {
     "state": "CA",
-    "total": 59360.0
+    "total": 60360.0
    },
    {
     "state": "VA",
     "total": 58400.0
    },
    {
+    "state": "ID",
+    "total": 45651.02
+   },
+   {
+    "state": "WY",
+    "total": 35500.0
+   },
+   {
     "state": "AL",
     "total": 29600.0
    },
    {
-    "state": "ID",
-    "total": 29011.02
-   },
-   {
     "state": "DC",
     "total": 28101.0
-   },
-   {
-    "state": "MO",
-    "total": 27700.0
    }
   ],
   "in_state": {
-   "total": 29011.02,
-   "itemized": 930917.66,
-   "pct": 3.1
+   "total": 45651.02,
+   "itemized": 1069616.47,
+   "pct": 4.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:12+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "R000584": {
   "candidate_id": "S8ID00092",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 5009089.21,
-  "disbursements": 5081713.54,
-  "cash_on_hand": 2122234.76,
-  "individual": 2886103.01,
-  "pacs": 1525530.6,
-  "party": 62000.0,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 5153605.1,
+  "disbursements": 6540394.95,
+  "cash_on_hand": 808069.24,
+  "individual": 3002152.8,
+  "pacs": 1547030.6,
+  "party": 65500.0,
   "self_funded": 0,
   "top_employers": [
    {
@@ -2524,12 +2524,12 @@
   ],
   "committee_id": "C00440362",
   "source": "https://www.fec.gov/data/candidate/S8ID00092/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 304932.32
+    "total": 325990.34
    },
    {
     "size": 200,
@@ -2608,7 +2608,7 @@
    "to_candidates": 40000.0,
    "source": "https://www.fec.gov/data/committee/C00772442/?cycle=2026"
   },
-  "details_fetched": "2026-11-28T20:12+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "D000622": {
   "candidate_id": "S6IL00292",
@@ -2624,7 +2624,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S6IL00292/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -2700,7 +2700,7 @@
    "pct": 36.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:12+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "D000563": {
   "candidate_id": "S6IL00151",
@@ -2757,7 +2757,7 @@
   ],
   "committee_id": "C00148999",
   "source": "https://www.fec.gov/data/candidate/S6IL00151/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -2833,7 +2833,7 @@
    "pct": 79.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:12+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "B001299": {
   "candidate_id": "S4IN00196",
@@ -2849,7 +2849,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4IN00196/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -2925,7 +2925,7 @@
    "pct": 23.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:12+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "Y000064": {
   "candidate_id": "S6IN00191",
@@ -2941,7 +2941,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S6IN00191/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
@@ -3021,21 +3021,21 @@
    "committee_id": "C00687343",
    "cycle": 2026,
    "receipts": 147200.78,
-   "disbursements": 56950.76,
+   "disbursements": 57950.76,
    "to_candidates": 139000.0,
    "source": "https://www.fec.gov/data/committee/C00687343/?cycle=2026"
   },
-  "details_fetched": "2026-11-28T20:12+00:00"
+  "details_fetched": "2026-12-11T05:59+00:00"
  },
  "M001198": {
   "candidate_id": "S0KS00315",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 7546611.06,
-  "disbursements": 6946763.46,
-  "cash_on_hand": 809806.46,
-  "individual": 3298319.55,
-  "pacs": 2910494.62,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 8076146.53,
+  "disbursements": 8003800.59,
+  "cash_on_hand": 282304.8,
+  "individual": 3653054.26,
+  "pacs": 3047494.62,
   "party": 72000.0,
   "self_funded": 0,
   "top_employers": [
@@ -3062,91 +3062,91 @@
   ],
   "committee_id": "C00576173",
   "source": "https://www.fec.gov/data/candidate/S0KS00315/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 438250.85
+    "total": 492869.05
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 63964.24
+    "total": 77140.36
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 211233.26
+    "total": 239961.76
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 671781.23
+    "total": 776081.23
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 2793682.44
+    "total": 3121182.44
    }
   ],
   "states": [
    {
     "state": "KS",
-    "total": 938682.97
+    "total": 1132385.22
    },
    {
     "state": "TX",
-    "total": 317966.41
+    "total": 335014.47
    },
    {
     "state": "NY",
-    "total": 298552.63
+    "total": 325052.63
    },
    {
     "state": "FL",
-    "total": 265237.34
+    "total": 288487.65
    },
    {
     "state": "VA",
-    "total": 227404.84
+    "total": 254163.09
    },
    {
     "state": "CA",
-    "total": 170647.89
+    "total": 205414.73
    },
    {
     "state": "IL",
-    "total": 159070.46
-   },
-   {
-    "state": "DC",
-    "total": 123883.33
+    "total": 175374.69
    },
    {
     "state": "MO",
-    "total": 114530.53
+    "total": 133905.53
+   },
+   {
+    "state": "DC",
+    "total": 131677.45
    },
    {
     "state": "NJ",
-    "total": 91447.47
+    "total": 95197.47
    }
   ],
   "in_state": {
-   "total": 938682.97,
-   "itemized": 3805446.26,
-   "pct": 24.7
+   "total": 1132385.22,
+   "itemized": 4289173.6,
+   "pct": 26.4
   },
   "leadership_pac": {
    "name": "DEFEND OUR CONSERVATIVE SENATE PAC (DOC'S PAC)",
    "committee_id": "C00632323",
    "cycle": 2026,
-   "receipts": 802367.4,
-   "disbursements": 664479.37,
-   "to_candidates": 494341.97,
+   "receipts": 819306.94,
+   "disbursements": 725545.42,
+   "to_candidates": 498841.97,
    "source": "https://www.fec.gov/data/committee/C00632323/?cycle=2026"
   },
-  "details_fetched": "2026-11-28T20:12+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "M000934": {
   "candidate_id": "S0KS00091",
@@ -3162,7 +3162,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S0KS00091/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
@@ -3238,7 +3238,7 @@
    "pct": 35.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "M000355": {
   "candidate_id": "S2KY00012",
@@ -3295,7 +3295,7 @@
   ],
   "committee_id": "C00193342",
   "source": "https://www.fec.gov/data/candidate/S2KY00012/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
@@ -3371,7 +3371,7 @@
    "pct": 5.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "P000603": {
   "candidate_id": "S0KY00156",
@@ -3387,7 +3387,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S0KY00156/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
@@ -3463,7 +3463,7 @@
    "pct": 9.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "C001075": {
   "candidate_id": "S4LA00107",
@@ -3510,7 +3510,7 @@
   ],
   "committee_id": "C00543983",
   "source": "https://www.fec.gov/data/candidate/S4LA00107/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
@@ -3586,7 +3586,7 @@
    "pct": 24.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "K000393": {
   "candidate_id": "S4LA00065",
@@ -3602,7 +3602,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4LA00065/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
@@ -3678,18 +3678,18 @@
    "pct": 20.2
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "M000133": {
   "candidate_id": "S4MA00028",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 8685207.01,
-  "disbursements": 9537270.87,
-  "cash_on_hand": 799912.74,
-  "individual": 4407565.19,
-  "pacs": 820940.0,
-  "party": 62000.0,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 8914350.21,
+  "disbursements": 10165720.56,
+  "cash_on_hand": 400606.25,
+  "individual": 4485625.71,
+  "pacs": 873040.0,
+  "party": 62900.0,
   "self_funded": 0,
   "top_employers": [
    {
@@ -3715,12 +3715,12 @@
   ],
   "committee_id": "C00196774",
   "source": "https://www.fec.gov/data/candidate/S4MA00028/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 1921318.02
+    "total": 1938270.6
    },
    {
     "size": 200,
@@ -3791,7 +3791,7 @@
    "pct": 47.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "W000817": {
   "candidate_id": "S2MA00170",
@@ -3807,7 +3807,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2MA00170/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
@@ -3883,7 +3883,7 @@
    "pct": 26.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "A000382": {
   "candidate_id": "S4MD00327",
@@ -3899,7 +3899,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4MD00327/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
@@ -3975,7 +3975,7 @@
    "pct": 47.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "V000128": {
   "candidate_id": "S6MD03441",
@@ -3991,7 +3991,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S6MD03441/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:55+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
@@ -4067,17 +4067,17 @@
    "pct": 35.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "C001035": {
   "candidate_id": "S6ME00159",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 25225468.39,
-  "disbursements": 23830778.33,
-  "cash_on_hand": 2689882.54,
-  "individual": 16915533.27,
-  "pacs": 2143873.0,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 27048511.11,
+  "disbursements": 27371673.78,
+  "cash_on_hand": 972029.81,
+  "individual": 18367014.94,
+  "pacs": 2278623.0,
   "party": 62000.0,
   "self_funded": 0,
   "top_employers": [
@@ -4114,12 +4114,12 @@
   ],
   "committee_id": "C00314575",
   "source": "https://www.fec.gov/data/candidate/S6ME00159/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 3671329.05
+    "total": 4063549.98
    },
    {
     "size": 200,
@@ -4190,7 +4190,7 @@
    "pct": 7.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "K000383": {
   "candidate_id": "S2ME00109",
@@ -4206,7 +4206,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2ME00109/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
@@ -4278,7 +4278,7 @@
    "pct": 10.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "P000595": {
   "candidate_id": "S4MI00355",
@@ -4335,7 +4335,7 @@
   ],
   "committee_id": "C00437889",
   "source": "https://www.fec.gov/data/candidate/S4MI00355/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
@@ -4411,7 +4411,7 @@
    "pct": 38.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "S001208": {
   "candidate_id": "S4MI00470",
@@ -4427,7 +4427,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4MI00470/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:55+00:00",
   "sizes": [
    {
     "size": 0,
@@ -4503,7 +4503,7 @@
    "pct": 42.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "K000367": {
   "candidate_id": "S6MN00267",
@@ -4519,7 +4519,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S6MN00267/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -4595,7 +4595,7 @@
    "pct": 36.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "S001203": {
   "candidate_id": "S8MN00578",
@@ -4642,7 +4642,7 @@
   ],
   "committee_id": "C00663781",
   "source": "https://www.fec.gov/data/candidate/S8MN00578/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -4718,7 +4718,7 @@
    "pct": 47.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "H001089": {
   "candidate_id": "S8MO00160",
@@ -4734,7 +4734,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S8MO00160/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -4810,7 +4810,7 @@
    "pct": 29.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:13+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "S001227": {
   "candidate_id": "S2MO00544",
@@ -4826,7 +4826,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2MO00544/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -4902,17 +4902,17 @@
    "pct": 42.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:00+00:00"
  },
  "H001079": {
   "candidate_id": "S8MS00261",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-11-20",
-  "receipts": 6279659.29,
-  "disbursements": 5045478.02,
-  "cash_on_hand": 1395723.78,
-  "individual": 3687126.94,
-  "pacs": 1635100.0,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 6658262.82,
+  "disbursements": 6548352.23,
+  "cash_on_hand": 271453.1,
+  "individual": 3936950.46,
+  "pacs": 1739705.0,
   "party": 63043.65,
   "self_funded": 0,
   "top_employers": [
@@ -4949,83 +4949,83 @@
   ],
   "committee_id": "C00675348",
   "source": "https://www.fec.gov/data/candidate/S8MS00261/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 783260.51
+    "total": 836960.79
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 118067.5
+    "total": 137409.07
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 252358.02
+    "total": 296633.05
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 707106.45
+    "total": 823598.47
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 1997650.44
+    "total": 2322600.44
    }
   ],
   "states": [
    {
     "state": "MS",
-    "total": 1488669.74
+    "total": 1874113.17
    },
    {
     "state": "FL",
-    "total": 261167.13
+    "total": 269050.61
    },
    {
     "state": "AL",
-    "total": 232331.74
+    "total": 233879.53
    },
    {
     "state": "VA",
-    "total": 145652.53
+    "total": 162480.59
    },
    {
     "state": "TX",
-    "total": 124409.91
+    "total": 141901.28
    },
    {
     "state": "CA",
-    "total": 99722.64
+    "total": 103110.33
    },
    {
     "state": "DC",
-    "total": 90068.67
+    "total": 102612.79
    },
    {
     "state": "LA",
-    "total": 88828.43
+    "total": 93833.88
+   },
+   {
+    "state": "NY",
+    "total": 92558.8
    },
    {
     "state": "CT",
     "total": 88527.0
-   },
-   {
-    "state": "NY",
-    "total": 78425.3
    }
   ],
   "in_state": {
-   "total": 1488669.74,
-   "itemized": 3305574.19,
-   "pct": 45.0
+   "total": 1874113.17,
+   "itemized": 3820162.43,
+   "pct": 49.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "W000437": {
   "candidate_id": "S8MS00196",
@@ -5041,7 +5041,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S8MS00196/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -5051,43 +5051,47 @@
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 1000.0
+    "total": 1250.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 4750.0
+    "total": 5750.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 19000.0
+    "total": 21000.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 66000.0
+    "total": 115000.0
    }
   ],
   "states": [
    {
     "state": "CA",
-    "total": 23000.0
-   },
-   {
-    "state": "MS",
-    "total": 22750.0
+    "total": 52500.0
    },
    {
     "state": "NY",
-    "total": 14000.0
+    "total": 28000.0
+   },
+   {
+    "state": "MS",
+    "total": 23750.0
    },
    {
     "state": "VA",
-    "total": 7750.0
+    "total": 8250.0
    },
    {
     "state": "MA",
+    "total": 7000.0
+   },
+   {
+    "state": "NJ",
     "total": 7000.0
    },
    {
@@ -5105,19 +5109,15 @@
    {
     "state": "AL",
     "total": 500.0
-   },
-   {
-    "state": "PA",
-    "total": 250.0
    }
   ],
   "in_state": {
-   "total": 22750.0,
-   "itemized": 90750.0,
-   "pct": 25.1
+   "total": 23750.0,
+   "itemized": 143000.0,
+   "pct": 16.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "D000618": {
   "candidate_id": "S2MT00096",
@@ -5154,12 +5154,12 @@
   ],
   "committee_id": "C00491357",
   "source": "https://www.fec.gov/data/candidate/S2MT00096/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 1448469.82
+    "total": 1461173.52
    },
    {
     "size": 200,
@@ -5185,52 +5185,52 @@
   "states": [
    {
     "state": "CA",
-    "total": 596929.05
+    "total": 598350.46
    },
    {
     "state": "MT",
-    "total": 588759.89
+    "total": 589059.89
    },
    {
     "state": "TX",
-    "total": 546406.77
+    "total": 547540.61
    },
    {
     "state": "FL",
-    "total": 486615.89
+    "total": 487641.38
    },
    {
     "state": "NY",
-    "total": 344610.03
+    "total": 344858.65
    },
    {
     "state": "IL",
-    "total": 271881.67
+    "total": 272528.92
    },
    {
     "state": "VA",
-    "total": 203721.23
+    "total": 203880.78
    },
    {
     "state": "CO",
-    "total": 116969.47
+    "total": 117355.39
+   },
+   {
+    "state": "GA",
+    "total": 101714.36
    },
    {
     "state": "DC",
     "total": 101438.5
-   },
-   {
-    "state": "GA",
-    "total": 101414.36
    }
   ],
   "in_state": {
-   "total": 588759.89,
-   "itemized": 4660159.81,
+   "total": 589059.89,
+   "itemized": 4672863.51,
    "pct": 12.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "S001232": {
   "candidate_id": "S4MT00183",
@@ -5246,7 +5246,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4MT00183/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -5322,7 +5322,7 @@
    "pct": 11.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "B001305": {
   "candidate_id": "S2NC00505",
@@ -5338,7 +5338,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2NC00505/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -5414,7 +5414,7 @@
    "pct": 39.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "T000476": {
   "candidate_id": "S4NC00162",
@@ -5461,7 +5461,7 @@
   ],
   "committee_id": "C00545772",
   "source": "https://www.fec.gov/data/candidate/S4NC00162/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -5537,7 +5537,7 @@
    "pct": 30.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "C001096": {
   "candidate_id": "S8ND00120",
@@ -5553,83 +5553,83 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S8ND00120/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 682428.54
+    "total": 700767.31
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 27203.78
+    "total": 29401.18
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 31739.71
+    "total": 34760.22
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 76733.0
+    "total": 84774.02
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 131077.54
+    "total": 184441.1
    }
   ],
   "states": [
    {
     "state": "CA",
-    "total": 81837.8
-   },
-   {
-    "state": "FL",
-    "total": 38941.12
+    "total": 84406.53
    },
    {
     "state": "VA",
-    "total": 37845.4
+    "total": 53088.85
+   },
+   {
+    "state": "FL",
+    "total": 40769.99
    },
    {
     "state": "TX",
-    "total": 24300.94
+    "total": 26313.74
    },
    {
     "state": "MD",
-    "total": 21512.85
-   },
-   {
-    "state": "DC",
-    "total": 20643.56
+    "total": 25620.95
    },
    {
     "state": "CO",
-    "total": 18456.79
+    "total": 25574.9
+   },
+   {
+    "state": "DC",
+    "total": 22664.07
+   },
+   {
+    "state": "MN",
+    "total": 20289.25
+   },
+   {
+    "state": "AZ",
+    "total": 18397.28
    },
    {
     "state": "ND",
-    "total": 15870.45
-   },
-   {
-    "state": "PA",
-    "total": 14439.9
-   },
-   {
-    "state": "NC",
-    "total": 12756.04
+    "total": 16156.02
    }
   ],
   "in_state": {
-   "total": 15870.45,
-   "itemized": 405020.13,
-   "pct": 3.9
+   "total": 16156.02,
+   "itemized": 489981.39,
+   "pct": 3.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "H001061": {
   "candidate_id": "S0ND00093",
@@ -5645,7 +5645,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S0ND00093/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -5721,7 +5721,7 @@
    "pct": 46.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "F000463": {
   "candidate_id": "S2NE00094",
@@ -5737,58 +5737,62 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2NE00094/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 27149.7
+    "total": 28649.91
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 10270.43
+    "total": 14420.43
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 45406.99
+    "total": 51915.99
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 89346.1
+    "total": 95346.1
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 309872.98
+    "total": 374872.98
    }
   ],
   "states": [
    {
     "state": "NE",
-    "total": 148110.25
+    "total": 148734.93
    },
    {
     "state": "VA",
-    "total": 65972.29
+    "total": 79472.29
    },
    {
     "state": "FL",
-    "total": 48936.0
+    "total": 58981.0
+   },
+   {
+    "state": "CA",
+    "total": 47407.77
    },
    {
     "state": "IL",
-    "total": 35150.0
+    "total": 35200.0
    },
    {
     "state": "DC",
-    "total": 31750.0
+    "total": 33250.0
    },
    {
     "state": "AZ",
-    "total": 18500.0
+    "total": 19530.0
    },
    {
     "state": "NY",
@@ -5799,33 +5803,29 @@
     "total": 13500.0
    },
    {
-    "state": "MD",
-    "total": 12300.0
-   },
-   {
     "state": "CO",
-    "total": 12250.0
+    "total": 12500.0
    }
   ],
   "in_state": {
-   "total": 148110.25,
-   "itemized": 464509.21,
-   "pct": 31.9
+   "total": 148734.93,
+   "itemized": 547668.42,
+   "pct": 27.2
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "R000618": {
   "candidate_id": "S6NE00129",
   "cycle": 2026,
-  "period": "2025-01-01 to 2026-10-14",
-  "receipts": 14546959.4,
-  "disbursements": 13815789.54,
-  "cash_on_hand": 1218138.97,
-  "individual": 2861507.24,
-  "pacs": 1912380.93,
+  "period": "2025-01-01 to 2026-11-23",
+  "receipts": 15591169.87,
+  "disbursements": 15949702.83,
+  "cash_on_hand": 128436.15,
+  "individual": 3036765.37,
+  "pacs": 2032380.93,
   "party": 62000.0,
-  "self_funded": 7296347.74,
+  "self_funded": 7996347.74,
   "top_employers": [
    {
     "employer": "PEARSON & ASSOCIATES",
@@ -5865,12 +5865,12 @@
   ],
   "committee_id": "C00832436",
   "source": "https://www.fec.gov/data/candidate/S6NE00129/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 375473.82
+    "total": 390299.06
    },
    {
     "size": 200,
@@ -5941,7 +5941,7 @@
    "pct": 36.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "H001076": {
   "candidate_id": "S6NH00091",
@@ -5957,7 +5957,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S6NH00091/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -6033,7 +6033,7 @@
    "pct": 15.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "S001181": {
   "candidate_id": "S0NH00219",
@@ -6090,7 +6090,7 @@
   ],
   "committee_id": "C00457325",
   "source": "https://www.fec.gov/data/candidate/S0NH00219/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -6166,17 +6166,17 @@
    "pct": 23.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "B001288": {
   "candidate_id": "S4NJ00185",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 35910076.13,
-  "disbursements": 18897771.7,
-  "cash_on_hand": 22899410.72,
-  "individual": 24251873.1,
-  "pacs": 569540.0,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 36771480.69,
+  "disbursements": 19639219.94,
+  "cash_on_hand": 23019367.04,
+  "individual": 24771413.92,
+  "pacs": 575276.47,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -6213,12 +6213,12 @@
   ],
   "committee_id": "C00540500",
   "source": "https://www.fec.gov/data/candidate/S4NJ00185/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 18011709.63
+    "total": 18274213.63
    },
    {
     "size": 200,
@@ -6289,7 +6289,7 @@
    "pct": 18.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:14+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "K000394": {
   "candidate_id": "S4NJ00466",
@@ -6305,7 +6305,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4NJ00466/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -6381,7 +6381,7 @@
    "pct": 32.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:01+00:00"
  },
  "H001046": {
   "candidate_id": "S2NM00088",
@@ -6397,7 +6397,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2NM00088/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -6473,17 +6473,17 @@
    "pct": 24.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "L000570": {
   "candidate_id": "S0NM00058",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 9111370.87,
-  "disbursements": 6347417.97,
-  "cash_on_hand": 2843276.35,
-  "individual": 5510047.8,
-  "pacs": 2495680.19,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 9417632.39,
+  "disbursements": 7464802.12,
+  "cash_on_hand": 2032153.72,
+  "individual": 5691945.93,
+  "pacs": 2616380.19,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -6530,62 +6530,62 @@
   ],
   "committee_id": "C00443689",
   "source": "https://www.fec.gov/data/candidate/S0NM00058/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:56+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 2688709.27
+    "total": 2734707.66
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 149595.28
+    "total": 149995.28
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 409778.73
+    "total": 412078.73
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 1071304.67
+    "total": 1068304.67
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 2130681.0
+    "total": 2124981.0
    }
   ],
   "states": [
    {
     "state": "NM",
-    "total": 901056.66
+    "total": 902209.66
    },
    {
     "state": "CA",
-    "total": 745570.83
+    "total": 745259.83
    },
    {
     "state": "TX",
-    "total": 458427.5
+    "total": 451097.5
    },
    {
     "state": "DC",
-    "total": 456837.5
+    "total": 450837.5
    },
    {
     "state": "NY",
-    "total": 315193.52
+    "total": 318906.02
    },
    {
     "state": "MD",
-    "total": 198508.33
+    "total": 197463.33
    },
    {
     "state": "VA",
-    "total": 185172.12
+    "total": 186927.12
    },
    {
     "state": "IL",
@@ -6597,16 +6597,16 @@
    },
    {
     "state": "PR",
-    "total": 118297.0
+    "total": 114797.0
    }
   ],
   "in_state": {
-   "total": 901056.66,
-   "itemized": 4620918.3,
+   "total": 902209.66,
+   "itemized": 4615362.3,
    "pct": 19.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "C001113": {
   "candidate_id": "S6NV00200",
@@ -6622,7 +6622,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S6NV00200/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -6698,7 +6698,7 @@
    "pct": 13.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "R000608": {
   "candidate_id": "S8NV00156",
@@ -6714,7 +6714,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S8NV00156/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -6790,7 +6790,7 @@
    "pct": 17.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "G000555": {
   "candidate_id": "S0NY00410",
@@ -6806,7 +6806,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S0NY00410/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -6882,7 +6882,7 @@
    "pct": 58.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "S000148": {
   "candidate_id": "S8NY00082",
@@ -6898,7 +6898,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S8NY00082/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
@@ -6974,7 +6974,7 @@
    "pct": 27.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "H001104": {
   "candidate_id": "S6OH00304",
@@ -7026,12 +7026,12 @@
   ],
   "committee_id": "C00896019",
   "source": "https://www.fec.gov/data/candidate/S6OH00304/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:56+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 3898744.59
+    "total": 4108459.92
    },
    {
     "size": 200,
@@ -7102,7 +7102,7 @@
    "pct": 51.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "M001242": {
   "candidate_id": "S4OH00192",
@@ -7118,7 +7118,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4OH00192/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -7194,7 +7194,7 @@
    "pct": 33.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "L000575": {
   "candidate_id": "S4OK00232",
@@ -7210,7 +7210,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4OK00232/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -7286,17 +7286,17 @@
    "pct": 31.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "M001176": {
   "candidate_id": "S8OR00207",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 8729810.49,
-  "disbursements": 5914121.4,
-  "cash_on_hand": 6621250.26,
-  "individual": 6923270.47,
-  "pacs": 632370.0,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 8919330.04,
+  "disbursements": 6105676.54,
+  "cash_on_hand": 6619214.67,
+  "individual": 7058209.8,
+  "pacs": 667370.0,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -7343,12 +7343,12 @@
   ],
   "committee_id": "C00437277",
   "source": "https://www.fec.gov/data/candidate/S8OR00207/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 4313895.97
+    "total": 4359336.69
    },
    {
     "size": 200,
@@ -7419,7 +7419,7 @@
    "pct": 70.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "W000779": {
   "candidate_id": "S6OR00110",
@@ -7435,7 +7435,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S6OR00110/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -7511,7 +7511,7 @@
    "pct": 39.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "F000479": {
   "candidate_id": "S6PA00274",
@@ -7527,7 +7527,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S6PA00274/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -7603,7 +7603,7 @@
    "pct": 27.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "M001243": {
   "candidate_id": "S2PA00661",
@@ -7619,7 +7619,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2PA00661/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -7695,17 +7695,17 @@
    "pct": 50.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "R000122": {
   "candidate_id": "S6RI00163",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 4814652.66,
-  "disbursements": 4940507.75,
-  "cash_on_hand": 1883532.16,
-  "individual": 2937020.81,
-  "pacs": 1673985.38,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 5009294.58,
+  "disbursements": 6068115.66,
+  "cash_on_hand": 950566.17,
+  "individual": 3006689.25,
+  "pacs": 1796385.38,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -7752,12 +7752,12 @@
   ],
   "committee_id": "C00238907",
   "source": "https://www.fec.gov/data/candidate/S6RI00163/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 79150.57
+    "total": 80784.01
    },
    {
     "size": 200,
@@ -7828,7 +7828,7 @@
    "pct": 34.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:15+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "W000802": {
   "candidate_id": "S6RI00221",
@@ -7844,7 +7844,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S6RI00221/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -7920,7 +7920,7 @@
    "pct": 43.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "S001184": {
   "candidate_id": "S4SC00240",
@@ -7936,7 +7936,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4SC00240/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:57+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -8012,17 +8012,17 @@
    "pct": 17.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "R000605": {
   "candidate_id": "S4SD00049",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 5148217.38,
-  "disbursements": 5535196.42,
-  "cash_on_hand": 1295542.92,
-  "individual": 2023119.97,
-  "pacs": 2387750.01,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 5346684.13,
+  "disbursements": 6468808.28,
+  "cash_on_hand": 560397.81,
+  "individual": 2099446.81,
+  "pacs": 2509850.01,
   "party": 62000.0,
   "self_funded": 0,
   "top_employers": [
@@ -8064,12 +8064,12 @@
   ],
   "committee_id": "C00532465",
   "source": "https://www.fec.gov/data/candidate/S4SD00049/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 115652.73
+    "total": 121869.27
    },
    {
     "size": 200,
@@ -8140,7 +8140,7 @@
    "pct": 10.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:02+00:00"
  },
  "T000250": {
   "candidate_id": "S2SD00068",
@@ -8156,7 +8156,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2SD00068/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -8232,7 +8232,7 @@
    "pct": 19.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "B001243": {
   "candidate_id": "S8TN00337",
@@ -8248,12 +8248,12 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S8TN00337/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 4661268.86
+    "total": 4664079.25
    },
    {
     "size": 200,
@@ -8268,73 +8268,73 @@
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 83753.37
+    "total": 84753.37
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 425610.4
+    "total": 428910.4
    }
   ],
   "states": [
    {
     "state": "TX",
-    "total": 599450.19
+    "total": 599959.44
    },
    {
     "state": "TN",
-    "total": 542032.4
+    "total": 546771.9
    },
    {
     "state": "CA",
-    "total": 537559.2
+    "total": 537715.4
    },
    {
     "state": "FL",
-    "total": 526276.12
+    "total": 526411.12
    },
    {
     "state": "NY",
-    "total": 185661.5
+    "total": 185675.75
    },
    {
     "state": "AZ",
-    "total": 173640.27
+    "total": 173642.16
    },
    {
     "state": "GA",
-    "total": 168659.99
+    "total": 168899.74
    },
    {
     "state": "VA",
-    "total": 153970.38
+    "total": 153971.38
+   },
+   {
+    "state": "OH",
+    "total": 139725.76
    },
    {
     "state": "PA",
     "total": 139717.25
-   },
-   {
-    "state": "OH",
-    "total": 139695.76
    }
   ],
   "in_state": {
-   "total": 542032.4,
-   "itemized": 5403669.25,
-   "pct": 10.0
+   "total": 546771.9,
+   "itemized": 5410779.64,
+   "pct": 10.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "H000601": {
   "candidate_id": "S0TN00169",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 17226961.19,
-  "disbursements": 12325564.81,
-  "cash_on_hand": 4956454.97,
-  "individual": 10708604.34,
-  "pacs": 3210449.2,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 17565274.09,
+  "disbursements": 13342674.55,
+  "cash_on_hand": 4277658.13,
+  "individual": 10918200.2,
+  "pacs": 3319449.2,
   "party": 63000.0,
   "self_funded": 0,
   "top_employers": [
@@ -8366,12 +8366,12 @@
   ],
   "committee_id": "C00718627",
   "source": "https://www.fec.gov/data/candidate/S0TN00169/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 4830480.0
+    "total": 4902222.3
    },
    {
     "size": 200,
@@ -8442,7 +8442,7 @@
    "pct": 38.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "C001056": {
   "candidate_id": "S2TX00106",
@@ -8484,7 +8484,7 @@
   ],
   "committee_id": "C00369033",
   "source": "https://www.fec.gov/data/candidate/S2TX00106/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -8560,7 +8560,7 @@
    "pct": 62.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "C001098": {
   "candidate_id": "S2TX00312",
@@ -8576,7 +8576,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2TX00312/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -8652,7 +8652,7 @@
    "pct": 37.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "C001114": {
   "candidate_id": "S4UT00282",
@@ -8668,66 +8668,66 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4UT00282/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 3118.42
+    "total": 3338.42
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 2166.67
+    "total": 3166.67
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 32935.72
+    "total": 35935.72
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 119750.0
+    "total": 165850.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 190000.0
+    "total": 201200.0
    }
   ],
   "states": [
    {
-    "state": "VA",
-    "total": 62450.0
+    "state": "UT",
+    "total": 73905.0
    },
    {
-    "state": "UT",
-    "total": 49385.0
+    "state": "VA",
+    "total": 71700.0
    },
    {
     "state": "TX",
-    "total": 43250.0
+    "total": 45250.0
    },
    {
     "state": "CA",
-    "total": 37600.0
+    "total": 41600.0
    },
    {
     "state": "DC",
-    "total": 30000.0
+    "total": 31250.0
    },
    {
     "state": "NY",
     "total": 21535.72
    },
    {
-    "state": "FL",
-    "total": 15333.33
+    "state": "MA",
+    "total": 18425.0
    },
    {
-    "state": "MA",
-    "total": 14025.0
+    "state": "FL",
+    "total": 17333.33
    },
    {
     "state": "CO",
@@ -8739,12 +8739,12 @@
    }
   ],
   "in_state": {
-   "total": 49385.0,
-   "itemized": 345412.39,
-   "pct": 14.3
+   "total": 73905.0,
+   "itemized": 406932.39,
+   "pct": 18.2
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "L000577": {
   "candidate_id": "S0UT00165",
@@ -8760,7 +8760,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S0UT00165/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -8836,7 +8836,7 @@
    "pct": 10.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "K000384": {
   "candidate_id": "S2VA00142",
@@ -8852,7 +8852,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2VA00142/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -8928,17 +8928,17 @@
    "pct": 50.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "W000805": {
   "candidate_id": "S6VA00093",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 27493348.26,
-  "disbursements": 21664081.12,
-  "cash_on_hand": 6217677.32,
-  "individual": 14810676.07,
-  "pacs": 3736290.0,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 28623642.33,
+  "disbursements": 24673048.82,
+  "cash_on_hand": 4339003.69,
+  "individual": 15086923.02,
+  "pacs": 3874540.0,
   "party": 0.0,
   "self_funded": 0,
   "top_employers": [
@@ -8980,12 +8980,12 @@
   ],
   "committee_id": "C00438713",
   "source": "https://www.fec.gov/data/candidate/S6VA00093/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 6020532.73
+    "total": 6085728.45
    },
    {
     "size": 200,
@@ -9056,7 +9056,7 @@
    "pct": 38.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "S000033": {
   "candidate_id": "S4VT00033",
@@ -9072,12 +9072,12 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4VT00033/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 22188944.05
+    "total": 22531286.32
    },
    {
     "size": 200,
@@ -9148,7 +9148,7 @@
    "pct": 3.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "W000800": {
   "candidate_id": "S2VT00235",
@@ -9164,17 +9164,17 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2VT00235/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 36259.03
+    "total": 37735.03
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 4080.55
+    "total": 4330.55
    },
    {
     "size": 500,
@@ -9189,17 +9189,17 @@
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 46845.96
+    "total": 51845.96
    }
   ],
   "states": [
    {
     "state": "VT",
-    "total": 26609.96
+    "total": 32589.96
    },
    {
     "state": "MA",
-    "total": 18428.0
+    "total": 18678.0
    },
    {
     "state": "IL",
@@ -9211,11 +9211,11 @@
    },
    {
     "state": "FL",
-    "total": 10230.0
+    "total": 10245.0
    },
    {
     "state": "NJ",
-    "total": 7638.0
+    "total": 7798.0
    },
    {
     "state": "DC",
@@ -9235,12 +9235,12 @@
    }
   ],
   "in_state": {
-   "total": 26609.96,
-   "itemized": 129884.22,
-   "pct": 20.5
+   "total": 32589.96,
+   "itemized": 136610.22,
+   "pct": 23.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "C000127": {
   "candidate_id": "S8WA00194",
@@ -9256,7 +9256,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S8WA00194/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -9332,7 +9332,7 @@
    "pct": 64.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "M001111": {
   "candidate_id": "S2WA00189",
@@ -9348,7 +9348,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2WA00189/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -9424,7 +9424,7 @@
    "pct": 75.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:16+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "B001230": {
   "candidate_id": "S2WI00219",
@@ -9440,7 +9440,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S2WI00219/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -9516,7 +9516,7 @@
    "pct": 58.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:17+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "J000293": {
   "candidate_id": "S0WI00197",
@@ -9532,7 +9532,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S0WI00197/?cycle=2028&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:57+00:00",
   "sizes": [
    {
     "size": 0,
@@ -9608,17 +9608,17 @@
    "pct": 23.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:17+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "C001047": {
   "candidate_id": "S4WV00159",
   "cycle": 2026,
-  "period": "2021-01-01 to 2026-10-14",
-  "receipts": 7314563.44,
-  "disbursements": 6714017.43,
-  "cash_on_hand": 3071076.35,
-  "individual": 3553656.47,
-  "pacs": 3132537.98,
+  "period": "2021-01-01 to 2026-11-23",
+  "receipts": 7544129.41,
+  "disbursements": 7290795.49,
+  "cash_on_hand": 2723864.26,
+  "individual": 3678641.9,
+  "pacs": 3199037.98,
   "party": 62050.0,
   "self_funded": 0,
   "top_employers": [
@@ -9650,12 +9650,12 @@
   ],
   "committee_id": "C00539825",
   "source": "https://www.fec.gov/data/candidate/S4WV00159/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:58+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 262293.09
+    "total": 293878.05
    },
    {
     "size": 200,
@@ -9726,7 +9726,7 @@
    "pct": 19.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:17+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "J000312": {
   "candidate_id": "S4WV00332",
@@ -9742,17 +9742,17 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S4WV00332/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:58+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 6527.0
+    "total": 6844.75
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 420.0
+    "total": 777.0
    },
    {
     "size": 500,
@@ -9767,25 +9767,25 @@
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 36700.0
+    "total": 40200.0
    }
   ],
   "states": [
+   {
+    "state": "MS",
+    "total": 17500.0
+   },
    {
     "state": "NY",
     "total": 14030.0
    },
    {
-    "state": "MS",
-    "total": 14000.0
-   },
-   {
     "state": "OH",
-    "total": 4451.5
+    "total": 4551.5
    },
    {
     "state": "CA",
-    "total": 3649.0
+    "total": 3679.0
    },
    {
     "state": "MN",
@@ -9793,7 +9793,7 @@
    },
    {
     "state": "MD",
-    "total": 1533.5
+    "total": 1616.25
    },
    {
     "state": "KY",
@@ -9801,24 +9801,24 @@
    },
    {
     "state": "WV",
-    "total": 707.5
+    "total": 782.5
    },
    {
     "state": "DC",
     "total": 500.0
    },
    {
-    "state": "NC",
-    "total": 297.0
+    "state": "VA",
+    "total": 357.0
    }
   ],
   "in_state": {
-   "total": 707.5,
-   "itemized": 41587.79,
+   "total": 782.5,
+   "itemized": 45762.54,
    "pct": 1.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:17+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "B001261": {
   "candidate_id": "S6WY00068",
@@ -9834,7 +9834,7 @@
   "top_employers": [],
   "committee_id": null,
   "source": "https://www.fec.gov/data/candidate/S6WY00068/?cycle=2030&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:58+00:00",
   "sizes": [
    {
     "size": 0,
@@ -9910,7 +9910,7 @@
    "pct": 10.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:17+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "L000571": {
   "candidate_id": "S0WY00137",
@@ -9957,7 +9957,7 @@
   ],
   "committee_id": "C00443580",
   "source": "https://www.fec.gov/data/candidate/S0WY00137/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:58+00:00",
+  "fetched": "2026-12-11T05:58+00:00",
   "sizes": [
    {
     "size": 0,
@@ -10033,17 +10033,17 @@
    "pct": 13.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-11-28T20:17+00:00"
+  "details_fetched": "2026-12-11T06:03+00:00"
  },
  "H001082": {
   "candidate_id": "S6OK04247",
   "cycle": 2026,
-  "period": "2026-01-01 to 2026-10-14",
-  "receipts": 10862233.27,
-  "disbursements": 8050246.59,
-  "cash_on_hand": 2811986.68,
-  "individual": 1501487.81,
-  "pacs": 1027600.0,
+  "period": "2026-01-01 to 2026-11-23",
+  "receipts": 11231069.66,
+  "disbursements": 9077044.37,
+  "cash_on_hand": 2154025.29,
+  "individual": 1663827.0,
+  "pacs": 1153467.75,
   "party": 62000.0,
   "self_funded": 5050000.0,
   "top_employers": [
@@ -10085,12 +10085,12 @@
   ],
   "committee_id": "C00943142",
   "source": "https://www.fec.gov/data/candidate/S6OK04247/?cycle=2026&election_full=true",
-  "fetched": "2026-12-03T16:54+00:00",
+  "fetched": "2026-12-11T05:54+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 258596.18
+    "total": 295659.3
    },
    {
     "size": 200,
@@ -10110,13 +10110,13 @@
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 1500560.25
+    "total": 1544907.36
    }
   ],
   "states": [
    {
     "state": "OK",
-    "total": 1178606.1
+    "total": 1212453.21
    },
    {
     "state": "TX",
@@ -10156,11 +10156,11 @@
    }
   ],
   "in_state": {
-   "total": 1178606.1,
-   "itemized": 2007793.05,
-   "pct": 58.7
+   "total": 1212453.21,
+   "itemized": 2052140.16,
+   "pct": 59.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-01T02:12+00:00"
+  "details_fetched": "2026-12-11T06:04+00:00"
  }
 }
