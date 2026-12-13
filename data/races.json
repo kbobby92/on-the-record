@@ -702,7 +702,7 @@
     },
     "MS": {
       "seat_holder": "H001079",
-      "status": "called",
+      "status": "certified",
       "nominees": [
         {
           "name": "Cindy Hyde-Smith",
@@ -733,13 +733,14 @@
       "winner": "Scott Colom",
       "called_by": "Associated Press",
       "called_at": "2026-11-11",
-      "source_url": "https://www.wlox.com/2026/11/11/ap-projects-democrat-scott-colom-winner-highly-contested-mississippi-us-senate-seat/",
-      "notes": "AP projected Colom the winner on Nov. 11, after CNN's projection that afternoon; Hyde-Smith conceded the same day. Counties reported official results by Nov. 13, and the Secretary of State must declare the winner by Dec. 3; statewide certification has not been reported.",
-      "updated": "2026-11-24T23:57Z",
-      "results_as_of": "2026-11-20T16:57-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/mississippi-us-senate-general-election",
-      "results_source_name": "Decision Desk HQ",
-      "certify_by": "2026-12-03"
+      "source_url": "https://www.sos.ms.gov/elections/electionresults_aspx/elections_results_2026_certified.aspx",
+      "notes": "AP projected Colom the winner on Nov. 11, after CNN's projection that afternoon; Hyde-Smith conceded the same day. The Secretary of State's site lists the Senate race among its certified results; the certification date could not be read.",
+      "updated": "2026-12-13T23:53Z",
+      "results_as_of": "2026-12-13",
+      "results_source": "https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf",
+      "results_source_name": "Mississippi Secretary of State (official results)",
+      "certify_by": "2026-12-03",
+      "counted_pct": 100
     },
     "MT": {
       "seat_holder": "D000618",
