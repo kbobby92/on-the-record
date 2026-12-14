@@ -327,7 +327,7 @@
     },
     "ID": {
       "seat_holder": "R000584",
-      "status": "called",
+      "status": "certified",
       "nominees": [
         {
           "name": "Jim Risch",
@@ -366,9 +366,9 @@
       "winner": "Jim Risch",
       "called_by": "Associated Press",
       "called_at": "2026-11-04T06:31Z",
-      "source_url": "https://www.yahoo.com/news/politics/articles/republican-jim-risch-wins-reelection-063216005.html",
-      "notes": "No Democratic nominee. The State Board of Canvassers certified the results on Nov. 24 and the Secretary of State's site lists them as official; the official Senate figures could not be read this run, so the status is unchanged.",
-      "updated": "2026-12-13T00:05Z",
+      "source_url": "https://voteidaho.gov/election-results/",
+      "notes": "No Democratic nominee. The State Board of Canvassers certified the results on Nov. 24 and the Secretary of State lists them as official results; the official Senate figures could not be retrieved, so the counts shown are earlier ones.",
+      "updated": "2026-12-14T17:15Z",
       "results_as_of": "2026-11-12T17:23-07:00",
       "results_source": "https://tallyidaho.com/elections/2026-general/results",
       "results_source_name": "Idaho Secretary of State via Tally Idaho",
@@ -1101,7 +1101,7 @@
     },
     "OR": {
       "seat_holder": "M001176",
-      "status": "called",
+      "status": "certified",
       "nominees": [
         {
           "name": "Jeff Merkley",
@@ -1139,9 +1139,9 @@
       "winner": "Jeff Merkley",
       "called_by": "Associated Press",
       "called_at": "2026-11-04T04:00Z",
-      "source_url": "https://www.ckom.com/2026/11/03/democrat-jeff-merkley-wins-reelection-to-u-s-senate-from-oregon/",
-      "notes": "Decision Desk HQ also projected Merkley. Percentages include write-ins. The Secretary of State's election page says official results were certified on Dec. 10, but the certified figures could not be retrieved this run, so the status and unofficial counts are unchanged.",
-      "updated": "2026-12-13T00:05Z",
+      "source_url": "https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/secretary-read-certifies-2026-general-election-verifying-record-turnout",
+      "notes": "Decision Desk HQ also projected Merkley. The Secretary of State certified the general election on Dec. 10, per the office's press release; the certified figures could not be retrieved, so the counts shown are the last unofficial ones and include write-ins in the percentages.",
+      "updated": "2026-12-14T17:15Z",
       "results_as_of": "2026-12-06T08:45-08:00",
       "results_source": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
       "results_source_name": "Oregon Secretary of State (unofficial results)",
@@ -1338,7 +1338,7 @@
     },
     "VA": {
       "seat_holder": "W000805",
-      "status": "called",
+      "status": "certified",
       "nominees": [
         {
           "name": "Mark Warner",
@@ -1361,9 +1361,9 @@
       "winner": "Mark Warner",
       "called_by": "Associated Press",
       "called_at": "2026-11-04T00:00Z",
-      "source_url": "https://www.fox5dc.com/news/va-senate-election-mark-warner-fourth-term",
-      "notes": "Also projected by DDHQ, NBC News and CNN. Percentages include write-ins. News outlets report the State Board of Elections certified the results on Dec. 7; an official page with the certified figures was not found this run.",
-      "updated": "2026-12-08T23:51Z",
+      "source_url": "https://www.elections.virginia.gov/results/",
+      "notes": "Also projected by DDHQ, NBC News and CNN. The State Board of Elections certified the results on Dec. 7, and the Department of Elections now lists the Nov. 3 election under official results; the certified figures could not be retrieved, so the counts shown are AP's and include write-ins in the percentages.",
+      "updated": "2026-12-14T17:15Z",
       "results_as_of": "2026-12-08T18:44-05:00",
       "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/virginia",
       "results_source_name": "Associated Press via Fox News",
