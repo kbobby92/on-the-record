@@ -187,7 +187,7 @@
           "bioguide": "C001088",
           "candidate_id": "S0DE00092",
           "votes": 240587,
-          "pct": 63.4
+          "pct": 63.6
         },
         {
           "name": "Michael Katz",
@@ -195,7 +195,7 @@
           "incumbent": false,
           "candidate_id": "S6DE00206",
           "votes": 137837,
-          "pct": 36.3
+          "pct": 36.4
         }
       ],
       "winner": "Chris Coons",
@@ -203,10 +203,10 @@
       "called_at": "2026-11-04T01:00Z",
       "source_url": "https://www.ckom.com/2026/11/03/democrat-chris-coons-wins-reelection-to-u-s-senate-from-delaware/",
       "notes": "The state's results index labels the general election results official, but the linked results page still carried an unofficial header and its Senate figures could not be read, so certification is not confirmed.",
-      "updated": "2026-12-10T00:00Z",
-      "results_as_of": "2026-12-09T18:50-05:00",
-      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/senate",
-      "results_source_name": "Associated Press via Fox News",
+      "updated": "2026-12-15T23:54Z",
+      "results_as_of": "2026-11-10T18:48-05:00",
+      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/delaware-us-senate-general-election",
+      "results_source_name": "Decision Desk HQ",
       "certify_by": "2026-11-05",
       "counted_pct": 100
     },
@@ -244,8 +244,8 @@
       "called_at": "2026-11-04T01:00Z",
       "source_url": "https://townhall.com/news/dmitri-bolt/2026/11/03/florida-senate-race-n2685851",
       "notes": "Special election. Source page embeds the DDHQ call post. News reports say the Elections Canvassing Commission met Nov. 17 to certify the general election, but no official state notice of certification was found, so the status is unchanged.",
-      "updated": "2026-12-10T23:50Z",
-      "results_as_of": "2026-12-10",
+      "updated": "2026-12-15T23:54Z",
+      "results_as_of": "2026-12-15",
       "results_source": "https://floridaelectionwatch.gov/FederalOffices/USSenator",
       "results_source_name": "Florida Division of Elections",
       "certify_by": "2026-11-17"
@@ -277,10 +277,10 @@
       "called_at": "2026-11-04T00:18Z",
       "source_url": "https://x.com/DecisionDeskHQ/status/2117773436718137533",
       "notes": "CBS News also projected Ossoff. News reports and a post on the Secretary of State's official X account say the results were certified on Nov. 20 after a risk-limiting audit; no certification page on sos.ga.gov was found, so the status is unchanged.",
-      "updated": "2026-12-10T00:00Z",
-      "results_as_of": "2026-12-09T18:50-05:00",
-      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/senate",
-      "results_source_name": "Associated Press via Fox News",
+      "updated": "2026-12-15T23:54Z",
+      "results_as_of": "2026-11-23T12:18-05:00",
+      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/georgia-us-senate-general-election",
+      "results_source_name": "Decision Desk HQ",
       "certify_by": "2026-11-20",
       "counted_pct": 100
     },
@@ -383,7 +383,7 @@
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6IL00458",
-          "votes": 2620555,
+          "votes": 2627921,
           "pct": 62.1
         },
         {
@@ -391,7 +391,7 @@
           "party": "REP",
           "incumbent": false,
           "candidate_id": "S6IL00615",
-          "votes": 1534264,
+          "votes": 1538298,
           "pct": 36.3
         },
         {
@@ -399,7 +399,7 @@
           "party": "IND",
           "incumbent": false,
           "candidate_id": "S6IL00680",
-          "votes": 67375,
+          "votes": 67628,
           "pct": 1.6
         }
       ],
@@ -408,11 +408,10 @@
       "called_at": "2026-11-04",
       "source_url": "https://www.fox32chicago.com/news/stratton-wins-us-senate-race",
       "notes": "NBC News also projected Stratton. Exact call time not reported. Some outlets report the State Board of Elections certified results on Dec. 4; no official state page with certified figures was found, so the status is unchanged.",
-      "updated": "2026-12-08T23:51Z",
-      "results_as_of": "2026-12-08T18:50-05:00",
-      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/illinois",
-      "results_source_name": "Associated Press via Fox News",
-      "counted_pct": 99,
+      "updated": "2026-12-15T23:54Z",
+      "results_as_of": "2026-12-10T14:50-05:00",
+      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/illinois-us-senate-general-election",
+      "results_source_name": "Decision Desk HQ",
       "certify_by": "2026-12-04"
     },
     "KS": {
@@ -489,12 +488,13 @@
       "called_by": "Decision Desk HQ",
       "called_at": "2026-11-04",
       "source_url": "https://www.bloomberg.com/news/articles/2026-11-04/republican-barr-wins-kentucky-senate-race-ddhq-projects",
-      "notes": "Exact call time not reported. The State Board of Elections statewide results page was still headed unofficial on Dec. 12 and the certified figures could not be read, so the status and unofficial counts are unchanged.",
-      "updated": "2026-12-13T00:05Z",
-      "results_as_of": "2026-12-12",
+      "notes": "Exact call time not reported. The State Board of Elections links an official certification of vote totals, but it could not be opened; the statewide results page is still headed unofficial, so the status and counts are unchanged.",
+      "updated": "2026-12-15T23:54Z",
+      "results_as_of": "2026-12-15",
       "results_source": "https://vrsws.sos.ky.gov/liveresults?id=2",
       "results_source_name": "Kentucky State Board of Elections (unofficial results)",
-      "certify_by": "2026-11-23"
+      "certify_by": "2026-11-23",
+      "counted_pct": 100
     },
     "LA": {
       "seat_holder": "C001075",
@@ -522,9 +522,9 @@
       "called_at": "2026-11-04T05:31Z",
       "source_url": "https://www.ckom.com/2026/11/03/republican-julia-letlow-wins-election-to-u-s-senate-from-louisiana/",
       "notes": "Figures are unofficial pending the Secretary of State's official results.",
-      "updated": "2026-12-10T00:00Z",
-      "results_as_of": "2026-12-09T18:50-05:00",
-      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/senate",
+      "updated": "2026-12-15T23:54Z",
+      "results_as_of": "2026-11-04T01:41-05:00",
+      "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana",
       "results_source_name": "Associated Press via Fox News",
       "counted_pct": 100
     },
@@ -783,12 +783,12 @@
       "called_by": "Decision Desk HQ",
       "called_at": "2026-11-04",
       "source_url": "https://www.aol.com/articles/gop-alme-wins-montana-senate-061635000.html",
-      "notes": "Sen. Steve Daines did not seek reelection. Bodnar conceded. Exact call time not reported. Montana Free Press reports the results were certified in the state canvass the week of Nov. 30; the official canvass figures could not be read this run, so the status is unchanged.",
-      "updated": "2026-12-06T23:52Z",
-      "results_as_of": "2026-11-20T09:40:17-07:00",
+      "notes": "Sen. Steve Daines did not seek reelection. Bodnar conceded. Exact call time not reported. The state canvass deadline was Nov. 30, but no official state record of certification was found, and the state results page is not labeled official.",
+      "updated": "2026-12-15T23:54Z",
+      "results_as_of": "2026-12-10T12:06:14-07:00",
       "results_source": "https://electionresults.mt.gov/resultsSW.aspx?type=FED",
       "results_source_name": "Montana Secretary of State",
-      "counted_pct": 99.9,
+      "counted_pct": 100,
       "certify_by": "2026-11-30"
     },
     "NC": {
@@ -1255,8 +1255,8 @@
       "called_at": "2026-11-04T05:02Z",
       "source_url": "https://www.ckom.com/2026/11/03/republican-mike-rounds-wins-reelection-to-u-s-senate-from-south-dakota/",
       "notes": "Call the Map reports the State Board of Canvassers certified the results on Nov. 10; the state canvass certificate could not be opened and the state results site was still labeled unofficial on Dec. 12, so the status is unchanged.",
-      "updated": "2026-12-13T00:05Z",
-      "results_as_of": "2026-12-12",
+      "updated": "2026-12-15T23:54Z",
+      "results_as_of": "2026-12-15",
       "results_source": "https://electionresults.sd.gov/resultsSW.aspx",
       "results_source_name": "South Dakota Secretary of State",
       "certify_by": "2026-11-10",
@@ -1405,8 +1405,8 @@
       "called_at": "2026-11-04",
       "source_url": "https://www.wsaz.com/2026/11/04/us-sen-shelley-moore-capito-wins-reelection/",
       "notes": "Decision Desk HQ also called it. Exact call time not reported. Counties had until Dec. 3 to certify; no statewide certification had been announced as of Dec. 8.",
-      "updated": "2026-12-08T23:51Z",
-      "results_as_of": "2026-12-08T18:45-05:00",
+      "updated": "2026-12-15T23:54Z",
+      "results_as_of": "2026-11-03T21:22-05:00",
       "results_source": "https://www.foxnews.com/elections/2026/midterm-results/state/west-virginia",
       "results_source_name": "Associated Press via Fox News",
       "counted_pct": 99
