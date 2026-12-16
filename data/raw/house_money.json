@@ -8509,7 +8509,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 581298.75
+    "total": 593291.95
    },
    {
     "size": 200,
@@ -8580,7 +8580,7 @@
    "pct": 69.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-01T02:30+00:00"
+  "details_fetched": "2026-12-16T21:11+00:00"
  },
  "I000056": {
   "candidate_id": "H0CA48024",
@@ -8642,7 +8642,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 311810.19
+    "total": 312501.19
    },
    {
     "size": 200,
@@ -8713,7 +8713,7 @@
    "pct": 64.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-01T02:30+00:00"
+  "details_fetched": "2026-12-16T21:11+00:00"
  },
  "L000593": {
   "candidate_id": "H8CA49058",
@@ -8775,7 +8775,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 437147.52
+    "total": 448037.27
    },
    {
     "size": 200,
@@ -8846,7 +8846,7 @@
    "pct": 81.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-01T02:30+00:00"
+  "details_fetched": "2026-12-16T21:11+00:00"
  },
  "P000608": {
   "candidate_id": "H2CA52089",
@@ -8908,7 +8908,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 30154.42
+    "total": 31284.36
    },
    {
     "size": 200,
@@ -8979,7 +8979,7 @@
    "pct": 66.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-01T02:30+00:00"
+  "details_fetched": "2026-12-16T21:11+00:00"
  },
  "J000305": {
   "candidate_id": "H8CA49074",
@@ -9041,78 +9041,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 228264.63
+    "total": 254092.91
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 18300.0
+    "total": 20300.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 42000.0
+    "total": 50100.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 68250.0
+    "total": 98850.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 182500.0
+    "total": 238500.0
    }
   ],
   "states": [
    {
     "state": "CA",
-    "total": 275470.5
+    "total": 368799.5
    },
    {
     "state": "NY",
-    "total": 29300.0
+    "total": 36800.0
    },
    {
     "state": "TX",
     "total": 10700.0
    },
    {
+    "state": "DC",
+    "total": 9625.0
+   },
+   {
     "state": "KY",
     "total": 7000.0
    },
    {
-    "state": "DC",
-    "total": 6550.0
+    "state": "CO",
+    "total": 5900.0
    },
    {
-    "state": "CO",
-    "total": 5300.0
+    "state": "NJ",
+    "total": 3533.0
+   },
+   {
+    "state": "IL",
+    "total": 3500.0
    },
    {
     "state": "MT",
     "total": 3500.0
    },
    {
-    "state": "NJ",
-    "total": 3500.0
-   },
-   {
-    "state": "NC",
-    "total": 2000.0
-   },
-   {
-    "state": "MA",
-    "total": 1700.0
+    "state": "WI",
+    "total": 2500.0
    }
   ],
   "in_state": {
-   "total": 275470.5,
-   "itemized": 349485.5,
-   "pct": 78.8
+   "total": 368799.5,
+   "itemized": 462817.5,
+   "pct": 79.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-01T02:30+00:00"
+  "details_fetched": "2026-12-16T21:11+00:00"
  },
  "V000130": {
   "candidate_id": "H2CA50026",
@@ -9174,7 +9174,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 547.42
+    "total": 553.36
    },
    {
     "size": 200,
@@ -9245,7 +9245,7 @@
    "pct": 81.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-01T02:30+00:00"
+  "details_fetched": "2026-12-16T21:11+00:00"
  },
  "D000197": {
   "candidate_id": "H6CO01141",
@@ -9368,7 +9368,7 @@
    "pct": 40.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-01T02:30+00:00"
+  "details_fetched": "2026-12-16T21:11+00:00"
  },
  "N000191": {
   "candidate_id": "H8CO02160",
@@ -9430,7 +9430,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 420027.81
+    "total": 434340.56
    },
    {
     "size": 200,
@@ -9501,7 +9501,7 @@
    "pct": 58.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-01T02:31+00:00"
+  "details_fetched": "2026-12-16T21:11+00:00"
  },
  "H001100": {
   "candidate_id": "H4CO03357",
@@ -9553,7 +9553,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 108265.34
+    "total": 114569.34
    },
    {
     "size": 200,
@@ -9632,7 +9632,7 @@
    "to_candidates": 152500.0,
    "source": "https://www.fec.gov/data/committee/C00885319/?cycle=2026"
   },
-  "details_fetched": "2026-12-01T02:31+00:00"
+  "details_fetched": "2026-12-16T21:11+00:00"
  },
  "B000825": {
   "candidate_id": "H0CO03165",
@@ -9684,7 +9684,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 601954.01
+    "total": 620219.83
    },
    {
     "size": 200,
@@ -9755,7 +9755,7 @@
    "pct": 48.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-01T02:31+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "C001137": {
   "candidate_id": "H6CO05142",
@@ -9807,78 +9807,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 220087.65
+    "total": 242760.46
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 24798.62
+    "total": 53945.89
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 107874.89
+    "total": 171205.4
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 202414.11
+    "total": 302362.52
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 856204.88
+    "total": 1086356.46
    }
   ],
   "states": [
    {
     "state": "CO",
-    "total": 808794.85
+    "total": 1108244.15
    },
    {
     "state": "TX",
-    "total": 65991.58
+    "total": 95919.81
    },
    {
     "state": "VA",
-    "total": 64918.65
+    "total": 85793.65
    },
    {
     "state": "FL",
-    "total": 58621.49
+    "total": 68926.81
    },
    {
     "state": "MD",
-    "total": 32632.74
-   },
-   {
-    "state": "NY",
-    "total": 27692.67
+    "total": 40163.97
    },
    {
     "state": "CA",
-    "total": 24685.65
+    "total": 35508.33
+   },
+   {
+    "state": "IL",
+    "total": 31391.19
    },
    {
     "state": "DC",
-    "total": 19770.51
+    "total": 27770.51
+   },
+   {
+    "state": "NY",
+    "total": 22493.32
    },
    {
     "state": "NV",
     "total": 18045.0
-   },
-   {
-    "state": "CT",
-    "total": 12789.7
    }
   ],
   "in_state": {
-   "total": 808794.85,
-   "itemized": 1237053.8,
-   "pct": 65.4
+   "total": 1108244.15,
+   "itemized": 1673042.41,
+   "pct": 66.2
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-01T02:31+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "C001121": {
   "candidate_id": "H8CO06229",
@@ -9925,7 +9925,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 1704666.35
+    "total": 1798088.25
    },
    {
     "size": 200,
@@ -9996,7 +9996,7 @@
    "pct": 63.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-01T02:31+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "P000620": {
   "candidate_id": "H8CO07045",
@@ -10053,7 +10053,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 339356.92
+    "total": 353144.61
    },
    {
     "size": 200,
@@ -10124,7 +10124,7 @@
    "pct": 50.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:11+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "E000300": {
   "candidate_id": "H4CO08034",
@@ -10176,7 +10176,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 1643201.75
+    "total": 1762195.05
    },
    {
     "size": 200,
@@ -10247,7 +10247,7 @@
    "pct": 28.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:11+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "L000557": {
   "candidate_id": "H8CT01046",
@@ -10375,7 +10375,7 @@
    "pct": 56.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:11+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "C001069": {
   "candidate_id": "H2CT02112",
@@ -10437,7 +10437,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 147329.2
+    "total": 151155.2
    },
    {
     "size": 200,
@@ -10508,7 +10508,7 @@
    "pct": 73.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:11+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "D000216": {
   "candidate_id": "H0CT03072",
@@ -10641,7 +10641,7 @@
    "pct": 43.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:11+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "H001047": {
   "candidate_id": "H8CT04172",
@@ -10693,7 +10693,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 81038.56
+    "total": 83626.06
    },
    {
     "size": 200,
@@ -10764,7 +10764,7 @@
    "pct": 50.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:11+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "H001081": {
   "candidate_id": "H8CT05245",
@@ -10826,7 +10826,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 265592.46
+    "total": 273082.14
    },
    {
     "size": 200,
@@ -10897,7 +10897,7 @@
    "pct": 29.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:11+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "M001238": {
   "candidate_id": "H4DE00045",
@@ -10959,7 +10959,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 1825608.33
+    "total": 1884401.92
    },
    {
     "size": 200,
@@ -11030,7 +11030,7 @@
    "pct": 24.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:11+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "P000622": {
   "candidate_id": "H6FL01390",
@@ -11082,7 +11082,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 1164930.52
+    "total": 1198335.46
    },
    {
     "size": 200,
@@ -11153,7 +11153,7 @@
    "pct": 79.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:11+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "D000628": {
   "candidate_id": "H6FL02208",
@@ -11286,7 +11286,7 @@
    "pct": 56.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "C001039": {
   "candidate_id": "H0FL03175",
@@ -11338,7 +11338,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 576955.67
+    "total": 620269.61
    },
    {
     "size": 200,
@@ -11409,7 +11409,7 @@
    "pct": 56.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "B001314": {
   "candidate_id": "H2FL04211",
@@ -11471,7 +11471,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 11021.37
+    "total": 12733.59
    },
    {
     "size": 200,
@@ -11542,7 +11542,7 @@
    "pct": 67.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "R000609": {
   "candidate_id": "H6FL04105",
@@ -11604,17 +11604,17 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 1958.52
+    "total": 2110.78
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 4050.0
+    "total": 4300.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 39500.0
+    "total": 40500.0
    },
    {
     "size": 1000,
@@ -11624,13 +11624,13 @@
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 195108.0
+    "total": 197108.0
    }
   ],
   "states": [
    {
     "state": "FL",
-    "total": 172150.0
+    "total": 175020.0
    },
    {
     "state": "VA",
@@ -11638,7 +11638,7 @@
    },
    {
     "state": "DC",
-    "total": 25004.08
+    "total": 25536.34
    },
    {
     "state": "CA",
@@ -11670,12 +11670,12 @@
    }
   ],
   "in_state": {
-   "total": 172150.0,
-   "itemized": 328262.08,
-   "pct": 52.4
+   "total": 175020.0,
+   "itemized": 331664.34,
+   "pct": 52.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:12+00:00"
  },
  "F000484": {
   "candidate_id": "H6FL06258",
@@ -11717,7 +11717,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 648355.71
+    "total": 665331.35
    },
    {
     "size": 200,
@@ -11788,7 +11788,7 @@
    "pct": 60.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "M001216": {
   "candidate_id": "H2FL07156",
@@ -11916,7 +11916,7 @@
    "pct": 44.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "H001099": {
   "candidate_id": "H4FL08168",
@@ -11973,7 +11973,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 57883.96
+    "total": 65919.25
    },
    {
     "size": 200,
@@ -12044,7 +12044,7 @@
    "pct": 72.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "S001200": {
   "candidate_id": "H6FL09179",
@@ -12106,7 +12106,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 99364.9
+    "total": 121301.58
    },
    {
     "size": 200,
@@ -12177,7 +12177,7 @@
    "pct": 33.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "F000476": {
   "candidate_id": "H2FL10259",
@@ -12234,7 +12234,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 2492391.62
+    "total": 2534781.0
    },
    {
     "size": 200,
@@ -12305,7 +12305,7 @@
    "pct": 41.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "W000806": {
   "candidate_id": "H0FL08208",
@@ -12433,7 +12433,7 @@
    "pct": 84.4
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "B001257": {
   "candidate_id": "H6FL09070",
@@ -12490,7 +12490,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 12332.11
+    "total": 13061.04
    },
    {
     "size": 200,
@@ -12561,7 +12561,7 @@
    "pct": 54.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "L000596": {
   "candidate_id": "H0FL13158",
@@ -12608,7 +12608,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 1926549.71
+    "total": 2135715.84
    },
    {
     "size": 200,
@@ -12679,7 +12679,7 @@
    "pct": 46.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "C001066": {
   "candidate_id": "H6FL11126",
@@ -12736,7 +12736,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 507953.33
+    "total": 585929.97
    },
    {
     "size": 200,
@@ -12807,7 +12807,7 @@
    "pct": 53.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "L000597": {
   "candidate_id": "H2FL15241",
@@ -12859,7 +12859,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 7940.18
+    "total": 8483.7
    },
    {
     "size": 200,
@@ -12930,7 +12930,7 @@
    "pct": 72.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "B001260": {
   "candidate_id": "H6FL13148",
@@ -13058,7 +13058,7 @@
    "pct": 66.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:12+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "S001214": {
   "candidate_id": "H8FL17053",
@@ -13115,7 +13115,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 173959.26
+    "total": 181757.71
    },
    {
     "size": 200,
@@ -13186,7 +13186,7 @@
    "pct": 78.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:13+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "F000472": {
   "candidate_id": "H0FL15104",
@@ -13238,7 +13238,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 5679.58
+    "total": 5941.71
    },
    {
     "size": 200,
@@ -13309,7 +13309,7 @@
    "pct": 66.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:13+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "D000032": {
   "candidate_id": "H2FL14186",
@@ -13484,7 +13484,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 2112113.22
+    "total": 2271120.66
    },
    {
     "size": 200,
@@ -13555,7 +13555,7 @@
    "pct": 41.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:13+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "F000462": {
   "candidate_id": "H2FL14053",
@@ -13678,7 +13678,7 @@
    "pct": 60.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:13+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "M001217": {
   "candidate_id": "H2FL22171",
@@ -13735,7 +13735,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 879050.61
+    "total": 952293.44
    },
    {
     "size": 200,
@@ -13806,7 +13806,7 @@
    "pct": 34.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:13+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "W000808": {
   "candidate_id": "H0FL17068",
@@ -13931,7 +13931,7 @@
    "pct": 66.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:13+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "W000797": {
   "candidate_id": "H4FL20023",
@@ -13978,7 +13978,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 145839.9
+    "total": 154014.08
    },
    {
     "size": 200,
@@ -14049,7 +14049,7 @@
    "pct": 53.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:13+00:00"
+  "details_fetched": "2026-12-16T21:13+00:00"
  },
  "D000600": {
   "candidate_id": "H2FL25018",
@@ -14096,7 +14096,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 5461.17
+    "total": 5475.11
    },
    {
     "size": 200,
@@ -14167,7 +14167,7 @@
    "pct": 36.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:14+00:00"
  },
  "S000168": {
   "candidate_id": "H8FL27185",
@@ -14290,7 +14290,7 @@
    "pct": 82.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:14+00:00"
  },
  "G000593": {
   "candidate_id": "H0FL26036",
@@ -14347,7 +14347,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 3940.18
+    "total": 4021.95
    },
    {
     "size": 200,
@@ -14418,7 +14418,7 @@
    "pct": 74.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:14+00:00"
  },
  "C001103": {
   "candidate_id": "H4GA01039",
@@ -14474,7 +14474,7 @@
    "pct": null
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:14+00:00"
  },
  "B000490": {
   "candidate_id": "H2GA02031",
@@ -14536,7 +14536,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 32754.19
+    "total": 42301.13
    },
    {
     "size": 200,
@@ -14607,7 +14607,7 @@
    "pct": 69.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:14+00:00"
  },
  "J000311": {
   "candidate_id": "H4GA03126",
@@ -14669,7 +14669,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 369058.1
+    "total": 382510.92
    },
    {
     "size": 200,
@@ -14740,7 +14740,7 @@
    "pct": 26.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:14+00:00"
  },
  "J000288": {
   "candidate_id": "H6GA04129",
@@ -14802,7 +14802,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 27213.7
+    "total": 28298.2
    },
    {
     "size": 200,
@@ -14873,7 +14873,7 @@
    "pct": 71.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "W000788": {
   "candidate_id": "H0GA05301",
@@ -14935,7 +14935,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 43500.4
+    "total": 46358.34
    },
    {
     "size": 200,
@@ -15006,7 +15006,7 @@
    "pct": 73.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "M001208": {
   "candidate_id": "H8GA06393",
@@ -15068,7 +15068,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 116145.84
+    "total": 124441.12
    },
    {
     "size": 200,
@@ -15139,7 +15139,7 @@
    "pct": 27.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "M001218": {
   "candidate_id": "H0GA07273",
@@ -15201,7 +15201,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 107925.04
+    "total": 109279.22
    },
    {
     "size": 200,
@@ -15272,7 +15272,7 @@
    "pct": 46.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "S001189": {
   "candidate_id": "H0GA08099",
@@ -15334,78 +15334,78 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 2558.53
+    "total": 2687.47
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 21100.0
+    "total": 22350.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 46715.55
+    "total": 66215.55
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 122647.24
+    "total": 156162.59
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 200900.0
+    "total": 249400.0
    }
   ],
   "states": [
    {
     "state": "GA",
-    "total": 274662.79
+    "total": 348928.14
    },
    {
     "state": "VA",
-    "total": 25300.0
+    "total": 26800.0
    },
    {
     "state": "DC",
-    "total": 17500.0
+    "total": 22000.0
    },
    {
     "state": "FL",
     "total": 15750.0
    },
    {
-    "state": "CA",
-    "total": 7750.0
+    "state": "SC",
+    "total": 12750.0
    },
    {
     "state": "NC",
-    "total": 7000.0
+    "total": 8500.0
+   },
+   {
+    "state": "MD",
+    "total": 8300.0
+   },
+   {
+    "state": "CA",
+    "total": 7750.0
    },
    {
     "state": "OK",
     "total": 7000.0
    },
    {
-    "state": "MD",
-    "total": 6800.0
-   },
-   {
     "state": "TX",
-    "total": 6500.0
-   },
-   {
-    "state": "AL",
-    "total": 4050.0
+    "total": 7000.0
    }
   ],
   "in_state": {
-   "total": 274662.79,
-   "itemized": 391562.79,
-   "pct": 70.1
+   "total": 348928.14,
+   "itemized": 494328.14,
+   "pct": 70.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "C001116": {
   "candidate_id": "H0GA09246",
@@ -15467,7 +15467,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 52900.46
+    "total": 54975.46
    },
    {
     "size": 200,
@@ -15538,7 +15538,7 @@
    "pct": 66.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "C001129": {
   "candidate_id": "H4GA10071",
@@ -15589,7 +15589,7 @@
    "pct": null
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "L000583": {
   "candidate_id": "H4GA11061",
@@ -15709,7 +15709,7 @@
    "pct": 92.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "A000372": {
   "candidate_id": "H2GA12121",
@@ -15766,33 +15766,33 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 47766.94
+    "total": 49627.94
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 28336.0
+    "total": 29648.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 59050.0
+    "total": 60050.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 180100.0
+    "total": 195100.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 270100.0
+    "total": 292100.0
    }
   ],
   "states": [
    {
     "state": "GA",
-    "total": 408969.0
+    "total": 435692.0
    },
    {
     "state": "VA",
@@ -15800,27 +15800,27 @@
    },
    {
     "state": "FL",
-    "total": 22000.0
+    "total": 23000.0
+   },
+   {
+    "state": "NC",
+    "total": 14500.0
+   },
+   {
+    "state": "TX",
+    "total": 14450.0
+   },
+   {
+    "state": "SC",
+    "total": 14250.0
    },
    {
     "state": "LA",
     "total": 13500.0
    },
    {
-    "state": "NC",
-    "total": 11000.0
-   },
-   {
     "state": "DC",
     "total": 10250.0
-   },
-   {
-    "state": "SC",
-    "total": 9750.0
-   },
-   {
-    "state": "TX",
-    "total": 9200.0
    },
    {
     "state": "MD",
@@ -15832,12 +15832,12 @@
    }
   ],
   "in_state": {
-   "total": 408969.0,
-   "itemized": 549719.0,
-   "pct": 74.4
+   "total": 435692.0,
+   "itemized": 590892.0,
+   "pct": 73.7
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "B001328": {
   "candidate_id": "H6GA13062",
@@ -15862,7 +15862,7 @@
    "pct": null
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "F000485": {
   "candidate_id": "H0GA14030",
@@ -15914,7 +15914,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 237762.38
+    "total": 251931.49
    },
    {
     "size": 200,
@@ -15985,7 +15985,7 @@
    "pct": 47.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:14+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "C001055": {
   "candidate_id": "H2HI02128",
@@ -16042,27 +16042,27 @@
   ],
   "committee_id": "C00680918",
   "source": "https://www.fec.gov/data/candidate/H2HI02128/?cycle=2026&election_full=true",
-  "fetched": "2026-12-12T06:07+00:00",
+  "fetched": "2026-12-16T21:11+00:00",
   "sizes": [
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 23992.81
+    "total": 24127.81
    },
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 17674.66
+    "total": 18224.66
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 73877.72
+    "total": 74877.72
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 174118.68
+    "total": 177618.68
    },
    {
     "size": 2000,
@@ -16073,15 +16073,15 @@
   "states": [
    {
     "state": "HI",
-    "total": 206337.46
+    "total": 206687.46
    },
    {
     "state": "CA",
-    "total": 86085.0
+    "total": 87620.0
    },
    {
     "state": "VA",
-    "total": 82025.0
+    "total": 82525.0
    },
    {
     "state": "NY",
@@ -16105,7 +16105,7 @@
    },
    {
     "state": "AZ",
-    "total": 10500.0
+    "total": 10800.0
    },
    {
     "state": "NV",
@@ -16113,12 +16113,12 @@
    }
   ],
   "in_state": {
-   "total": 206337.46,
-   "itemized": 677876.06,
-   "pct": 30.4
+   "total": 206687.46,
+   "itemized": 683061.06,
+   "pct": 30.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "T000487": {
   "candidate_id": "H2HI02581",
@@ -16180,7 +16180,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 137935.1
+    "total": 146283.2
    },
    {
     "size": 200,
@@ -16251,7 +16251,7 @@
    "pct": 68.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "M001215": {
   "candidate_id": "H8IA02043",
@@ -16293,7 +16293,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 1711598.4
+    "total": 1908454.05
    },
    {
     "size": 200,
@@ -16364,7 +16364,7 @@
    "pct": 22.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "H001091": {
   "candidate_id": "H0IA01174",
@@ -16415,7 +16415,7 @@
    "pct": null
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "N000193": {
   "candidate_id": "H2IA03119",
@@ -16462,7 +16462,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 567367.69
+    "total": 578907.2
    },
    {
     "size": 200,
@@ -16533,7 +16533,7 @@
    "pct": 15.5
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "F000446": {
   "candidate_id": "H0IA04145",
@@ -16661,7 +16661,7 @@
    "pct": 45.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:15+00:00"
  },
  "F000469": {
   "candidate_id": "H8ID01124",
@@ -16713,7 +16713,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 41031.59
+    "total": 43615.74
    },
    {
     "size": 200,
@@ -16784,7 +16784,7 @@
    "pct": 84.2
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "S001148": {
   "candidate_id": "H8ID02064",
@@ -16851,44 +16851,44 @@
    {
     "size": 200,
     "label": "$200.01\u2013$499",
-    "total": 6800.0
+    "total": 8550.0
    },
    {
     "size": 500,
     "label": "$500\u2013$999",
-    "total": 89964.0
+    "total": 96464.0
    },
    {
     "size": 1000,
     "label": "$1,000\u2013$1,999",
-    "total": 151350.0
+    "total": 162350.0
    },
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 337400.0
+    "total": 351400.0
    }
   ],
   "states": [
    {
     "state": "ID",
-    "total": 159900.0
+    "total": 185150.0
    },
    {
     "state": "CA",
-    "total": 92250.0
+    "total": 94750.0
    },
    {
     "state": "DC",
-    "total": 87300.0
+    "total": 88300.0
    },
    {
     "state": "VA",
-    "total": 65514.0
+    "total": 66014.0
    },
    {
     "state": "MD",
-    "total": 32100.0
+    "total": 32600.0
    },
    {
     "state": "NY",
@@ -16912,12 +16912,12 @@
    }
   ],
   "in_state": {
-   "total": 159900.0,
-   "itemized": 586214.0,
-   "pct": 27.3
+   "total": 185150.0,
+   "itemized": 619464.0,
+   "pct": 29.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "J000309": {
   "candidate_id": "H2IL01349",
@@ -16979,7 +16979,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 15708.17
+    "total": 16107.18
    },
    {
     "size": 200,
@@ -17050,7 +17050,7 @@
    "pct": 37.2
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "K000385": {
   "candidate_id": "H2IL02172",
@@ -17175,7 +17175,7 @@
    "pct": 77.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "R000617": {
   "candidate_id": "H2IL03162",
@@ -17237,7 +17237,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 255664.41
+    "total": 261557.04
    },
    {
     "size": 200,
@@ -17308,7 +17308,7 @@
    "pct": 60.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "G000586": {
   "candidate_id": "H8IL04134",
@@ -17441,7 +17441,7 @@
    "pct": 89.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "Q000023": {
   "candidate_id": "H0IL05096",
@@ -17503,7 +17503,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 10653.28
+    "total": 10663.28
    },
    {
     "size": 200,
@@ -17574,7 +17574,7 @@
    "pct": 70.8
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "C001117": {
   "candidate_id": "H8IL06139",
@@ -17636,7 +17636,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 394369.18
+    "total": 404428.48
    },
    {
     "size": 200,
@@ -17707,7 +17707,7 @@
    "pct": 71.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "D000096": {
   "candidate_id": "H4IL07037",
@@ -17789,13 +17789,13 @@
    {
     "size": 2000,
     "label": "$2,000 and over",
-    "total": 13800.0
+    "total": 15800.0
    }
   ],
   "states": [
    {
     "state": "IL",
-    "total": 38400.0
+    "total": 40400.0
    },
    {
     "state": "IN",
@@ -17811,12 +17811,12 @@
    }
   ],
   "in_state": {
-   "total": 38400.0,
-   "itemized": 39540.0,
-   "pct": 97.1
+   "total": 40400.0,
+   "itemized": 41540.0,
+   "pct": 97.3
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "K000391": {
   "candidate_id": "H6IL08147",
@@ -17944,7 +17944,7 @@
    "pct": 53.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:15+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "S001145": {
   "candidate_id": "H8IL09067",
@@ -18072,7 +18072,7 @@
    "pct": 93.1
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:16+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "S001190": {
   "candidate_id": "H2IL10068",
@@ -18124,7 +18124,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 200155.92
+    "total": 205339.91
    },
    {
     "size": 200,
@@ -18195,7 +18195,7 @@
    "pct": 55.0
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:16+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "F000454": {
   "candidate_id": "H8IL14067",
@@ -18257,7 +18257,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 256527.92
+    "total": 268369.9
    },
    {
     "size": 200,
@@ -18328,7 +18328,7 @@
    "pct": 43.6
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:16+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "B001295": {
   "candidate_id": "H4IL12060",
@@ -18390,7 +18390,7 @@
    {
     "size": 0,
     "label": "$200 and under",
-    "total": 66694.69
+    "total": 68460.13
    },
    {
     "size": 200,
@@ -18461,7 +18461,7 @@
    "pct": 64.9
   },
   "leadership_pac": null,
-  "details_fetched": "2026-12-03T17:16+00:00"
+  "details_fetched": "2026-12-16T21:17+00:00"
  },
  "B001315": {
   "candidate_id": "H2IL13153",
@@ -21488,7 +21488,7 @@
   ],
   "committee_id": "C00394957",
   "source": "https://www.fec.gov/data/candidate/H0LA01087/?cycle=2026&election_full=true",
-  "fetched": "2026-12-12T06:10+00:00",
+  "fetched": "2026-12-16T21:11+00:00",
   "sizes": [
    {
     "size": 0,
