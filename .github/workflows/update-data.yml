@@ -24,7 +24,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
@@ -109,13 +109,7 @@ jobs:
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
         run: python scripts/fetch_bills.py
 
-      - name: Lobbying (weekly)
-        if: github.event_name != 'push'
-        continue-on-error: true
-        timeout-minutes: 45
-        env:
-          LDA_API_KEY: ${{ secrets.LDA_API_KEY }}
-        run: python scripts/fetch_lobbying.py
+      # Lobbying runs in its own weekly workflow (lobbying.yml): it takes close to an hour.
 
       - name: Build site data
         run: python scripts/build_site_data.py

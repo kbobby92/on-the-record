@@ -1,0 +1,45 @@
+name: Update lobbying
+
+# Lobbying disclosures change slowly and take close to an hour to download, so they run once a week
+# on their own instead of inside the daily data update (where they made the run hit its time limit).
+on:
+  schedule:
+    - cron: "41 9 * * 0"   # Sundays, 09:41 UTC (2:41 AM Arizona)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commits
+  cancel-in-progress: false
+
+jobs:
+  lobbying:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Lobbying disclosures
+        timeout-minutes: 120
+        env:
+          LDA_API_KEY: ${{ secrets.LDA_API_KEY }}
+        run: python scripts/fetch_lobbying.py
+      - name: Commit changes
+        run: |
+          git config user.name "on-the-record-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/raw/lobbying.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Lobbying update $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 10
+          done
+          exit 1
