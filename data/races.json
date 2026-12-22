@@ -571,8 +571,8 @@
       "called_at": "2026-11-04T01:01Z",
       "source_url": "https://www.ckom.com/2026/11/03/democrat-edward-markey-wins-reelection-to-u-s-senate-from-massachusetts/",
       "notes": "Joseph Tache was the Party for Socialism and Liberation nominee. News reports say the Governor and Governor's Council certified the results on Dec. 1; no official state notice was found yet.",
-      "updated": "2026-12-16T23:53Z",
-      "results_as_of": "2026-12-16",
+      "updated": "2026-12-22T21:55Z",
+      "results_as_of": "2026-12-22",
       "results_source": "https://electionstats.state.ma.us/elections/view/173531/",
       "results_source_name": "Massachusetts Secretary of the Commonwealth (PD43+ election statistics)",
       "certify_by": "2026-12-01"
@@ -1117,7 +1117,7 @@
           "party": "REP",
           "incumbent": false,
           "candidate_id": "S6OR05218",
-          "votes": 762717,
+          "votes": 762718,
           "pct": 38.5
         },
         {
@@ -1140,12 +1140,13 @@
       "called_by": "Associated Press",
       "called_at": "2026-11-04T04:00Z",
       "source_url": "https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/secretary-read-certifies-2026-general-election-verifying-record-turnout",
-      "notes": "Decision Desk HQ also projected Merkley. The Secretary of State certified the general election on Dec. 10, per the office's press release; the certified figures could not be retrieved, so the counts shown are the last unofficial ones and include write-ins in the percentages.",
-      "updated": "2026-12-14T17:15Z",
-      "results_as_of": "2026-12-06T08:45-08:00",
-      "results_source": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-      "results_source_name": "Oregon Secretary of State (unofficial results)",
-      "certify_by": "2026-12-10"
+      "notes": "Decision Desk HQ also projected Merkley. The Secretary of State certified the general election on Dec. 10; percentages include write-ins.",
+      "updated": "2026-12-22T21:55Z",
+      "results_as_of": "2026-12-10",
+      "results_source": "https://sos.oregon.gov/elections/Documents/statistics/2026-November-General-Election-Official-Results.pdf",
+      "results_source_name": "Oregon Secretary of State (official abstract of votes)",
+      "certify_by": "2026-12-10",
+      "counted_pct": 100
     },
     "RI": {
       "seat_holder": "R000122",
@@ -1255,8 +1256,8 @@
       "called_at": "2026-11-04T05:02Z",
       "source_url": "https://www.ckom.com/2026/11/03/republican-mike-rounds-wins-reelection-to-u-s-senate-from-south-dakota/",
       "notes": "Call the Map reports the State Board of Canvassers certified the results on Nov. 10; the state canvass certificate could not be opened and the state results site was still labeled unofficial on Dec. 12, so the status is unchanged.",
-      "updated": "2026-12-15T23:54Z",
-      "results_as_of": "2026-12-15",
+      "updated": "2026-12-22T21:55Z",
+      "results_as_of": "2026-12-22",
       "results_source": "https://electionresults.sd.gov/resultsSW.aspx",
       "results_source_name": "South Dakota Secretary of State",
       "certify_by": "2026-11-10",
@@ -1297,14 +1298,14 @@
     },
     "TX": {
       "seat_holder": "C001056",
-      "status": "called",
+      "status": "certified",
       "nominees": [
         {
           "name": "Ken Paxton",
           "party": "REP",
           "incumbent": false,
           "votes": 4264317,
-          "pct": 43.0,
+          "pct": 42.9,
           "candidate_id": "S6TX00388"
         },
         {
@@ -1327,12 +1328,12 @@
       "winner": "James Talarico",
       "called_by": "Decision Desk HQ",
       "called_at": "2026-11-04T03:14Z",
-      "source_url": "https://x.com/DecisionDeskHQ/status/2117817837893104086",
-      "notes": "NBC News also projected Talarico. Percentages exclude write-ins. A reporter's post on X says the governor certified the results on Dec. 4; no official state certification page was retrieved, so the status is unchanged.",
-      "updated": "2026-12-10T00:00Z",
-      "results_as_of": "2026-12-08T16:15-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/texas-us-senate-general-election",
-      "results_source_name": "Decision Desk HQ",
+      "source_url": "https://www.sos.texas.gov/sites/default/files/form-library/documents/governor-statement-of-canvass-nov-3-2026-general-elec.pdf",
+      "notes": "NBC News also projected Talarico. The Governor and Secretary of State certified the canvass on Dec. 4; percentages include write-ins.",
+      "updated": "2026-12-22T21:55Z",
+      "results_as_of": "2026-12-04",
+      "results_source": "https://www.sos.texas.gov/sites/default/files/form-library/documents/governor-statement-of-canvass-nov-3-2026-general-elec.pdf",
+      "results_source_name": "Texas Secretary of State (Statement of Canvass)",
       "certify_by": "2026-12-07",
       "counted_pct": 100
     },
@@ -1420,28 +1421,29 @@
           "party": "REP",
           "incumbent": false,
           "candidate_id": "S6WY00209",
-          "votes": 122160,
-          "pct": 65.2
+          "votes": 122174,
+          "pct": 64.9
         },
         {
           "name": "James Byrd",
           "party": "DEM",
           "incumbent": false,
           "candidate_id": "S6WY00217",
-          "votes": 65103,
-          "pct": 34.8
+          "votes": 65105,
+          "pct": 34.6
         }
       ],
       "winner": "Harriet Hageman",
       "called_by": "Associated Press",
       "called_at": "2026-11-04T02:00Z",
       "source_url": "https://sos.wyo.gov/Elections/Docs/2026/2026GeneralResults.aspx",
-      "notes": "The State Canvassing Board certified the general election results on Nov. 10. The official certified Senate figures could not be opened this run, so totals shown are Decision Desk HQ counts, which exclude write-ins.",
-      "updated": "2026-11-21T23:30Z",
-      "results_as_of": "2026-11-19T16:07-05:00",
-      "results_source": "https://votes.decisiondeskhq.com/races/2026-11-03/wyoming-us-senate-general-election",
-      "results_source_name": "Decision Desk HQ",
-      "certify_by": "2026-11-10"
+      "notes": "The State Canvassing Board certified the general election results on Nov. 10. Percentages include write-ins.",
+      "updated": "2026-12-22T21:55Z",
+      "results_as_of": "2026-12-22",
+      "results_source": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf",
+      "results_source_name": "Wyoming Secretary of State (official statewide summary)",
+      "certify_by": "2026-11-10",
+      "counted_pct": 100
     }
   }
 }
